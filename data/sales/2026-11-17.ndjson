@@ -1,0 +1,808 @@
+{"u":"import-4759","t":1794873866284,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":30000.0,"a":1}
+{"u":"import-35121","t":1794873876090,"x":"GOLDEN_HORSE_ARMOR|Helm des Olymp|{minecraft:fire_protection=7, minecraft:mending=2, minecraft:projectile_protection=6, minecraft:protection=10, minecraft:unbreaking=8}","s":"GOLDEN_HORSE_ARMOR|Helm des Olymp|*","p":1000000.0,"a":1}
+{"u":"import-35290","t":1794873988583,"x":"IRON_BOOTS|Stiefel des Olymp|{minecraft:mending=2, minecraft:unbreaking=8}","s":"IRON_BOOTS|Stiefel des Olymp|*","p":2000000.0,"a":1}
+{"u":"import-35122","t":1794874040891,"x":"GOLDEN_HORSE_ARMOR|Helm des Olymp|{minecraft:mending=2, minecraft:unbreaking=8}","s":"GOLDEN_HORSE_ARMOR|Helm des Olymp|*","p":1100000.0,"a":1}
+{"u":"import-84517","t":1794874156464,"x":"FISHING_ROD|SweetDreamzzz Traumfänger|{minecraft:luck_of_the_sea=3, minecraft:lure=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"FISHING_ROD|SweetDreamzzz Traumfänger|*","p":66666.0,"a":1}
+{"u":"import-75648","t":1794874391380,"x":"LEATHER_CHESTPLATE|Phils Weihnachtspulli|{minecraft:fire_protection=5, minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=5}","s":"LEATHER_CHESTPLATE|Phils Weihnachtspulli|*","p":100000.0,"a":1}
+{"u":"import-75649","t":1794874474973,"x":"LEATHER_CHESTPLATE|Phils Weihnachtspulli|{minecraft:fire_protection=5, minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=5}","s":"LEATHER_CHESTPLATE|Phils Weihnachtspulli|*","p":11580.0,"a":1}
+{"u":"import-90935","t":1794874823466,"x":"GOLDEN_HORSE_ARMOR|Rüstungspolitur|{}","s":"GOLDEN_HORSE_ARMOR|Rüstungspolitur|*","p":2.0,"a":1}
+{"u":"import-47662","t":1794874830120,"x":"SHIELD|Schutzschild|{}","s":"SHIELD|Schutzschild|*","p":10000.0,"a":1}
+{"u":"import-56601","t":1794874837728,"x":"NETHERITE_SHOVEL|Archäologieschaufel|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=7}","s":"NETHERITE_SHOVEL|Archäologieschaufel|*","p":73876.0,"a":1}
+{"u":"import-109907","t":1794874845561,"x":"CROSSBOW|Yetiarmbrust|{minecraft:mending=2, minecraft:multishot=1, minecraft:piercing=4, minecraft:quick_charge=4, minecraft:unbreaking=6}","s":"CROSSBOW|Yetiarmbrust|*","p":100.0,"a":1}
+{"u":"import-102438","t":1794874853760,"x":"GOLDEN_HORSE_ARMOR|Gelber Party-Ballon|{}","s":"GOLDEN_HORSE_ARMOR|Gelber Party-Ballon|*","p":1.0,"a":1}
+{"u":"import-38841","t":1794875973691,"x":"PLAYER_HEAD|OPPhil|{}","s":"PLAYER_HEAD|OPPhil|*","p":27.0,"a":1}
+{"u":"import-25906","t":1794876047599,"x":"NETHERITE_AXE|Tote Korallenaxt|{minecraft:efficiency=6, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Tote Korallenaxt|*","p":500000.0,"a":1}
+{"u":"import-10323","t":1794876289386,"x":"NETHERITE_PICKAXE||{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE||*","p":55555.0,"a":1}
+{"u":"import-10322","t":1794876424922,"x":"NETHERITE_PICKAXE||{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE||*","p":1.0,"a":1}
+{"u":"import-7162","t":1794877374847,"x":"LIGHT|Sonnenlicht|{}","s":"LIGHT|Sonnenlicht|*","p":3187.53,"a":64}
+{"u":"import-80991","t":1794877719655,"x":"NETHERITE_PICKAXE|Großwächterspitzhacke|{minecraft:efficiency=8, minecraft:mending=2, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Großwächterspitzhacke|*","p":15000000.0,"a":1}
+{"u":"import-80992","t":1794877860214,"x":"NETHERITE_PICKAXE|Großwächterspitzhacke|{minecraft:efficiency=8, minecraft:mending=2, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Großwächterspitzhacke|*","p":12487253.0,"a":1}
+{"u":"import-68693","t":1794877995434,"x":"PLAYER_HEAD|Christianoooo|{}","s":"PLAYER_HEAD|Christianoooo|*","p":5001.0,"a":1}
+{"u":"import-26650","t":1794878214774,"x":"NETHERITE_SWORD||{minecraft:fire_aspect=2, minecraft:knockback=2, minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=5, minecraft:sweeping_edge=3, minecraft:unbreaking=3}","s":"NETHERITE_SWORD||*","p":100000.0,"a":1}
+{"u":"import-51899","t":1794878582626,"x":"DIAMOND_BLOCK||{}","s":"DIAMOND_BLOCK||*","p":875.0,"a":64}
+{"u":"import-51896","t":1794878593979,"x":"DIAMOND_BLOCK||{}","s":"DIAMOND_BLOCK||*","p":875.0,"a":64}
+{"u":"import-51897","t":1794878602703,"x":"DIAMOND_BLOCK||{}","s":"DIAMOND_BLOCK||*","p":875.0,"a":64}
+{"u":"import-51898","t":1794878613596,"x":"DIAMOND_BLOCK||{}","s":"DIAMOND_BLOCK||*","p":875.0,"a":64}
+{"u":"import-51900","t":1794878624895,"x":"DIAMOND_BLOCK||{}","s":"DIAMOND_BLOCK||*","p":875.0,"a":64}
+{"u":"import-15531","t":1794878743798,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":2500.0,"a":64}
+{"u":"import-15530","t":1794878796189,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":1562.52,"a":64}
+{"u":"import-90225","t":1794884607687,"x":"GOLDEN_HORSE_ARMOR|Flammenwerfer|{}","s":"GOLDEN_HORSE_ARMOR|Flammenwerfer|*","p":900000.0,"a":1}
+{"u":"import-50535","t":1794884902476,"x":"GOLDEN_HORSE_ARMOR|Moosstab|{}","s":"GOLDEN_HORSE_ARMOR|Moosstab|*","p":45236.0,"a":1}
+{"u":"import-78701","t":1794884941626,"x":"GOLDEN_HORSE_ARMOR|Leuchtstab|{}","s":"GOLDEN_HORSE_ARMOR|Leuchtstab|*","p":200001.0,"a":1}
+{"u":"import-46219","t":1794885616062,"x":"ITEM_FRAME|Rahmen (unsichtbar)|{}","s":"ITEM_FRAME|Rahmen (unsichtbar)|*","p":93.75,"a":32}
+{"u":"import-27218","t":1794885944223,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":650000.0,"a":1}
+{"u":"import-17431","t":1794887106003,"x":"GOLDEN_HORSE_ARMOR|Item Vitrine|{}","s":"GOLDEN_HORSE_ARMOR|Item Vitrine|*","p":300000.0,"a":1}
+{"u":"import-2883","t":1794889032916,"x":"NETHERITE_PICKAXE|Glowstonespitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Glowstonespitzhacke|*","p":300001.0,"a":1}
+{"u":"import-66181","t":1794890101259,"x":"GOLDEN_HORSE_ARMOR|Betonmischer|{}","s":"GOLDEN_HORSE_ARMOR|Betonmischer|*","p":1800000.0,"a":1}
+{"u":"import-54096","t":1794890655094,"x":"NETHERITE_AXE|Tiki-Axt|{minecraft:efficiency=10, minecraft:mending=1, minecraft:sharpness=10, minecraft:silk_touch=1, minecraft:unbreaking=7}","s":"NETHERITE_AXE|Tiki-Axt|*","p":1700001.0,"a":1}
+{"u":"import-25907","t":1794891390015,"x":"NETHERITE_AXE|Tote Korallenaxt|{minecraft:efficiency=6, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Tote Korallenaxt|*","p":500000.0,"a":1}
+{"u":"import-46419","t":1794891523952,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{minecraft:mending=1}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":100000.0,"a":1}
+{"u":"import-193","t":1794891724145,"x":"MACE|Hephaistos Schmiedehammer|{minecraft:breach=4, minecraft:density=5, minecraft:fire_aspect=2, minecraft:mending=2, minecraft:unbreaking=4}","s":"MACE|Hephaistos Schmiedehammer|*","p":88200.0,"a":1}
+{"u":"import-68352","t":1794891967510,"x":"NETHERITE_AXE|Berserkeraxt|{minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Berserkeraxt|*","p":45100.0,"a":1}
+{"u":"import-28429","t":1794892003241,"x":"NETHERITE_SWORD|Zombieklinge|{minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Zombieklinge|*","p":111000.0,"a":1}
+{"u":"import-9532","t":1794894027456,"x":"ENDER_PEARL|Unendliche Enderperle|{minecraft:infinity=1}","s":"ENDER_PEARL|Unendliche Enderperle|*","p":600001.0,"a":1}
+{"u":"import-109462","t":1794894322934,"x":"SHEARS|Bedrockschere|{}","s":"SHEARS|Bedrockschere|*","p":120001.0,"a":1}
+{"u":"import-15533","t":1794894361842,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":3333.0,"a":2}
+{"u":"import-15532","t":1794894393834,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":3333.0,"a":2}
+{"u":"import-86623","t":1794894426448,"x":"ZOMBIFIED_PIGLIN_SPAWN_EGG|Zombifizierter-Piglin-Spawn-Egg|{}","s":"ZOMBIFIED_PIGLIN_SPAWN_EGG|Zombifizierter-Piglin-Spawn-Egg|*","p":1515000.0,"a":1}
+{"u":"import-90040","t":1794894689920,"x":"GOLDEN_HORSE_ARMOR|Aero-Kokon|{}","s":"GOLDEN_HORSE_ARMOR|Aero-Kokon|*","p":250000.0,"a":1}
+{"u":"import-77245","t":1794894722594,"x":"NETHERITE_SWORD|Kunai|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"NETHERITE_SWORD|Kunai|*","p":150000.0,"a":1}
+{"u":"import-31241","t":1794894761848,"x":"SHEARS|Korallenbuschschneider|{minecraft:mending=1, minecraft:silk_touch=1}","s":"SHEARS|Korallenbuschschneider|*","p":180000.0,"a":1}
+{"u":"import-78702","t":1794894794360,"x":"GOLDEN_HORSE_ARMOR|Leuchtstab|{}","s":"GOLDEN_HORSE_ARMOR|Leuchtstab|*","p":200000.0,"a":1}
+{"u":"import-21655","t":1794895537102,"x":"PAPER|OP Werkzeugkoffer|{}","s":"PAPER|OP Werkzeugkoffer|*","p":100000.0,"a":3}
+{"u":"import-27219","t":1794895543692,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":400001.0,"a":1}
+{"u":"import-29005","t":1794897618596,"x":"IRON_BOOTS|Marcels Adminstiefel|{minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=12, minecraft:unbreaking=8}","s":"IRON_BOOTS|Marcels Adminstiefel|*","p":2300000.0,"a":1}
+{"u":"import-72084","t":1794897658521,"x":"PAPER|Grind and Glory Boosterpack 2/5★|{}","s":"PAPER|Grind and Glory Boosterpack 2/5★|*","p":70000.0,"a":5}
+{"u":"import-72085","t":1794897759442,"x":"PAPER|Grind and Glory Boosterpack 2/5★|{}","s":"PAPER|Grind and Glory Boosterpack 2/5★|*","p":2000.2,"a":5}
+{"u":"import-24670","t":1794897776754,"x":"IRON_HELMET|Marcels Adminhelm|{minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=12, minecraft:unbreaking=8}","s":"IRON_HELMET|Marcels Adminhelm|*","p":1100000.0,"a":1}
+{"u":"import-29153","t":1794897846946,"x":"IRON_CHESTPLATE|Marcels Adminharnisch|{minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=12, minecraft:unbreaking=8}","s":"IRON_CHESTPLATE|Marcels Adminharnisch|*","p":5000000.0,"a":1}
+{"u":"import-6498","t":1794897938656,"x":"IRON_LEGGINGS|Marcels Adminbeinschutz|{minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=12, minecraft:unbreaking=8}","s":"IRON_LEGGINGS|Marcels Adminbeinschutz|*","p":5000000.0,"a":1}
+{"u":"import-18168","t":1794899951041,"x":"DIAMOND_SWORD|K Christians Pizzaschneider K|{minecraft:fire_aspect=2, minecraft:looting=5, minecraft:mending=1, minecraft:sharpness=8, minecraft:sweeping_edge=3, minecraft:unbreaking=7}","s":"DIAMOND_SWORD|K Christians Pizzaschneider K|*","p":1700000.0,"a":1}
+{"u":"import-104292","t":1794901243610,"x":"GOLDEN_HORSE_ARMOR|Party-Hüpfburg|{}","s":"GOLDEN_HORSE_ARMOR|Party-Hüpfburg|*","p":200001.0,"a":1}
+{"u":"import-105094","t":1794901538407,"x":"TOTEM_OF_UNDYING|Magische Voodoopuppe|{}","s":"TOTEM_OF_UNDYING|Magische Voodoopuppe|*","p":280000.0,"a":1}
+{"u":"import-16667","t":1794901828277,"x":"WATER_BUCKET|Unendlicher Wassereimer|{}","s":"WATER_BUCKET|Unendlicher Wassereimer|*","p":750000.0,"a":1}
+{"u":"import-68694","t":1794902410435,"x":"PLAYER_HEAD|Christianoooo|{}","s":"PLAYER_HEAD|Christianoooo|*","p":132.0,"a":1}
+{"u":"import-107329","t":1794902768643,"x":"GOLDEN_HORSE_ARMOR|Gärtnerkanone|{}","s":"GOLDEN_HORSE_ARMOR|Gärtnerkanone|*","p":2100000.0,"a":1}
+{"u":"import-30722","t":1794903070387,"x":"DIAMOND_HELMET|Shard Helm|{minecraft:aqua_affinity=1, minecraft:mending=1, minecraft:protection=5, minecraft:respiration=3, minecraft:unbreaking=5}","s":"DIAMOND_HELMET|Shard Helm|*","p":20000.0,"a":1}
+{"u":"import-53639","t":1794903211187,"x":"NETHERITE_SWORD|Jagdmesser|{minecraft:mending=1, minecraft:sharpness=8, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Jagdmesser|*","p":3200000.0,"a":1}
+{"u":"import-48555","t":1794903585547,"x":"GOLDEN_HORSE_ARMOR|OPPass Trophäe|{}","s":"GOLDEN_HORSE_ARMOR|OPPass Trophäe|*","p":4000000.0,"a":1}
+{"u":"import-48556","t":1794903603310,"x":"GOLDEN_HORSE_ARMOR|OPPass Trophäe|{}","s":"GOLDEN_HORSE_ARMOR|OPPass Trophäe|*","p":4000000.0,"a":1}
+{"u":"import-3449","t":1794904181017,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":2.0,"a":1}
+{"u":"import-79253","t":1794904504417,"x":"GOLDEN_HORSE_ARMOR|Eisbrenner|{}","s":"GOLDEN_HORSE_ARMOR|Eisbrenner|*","p":250000.0,"a":1}
+{"u":"import-93347","t":1794905341993,"x":"NETHERITE_SWORD|Witherschwert|{minecraft:looting=4, minecraft:mending=2, minecraft:sharpness=8, minecraft:sweeping_edge=4, minecraft:unbreaking=6}","s":"NETHERITE_SWORD|Witherschwert|*","p":9000000.0,"a":1}
+{"u":"import-15006","t":1794905894148,"x":"NETHERITE_AXE|Nether Forstaxt|{minecraft:efficiency=8, minecraft:mending=2, minecraft:unbreaking=7}","s":"NETHERITE_AXE|Nether Forstaxt|*","p":1500001.0,"a":1}
+{"u":"import-51456","t":1794905945161,"x":"GOLDEN_HORSE_ARMOR|Shard Magnet|{}","s":"GOLDEN_HORSE_ARMOR|Shard Magnet|*","p":14000001.0,"a":1}
+{"u":"import-51455","t":1794906048270,"x":"GOLDEN_HORSE_ARMOR|Shard Magnet|{}","s":"GOLDEN_HORSE_ARMOR|Shard Magnet|*","p":14140002.0,"a":1}
+{"u":"import-103927","t":1794906903827,"x":"DIAMOND_SWORD|OPBirthSCHWERT #8|{minecraft:fire_aspect=8, minecraft:knockback=8, minecraft:looting=8, minecraft:mending=2, minecraft:sharpness=10, minecraft:unbreaking=12}","s":"DIAMOND_SWORD|OPBirthSCHWERT #8|*","p":13000000.0,"a":1}
+{"u":"import-45786","t":1794907339800,"x":"NETHERITE_PICKAXE|Starter|{minecraft:efficiency=5, minecraft:mending=1}","s":"NETHERITE_PICKAXE|Starter|*","p":16000.0,"a":1}
+{"u":"import-91558","t":1794908760178,"x":"BOW|Witherbogen|{minecraft:flame=1, minecraft:infinity=1, minecraft:mending=1, minecraft:power=5, minecraft:unbreaking=5}","s":"BOW|Witherbogen|*","p":250000.0,"a":1}
+{"u":"import-111972","t":1794908931474,"x":"GOLDEN_HORSE_ARMOR|Brachiosaurus-Schwanz|{}","s":"GOLDEN_HORSE_ARMOR|Brachiosaurus-Schwanz|*","p":2501.0,"a":1}
+{"u":"import-1351","t":1794909971343,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":2500000.0,"a":1}
+{"u":"import-95673","t":1794910136196,"x":"PAPER|Farmender Flink 4/5★|{}","s":"PAPER|Farmender Flink 4/5★|*","p":300000.0,"a":1}
+{"u":"import-43084","t":1794910295672,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":2812.5,"a":64}
+{"u":"import-43085","t":1794910310328,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":2812.5,"a":64}
+{"u":"import-90524","t":1794910727950,"x":"NETHERITE_SWORD|Skelettschwert|{minecraft:fire_aspect=2, minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=6, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Skelettschwert|*","p":180001.0,"a":1}
+{"u":"import-43086","t":1794910753728,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":2812.5,"a":64}
+{"u":"import-8874","t":1794911426993,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":20000.0,"a":1}
+{"u":"import-3971","t":1794913029585,"x":"NETHERITE_BOOTS|Normale ★ Schuhe|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_BOOTS|Normale ★ Schuhe|*","p":10000.0,"a":1}
+{"u":"import-22222","t":1794913140735,"x":"GOLDEN_HORSE_ARMOR|Teleport Pad|{}","s":"GOLDEN_HORSE_ARMOR|Teleport Pad|*","p":255000.0,"a":1}
+{"u":"import-22223","t":1794913155347,"x":"GOLDEN_HORSE_ARMOR|Teleport Pad|{}","s":"GOLDEN_HORSE_ARMOR|Teleport Pad|*","p":255000.0,"a":1}
+{"u":"import-63204","t":1794913203719,"x":"NETHERITE_BOOTS|Gladiatorschuhe|{minecraft:depth_strider=3, minecraft:feather_falling=4, minecraft:mending=1, minecraft:protection=6, minecraft:thorns=3, minecraft:unbreaking=4}","s":"NETHERITE_BOOTS|Gladiatorschuhe|*","p":5250.0,"a":1}
+{"u":"import-22224","t":1794913213037,"x":"GOLDEN_HORSE_ARMOR|Teleport Pad|{}","s":"GOLDEN_HORSE_ARMOR|Teleport Pad|*","p":255000.0,"a":1}
+{"u":"import-63884","t":1794913392991,"x":"ELYTRA|SweetDreamzzz Traumflügel|{minecraft:mending=1, minecraft:unbreaking=3}","s":"ELYTRA|SweetDreamzzz Traumflügel|*","p":111111.0,"a":1}
+{"u":"import-84518","t":1794913483687,"x":"FISHING_ROD|SweetDreamzzz Traumfänger|{minecraft:luck_of_the_sea=3, minecraft:lure=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"FISHING_ROD|SweetDreamzzz Traumfänger|*","p":30000.0,"a":1}
+{"u":"import-16973","t":1794913711524,"x":"NETHERITE_SHOVEL|Shard Tunnelgräber Schaufel|{minecraft:efficiency=8, minecraft:unbreaking=50}","s":"NETHERITE_SHOVEL|Shard Tunnelgräber Schaufel|*","p":4000.0,"a":1}
+{"u":"import-16974","t":1794913827051,"x":"NETHERITE_SHOVEL|Shard Tunnelgräber Schaufel|{minecraft:efficiency=8, minecraft:unbreaking=50}","s":"NETHERITE_SHOVEL|Shard Tunnelgräber Schaufel|*","p":10500.0,"a":1}
+{"u":"import-16975","t":1794913935716,"x":"NETHERITE_SHOVEL|Shard Tunnelgräber Schaufel|{minecraft:efficiency=8, minecraft:unbreaking=50}","s":"NETHERITE_SHOVEL|Shard Tunnelgräber Schaufel|*","p":36750.0,"a":1}
+{"u":"import-89559","t":1794913972907,"x":"GOLDEN_HORSE_ARMOR|Witherhelm|{minecraft:mending=2, minecraft:protection=5, minecraft:respiration=4, minecraft:thorns=5, minecraft:unbreaking=4}","s":"GOLDEN_HORSE_ARMOR|Witherhelm|*","p":224400.0,"a":1}
+{"u":"import-16976","t":1794914066691,"x":"NETHERITE_SHOVEL|Shard Tunnelgräber Schaufel|{minecraft:efficiency=8, minecraft:unbreaking=50}","s":"NETHERITE_SHOVEL|Shard Tunnelgräber Schaufel|*","p":40518.0,"a":1}
+{"u":"import-16977","t":1794914157639,"x":"NETHERITE_SHOVEL|Shard Tunnelgräber Schaufel|{minecraft:efficiency=8, minecraft:unbreaking=50}","s":"NETHERITE_SHOVEL|Shard Tunnelgräber Schaufel|*","p":44672.0,"a":1}
+{"u":"import-4760","t":1794914234785,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":10000.0,"a":1}
+{"u":"import-82428","t":1794914246770,"x":"PAPER|Köder: Würmchen|{}","s":"PAPER|Köder: Würmchen|*","p":468.75,"a":64}
+{"u":"import-16978","t":1794914316526,"x":"NETHERITE_SHOVEL|Shard Tunnelgräber Schaufel|{minecraft:efficiency=8, minecraft:unbreaking=50}","s":"NETHERITE_SHOVEL|Shard Tunnelgräber Schaufel|*","p":55125.0,"a":1}
+{"u":"import-16979","t":1794914369213,"x":"NETHERITE_SHOVEL|Shard Tunnelgräber Schaufel|{minecraft:efficiency=8, minecraft:unbreaking=50}","s":"NETHERITE_SHOVEL|Shard Tunnelgräber Schaufel|*","p":67007.0,"a":1}
+{"u":"import-8875","t":1794914816664,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":29999.0,"a":1}
+{"u":"import-42300","t":1794914918438,"x":"BEACON||{}","s":"BEACON||*","p":375000.0,"a":2}
+{"u":"import-8876","t":1794914918611,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":1053.0,"a":1}
+{"u":"import-42299","t":1794915073352,"x":"BEACON||{}","s":"BEACON||*","p":232050.0,"a":2}
+{"u":"import-109908","t":1794915284851,"x":"CROSSBOW|Yetiarmbrust|{minecraft:mending=2, minecraft:multishot=1, minecraft:piercing=4, minecraft:quick_charge=4, minecraft:unbreaking=6}","s":"CROSSBOW|Yetiarmbrust|*","p":10001.0,"a":1}
+{"u":"import-16453","t":1794915487123,"x":"GOLDEN_HORSE_ARMOR|✳ Sonnen Talisman ✳|{}","s":"GOLDEN_HORSE_ARMOR|✳ Sonnen Talisman ✳|*","p":265000.0,"a":1}
+{"u":"import-35807","t":1794915813013,"x":"NETHERITE_AXE|Shard Axt|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Shard Axt|*","p":40000.0,"a":1}
+{"u":"import-35808","t":1794915868346,"x":"NETHERITE_AXE|Shard Axt|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Shard Axt|*","p":40000.0,"a":1}
+{"u":"import-84519","t":1794916311638,"x":"FISHING_ROD|SweetDreamzzz Traumfänger|{minecraft:luck_of_the_sea=3, minecraft:lure=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"FISHING_ROD|SweetDreamzzz Traumfänger|*","p":66666.0,"a":1}
+{"u":"import-100439","t":1794916393091,"x":"DIAMOND_CHESTPLATE|OPBirthBRUSTPLATTE #8|{minecraft:mending=2}","s":"DIAMOND_CHESTPLATE|OPBirthBRUSTPLATTE #8|*","p":6500000.0,"a":1}
+{"u":"import-23452","t":1794916619688,"x":"DIAMOND_HORSE_ARMOR|Korallenschwert|{}","s":"DIAMOND_HORSE_ARMOR|Korallenschwert|*","p":250000.0,"a":1}
+{"u":"import-99358","t":1794916660687,"x":"DIAMOND_HORSE_ARMOR|Kürbisspitzhacke|{}","s":"DIAMOND_HORSE_ARMOR|Kürbisspitzhacke|*","p":150000.0,"a":1}
+{"u":"import-18811","t":1794916735353,"x":"MACE|ADMIN Banhammer|{minecraft:density=7, minecraft:looting=5, minecraft:mending=1, minecraft:unbreaking=6, minecraft:wind_burst=5}","s":"MACE|ADMIN Banhammer|*","p":1750000.0,"a":1}
+{"u":"import-28062","t":1794916762501,"x":"COAL|Unendliche Kohle|{}","s":"COAL|Unendliche Kohle|*","p":2000000.0,"a":1}
+{"u":"import-61746","t":1794916782833,"x":"COBBLESTONE||{}","s":"COBBLESTONE||*","p":15.62,"a":64}
+{"u":"import-8877","t":1794916809537,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":13000.0,"a":10}
+{"u":"import-19700","t":1794916831394,"x":"FIREWORK_ROCKET|Mini Rakete|{}","s":"FIREWORK_ROCKET|Mini Rakete|*","p":40000.0,"a":5}
+{"u":"import-19699","t":1794916876584,"x":"FIREWORK_ROCKET|Mini Rakete|{}","s":"FIREWORK_ROCKET|Mini Rakete|*","p":30600.4,"a":5}
+{"u":"import-32612","t":1794916932468,"x":"GOLDEN_HORSE_ARMOR|Plüschi Navex|{}","s":"GOLDEN_HORSE_ARMOR|Plüschi Navex|*","p":1000000.0,"a":1}
+{"u":"import-64115","t":1794916949069,"x":"NETHERITE_SHOVEL|SweetDreamzzz Traumgräber|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_SHOVEL|SweetDreamzzz Traumgräber|*","p":111111.0,"a":1}
+{"u":"import-30856","t":1794916957969,"x":"GOLDEN_HORSE_ARMOR|Plüsch Wilko|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Wilko|*","p":300000.0,"a":1}
+{"u":"import-41054","t":1794916980123,"x":"GOLDEN_HORSE_ARMOR|Plüsch Emmy|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Emmy|*","p":899000.0,"a":1}
+{"u":"import-99435","t":1794917206503,"x":"GOLDEN_HORSE_ARMOR|Plüsch Phantom 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Phantom 2/5★|*","p":450000.0,"a":1}
+{"u":"import-42491","t":1794917523132,"x":"SHEARS|Licht-/Luftblock-Schneider|{minecraft:efficiency=5, minecraft:silk_touch=1}","s":"SHEARS|Licht-/Luftblock-Schneider|*","p":130000.0,"a":1}
+{"u":"import-13955","t":1794917530088,"x":"YELLOW_SHULKER_BOX|Plüsch Content Kollektion|{}","s":"YELLOW_SHULKER_BOX|Plüsch Content Kollektion|*","p":1000000.0,"a":1}
+{"u":"import-90525","t":1794917617980,"x":"NETHERITE_SWORD|Skelettschwert|{minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=6, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Skelettschwert|*","p":444000.0,"a":1}
+{"u":"import-718","t":1794917690471,"x":"PURPLE_BUNDLE|Boosterpack Bundle|{}","s":"PURPLE_BUNDLE|Boosterpack Bundle|*","p":100001.0,"a":1}
+{"u":"import-95736","t":1794917895718,"x":"PAPER|Jagender Marcel 4/5★|{}","s":"PAPER|Jagender Marcel 4/5★|*","p":240000.0,"a":1}
+{"u":"import-2382","t":1794918497962,"x":"NETHERITE_AXE|Shard Timber Axt|{minecraft:efficiency=8, minecraft:unbreaking=50}","s":"NETHERITE_AXE|Shard Timber Axt|*","p":2250000.0,"a":1}
+{"u":"import-63211","t":1794918655245,"x":"MUSIC_DISC_PIGSTEP||{}","s":"MUSIC_DISC_PIGSTEP||*","p":50000.0,"a":1}
+{"u":"import-51901","t":1794918685544,"x":"DIAMOND_BLOCK||{}","s":"DIAMOND_BLOCK||*","p":937.5,"a":64}
+{"u":"import-51902","t":1794918707750,"x":"DIAMOND_BLOCK||{}","s":"DIAMOND_BLOCK||*","p":875.0,"a":64}
+{"u":"import-42492","t":1794918762501,"x":"SHEARS|Licht-/Luftblock-Schneider|{minecraft:efficiency=5, minecraft:silk_touch=1}","s":"SHEARS|Licht-/Luftblock-Schneider|*","p":62361.0,"a":1}
+{"u":"import-42493","t":1794918852817,"x":"SHEARS|Licht-/Luftblock-Schneider|{minecraft:efficiency=5, minecraft:silk_touch=1}","s":"SHEARS|Licht-/Luftblock-Schneider|*","p":65480.0,"a":1}
+{"u":"import-50321","t":1794919044046,"x":"GOLDEN_HORSE_ARMOR|OP Pizza Scooter 3/3★|{}","s":"GOLDEN_HORSE_ARMOR|OP Pizza Scooter 3/3★|*","p":11000000.0,"a":1}
+{"u":"import-19115","t":1794919065118,"x":"FISHING_ROD||{minecraft:luck_of_the_sea=3, minecraft:lure=3, minecraft:unbreaking=3}","s":"FISHING_ROD||*","p":7000.0,"a":1}
+{"u":"import-70173","t":1794919125389,"x":"PLAYER_HEAD|thalie|{}","s":"PLAYER_HEAD|thalie|*","p":11.0,"a":1}
+{"u":"import-48257","t":1794919227215,"x":"ENCHANTED_GOLDEN_APPLE||{}","s":"ENCHANTED_GOLDEN_APPLE||*","p":1084.75,"a":8}
+{"u":"import-48258","t":1794919295798,"x":"ENCHANTED_GOLDEN_APPLE||{}","s":"ENCHANTED_GOLDEN_APPLE||*","p":1196.0,"a":8}
+{"u":"import-35809","t":1794919328714,"x":"NETHERITE_AXE|Shard Axt|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Shard Axt|*","p":40000.0,"a":1}
+{"u":"import-112392","t":1794919735559,"x":"NETHERITE_HELMET|OP Netherithelm|{minecraft:aqua_affinity=1, minecraft:mending=1, minecraft:protection=4, minecraft:respiration=3, minecraft:thorns=3, minecraft:unbreaking=4}","s":"NETHERITE_HELMET|OP Netherithelm|*","p":80000.0,"a":1}
+{"u":"import-35291","t":1794919758562,"x":"IRON_BOOTS|Stiefel des Olymp|{minecraft:mending=2, minecraft:unbreaking=8}","s":"IRON_BOOTS|Stiefel des Olymp|*","p":1000000.0,"a":1}
+{"u":"import-112393","t":1794919794943,"x":"NETHERITE_CHESTPLATE|OP Netheritharnisch|{minecraft:mending=1, minecraft:protection=4, minecraft:thorns=3, minecraft:unbreaking=4}","s":"NETHERITE_CHESTPLATE|OP Netheritharnisch|*","p":50000.0,"a":1}
+{"u":"import-97141","t":1794919851048,"x":"GOLDEN_HORSE_ARMOR|Plüsch Pferd 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Pferd 1/5★|*","p":75000.0,"a":1}
+{"u":"import-5694","t":1794920120752,"x":"NETHERITE_HELMET|Normaler ★ Helm|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_HELMET|Normaler ★ Helm|*","p":13313.0,"a":1}
+{"u":"import-39924","t":1794920125851,"x":"GOLDEN_HORSE_ARMOR|Streak Krone|{}","s":"GOLDEN_HORSE_ARMOR|Streak Krone|*","p":100001.0,"a":1}
+{"u":"import-3450","t":1794920135389,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":5000.0,"a":1}
+{"u":"import-6182","t":1794920153274,"x":"NETHERITE_CHESTPLATE|Normale ★ Brust|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_CHESTPLATE|Normale ★ Brust|*","p":16000.0,"a":1}
+{"u":"import-6181","t":1794920196206,"x":"NETHERITE_CHESTPLATE|Normale ★ Brust|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_CHESTPLATE|Normale ★ Brust|*","p":1.0,"a":1}
+{"u":"import-3452","t":1794920198157,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":49999.0,"a":1}
+{"u":"import-3451","t":1794920220175,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":65000.0,"a":1}
+{"u":"import-71618","t":1794920504929,"x":"GOLDEN_HORSE_ARMOR|Elytra Starter|{minecraft:infinity=1}","s":"GOLDEN_HORSE_ARMOR|Elytra Starter|*","p":57882.0,"a":1}
+{"u":"import-61519","t":1794920828696,"x":"MACE|☄ Donnerfaust ☄|{minecraft:breach=3, minecraft:density=4, minecraft:mending=1, minecraft:unbreaking=3, minecraft:wind_burst=4}","s":"MACE|☄ Donnerfaust ☄|*","p":520000.0,"a":1}
+{"u":"import-12066","t":1794920895738,"x":"APPLE|Zwergenpilz|{}","s":"APPLE|Zwergenpilz|*","p":10000.0,"a":1}
+{"u":"import-27220","t":1794920924721,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":900000.0,"a":1}
+{"u":"import-26155","t":1794920962064,"x":"TRIDENT|Poseidons Dreizack|{minecraft:impaling=5, minecraft:mending=1, minecraft:riptide=3, minecraft:unbreaking=4}","s":"TRIDENT|Poseidons Dreizack|*","p":200001.0,"a":1}
+{"u":"import-4761","t":1794920962376,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":10000.0,"a":1}
+{"u":"import-11341","t":1794920973652,"x":"DIAMOND_CHESTPLATE||{}","s":"DIAMOND_CHESTPLATE||*","p":600.0,"a":1}
+{"u":"import-4762","t":1794921049478,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":5001.0,"a":1}
+{"u":"import-111799","t":1794921105200,"x":"NETHERITE_SWORD|Baseballschläger|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=8, minecraft:unbreaking=7}","s":"NETHERITE_SWORD|Baseballschläger|*","p":6000001.0,"a":1}
+{"u":"import-77246","t":1794921221401,"x":"NETHERITE_SWORD|Kunai|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"NETHERITE_SWORD|Kunai|*","p":120000.0,"a":1}
+{"u":"import-106908","t":1794921239683,"x":"COOKIE|Geburtstagskekse|{}","s":"COOKIE|Geburtstagskekse|*","p":390.62,"a":64}
+{"u":"import-105543","t":1794921282576,"x":"FEATHER|Wildfeder|{}","s":"FEATHER|Wildfeder|*","p":15000.0,"a":1}
+{"u":"import-36844","t":1794921411474,"x":"TOTEM_OF_UNDYING|Ewige Flamme|{}","s":"TOTEM_OF_UNDYING|Ewige Flamme|*","p":116765.0,"a":1}
+{"u":"import-19701","t":1794921515796,"x":"FIREWORK_ROCKET|Mini Rakete|{}","s":"FIREWORK_ROCKET|Mini Rakete|*","p":120000.0,"a":1}
+{"u":"import-30272","t":1794921613033,"x":"GOLDEN_HORSE_ARMOR|Oxidtalisman|{}","s":"GOLDEN_HORSE_ARMOR|Oxidtalisman|*","p":25000.0,"a":1}
+{"u":"import-98518","t":1794921669267,"x":"BOW|Erntemeisterbogen|{minecraft:mending=1, minecraft:power=5, minecraft:punch=3, minecraft:unbreaking=4}","s":"BOW|Erntemeisterbogen|*","p":6386.0,"a":1}
+{"u":"import-2884","t":1794921704786,"x":"NETHERITE_PICKAXE|Glowstonespitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Glowstonespitzhacke|*","p":365000.0,"a":1}
+{"u":"import-100094","t":1794921730760,"x":"DIAMOND_HOE|Erntemeisterhacke|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=4}","s":"DIAMOND_HOE|Erntemeisterhacke|*","p":120001.0,"a":1}
+{"u":"import-79254","t":1794921730783,"x":"GOLDEN_HORSE_ARMOR|Eisbrenner|{}","s":"GOLDEN_HORSE_ARMOR|Eisbrenner|*","p":50001.0,"a":1}
+{"u":"import-98519","t":1794921743808,"x":"BOW|Erntemeisterbogen|{minecraft:mending=1, minecraft:power=5, minecraft:punch=3, minecraft:unbreaking=4}","s":"BOW|Erntemeisterbogen|*","p":7395.0,"a":1}
+{"u":"import-96583","t":1794921747289,"x":"DIAMOND_SPEAR|Erntemeisterspeer|{minecraft:lunge=3, minecraft:mending=1, minecraft:sharpness=5, minecraft:smite=5, minecraft:unbreaking=4}","s":"DIAMOND_SPEAR|Erntemeisterspeer|*","p":7000.0,"a":1}
+{"u":"import-4763","t":1794922270177,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":20000.0,"a":1}
+{"u":"import-44725","t":1794922436569,"x":"NETHERITE_PICKAXE|SweetDreamzzz Traumpicke|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE|SweetDreamzzz Traumpicke|*","p":100000.0,"a":1}
+{"u":"import-94573","t":1794922509172,"x":"STRING||{}","s":"STRING||*","p":5.0,"a":1}
+{"u":"import-55193","t":1794922511848,"x":"PLAYER_HEAD||{}","s":"PLAYER_HEAD||*","p":34999.0,"a":1}
+{"u":"import-60812","t":1794922528649,"x":"GOLDEN_HORSE_ARMOR|Engelsflügel|{minecraft:flame=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"GOLDEN_HORSE_ARMOR|Engelsflügel|*","p":750000.0,"a":1}
+{"u":"import-59866","t":1794922721013,"x":"GOLDEN_HORSE_ARMOR|Fußball 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Fußball 2/5★|*","p":6000.0,"a":1}
+{"u":"import-34009","t":1794922881511,"x":"GOLDEN_HORSE_ARMOR|Gießkanne|{}","s":"GOLDEN_HORSE_ARMOR|Gießkanne|*","p":100000.0,"a":1}
+{"u":"import-45567","t":1794922890089,"x":"DIAMOND_CHESTPLATE|Shard Brustplatte|{minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=5}","s":"DIAMOND_CHESTPLATE|Shard Brustplatte|*","p":6706.0,"a":1}
+{"u":"import-106227","t":1794922899240,"x":"DIAMOND_AXE|OPSUCHT BDay Axt|{minecraft:efficiency=4, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_AXE|OPSUCHT BDay Axt|*","p":11577.0,"a":1}
+{"u":"import-109463","t":1794922976585,"x":"SHEARS|Bedrockschere|{}","s":"SHEARS|Bedrockschere|*","p":200000.0,"a":1}
+{"u":"import-44726","t":1794923066586,"x":"NETHERITE_PICKAXE|SweetDreamzzz Traumpicke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE|SweetDreamzzz Traumpicke|*","p":100000.0,"a":1}
+{"u":"import-109464","t":1794923079662,"x":"SHEARS|Bedrockschere|{}","s":"SHEARS|Bedrockschere|*","p":75001.0,"a":1}
+{"u":"import-44727","t":1794923169984,"x":"NETHERITE_PICKAXE|SweetDreamzzz Traumpicke|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE|SweetDreamzzz Traumpicke|*","p":100000.0,"a":1}
+{"u":"import-4436","t":1794923320118,"x":"LEATHER_BOOTS|H4CKER.exe|{minecraft:aqua_affinity=6, minecraft:feather_falling=6, minecraft:mending=1, minecraft:protection=22, minecraft:unbreaking=2}","s":"LEATHER_BOOTS|H4CKER.exe|*","p":200001.0,"a":1}
+{"u":"import-17997","t":1794923426800,"x":"SHEARS|Duoschere|{minecraft:efficiency=5, minecraft:silk_touch=1}","s":"SHEARS|Duoschere|*","p":500000.0,"a":1}
+{"u":"import-4437","t":1794923704895,"x":"LEATHER_BOOTS|H4CKER.exe|{minecraft:aqua_affinity=6, minecraft:feather_falling=6, minecraft:mending=1, minecraft:protection=22, minecraft:unbreaking=2}","s":"LEATHER_BOOTS|H4CKER.exe|*","p":200001.0,"a":1}
+{"u":"import-3972","t":1794923761810,"x":"NETHERITE_BOOTS|Normale ★ Schuhe|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_BOOTS|Normale ★ Schuhe|*","p":5000.0,"a":1}
+{"u":"import-107003","t":1794924009182,"x":"DIAMOND_PICKAXE|Erntemeisterspitzhacke|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=4}","s":"DIAMOND_PICKAXE|Erntemeisterspitzhacke|*","p":30000.0,"a":1}
+{"u":"import-25537","t":1794924049581,"x":"MACE||{minecraft:density=5, minecraft:fire_aspect=1, minecraft:mending=1}","s":"MACE||*","p":175000.0,"a":1}
+{"u":"import-54589","t":1794924101658,"x":"AXOLOTL_BUCKET||{}","s":"AXOLOTL_BUCKET||*","p":19999.0,"a":1}
+{"u":"import-87652","t":1794924103637,"x":"PAPER|Segen des Hammerhais|{}","s":"PAPER|Segen des Hammerhais|*","p":50000.0,"a":1}
+{"u":"import-54588","t":1794924115165,"x":"AXOLOTL_BUCKET||{}","s":"AXOLOTL_BUCKET||*","p":19999.0,"a":1}
+{"u":"import-54586","t":1794924159237,"x":"AXOLOTL_BUCKET||{}","s":"AXOLOTL_BUCKET||*","p":111.0,"a":1}
+{"u":"import-54587","t":1794924159237,"x":"AXOLOTL_BUCKET||{}","s":"AXOLOTL_BUCKET||*","p":2.0,"a":1}
+{"u":"import-8045","t":1794924253111,"x":"GOLDEN_HORSE_ARMOR|Eulenflügel|{}","s":"GOLDEN_HORSE_ARMOR|Eulenflügel|*","p":99999.0,"a":1}
+{"u":"import-8046","t":1794924279557,"x":"GOLDEN_HORSE_ARMOR|Eulenflügel|{}","s":"GOLDEN_HORSE_ARMOR|Eulenflügel|*","p":15000.0,"a":1}
+{"u":"import-13721","t":1794924355652,"x":"ELYTRA||{}","s":"ELYTRA||*","p":60000.0,"a":1}
+{"u":"import-108137","t":1794924405240,"x":"GOLDEN_HORSE_ARMOR|Maßband|{}","s":"GOLDEN_HORSE_ARMOR|Maßband|*","p":750000.0,"a":1}
+{"u":"import-15534","t":1794924554094,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":3333.0,"a":2}
+{"u":"import-110343","t":1794924651598,"x":"NETHERITE_SWORD|Heilungszepter|{}","s":"NETHERITE_SWORD|Heilungszepter|*","p":900000.0,"a":1}
+{"u":"import-112394","t":1794924711452,"x":"IRON_BOOTS|Kohleschuhe|{minecraft:feather_falling=5, minecraft:fire_protection=6, minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=8}","s":"IRON_BOOTS|Kohleschuhe|*","p":350001.0,"a":1}
+{"u":"import-46220","t":1794925051902,"x":"ITEM_FRAME|Rahmen (unsichtbar)|{}","s":"ITEM_FRAME|Rahmen (unsichtbar)|*","p":1250.0,"a":4}
+{"u":"import-4764","t":1794925063546,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":7.0,"a":1}
+{"u":"import-36776","t":1794925170613,"x":"NETHERITE_SHOVEL|Gletscherschaufel|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=4}","s":"NETHERITE_SHOVEL|Gletscherschaufel|*","p":27500.0,"a":1}
+{"u":"import-38016","t":1794925427499,"x":"DRAGON_BREATH||{}","s":"DRAGON_BREATH||*","p":937.5,"a":16}
+{"u":"import-31243","t":1794925516507,"x":"SHEARS|Korallenbuschschneider|{minecraft:mending=1, minecraft:silk_touch=1}","s":"SHEARS|Korallenbuschschneider|*","p":100000.0,"a":1}
+{"u":"import-97851","t":1794925587503,"x":"DIAMOND_CHESTPLATE|Erntemeisterbrustplatte|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=4}","s":"DIAMOND_CHESTPLATE|Erntemeisterbrustplatte|*","p":7000.0,"a":1}
+{"u":"import-28430","t":1794925601657,"x":"NETHERITE_SWORD|Zombieklinge|{minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Zombieklinge|*","p":150000.0,"a":1}
+{"u":"import-28431","t":1794925615327,"x":"NETHERITE_SWORD|Zombieklinge|{minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Zombieklinge|*","p":100001.0,"a":1}
+{"u":"import-31242","t":1794925615327,"x":"SHEARS|Korallenbuschschneider|{minecraft:mending=1, minecraft:silk_touch=1}","s":"SHEARS|Korallenbuschschneider|*","p":90001.0,"a":1}
+{"u":"import-103376","t":1794925664815,"x":"DIAMOND_HELMET|OPBirthHELM #8|{minecraft:mending=2, minecraft:protection=15, minecraft:respiration=8, minecraft:unbreaking=8}","s":"DIAMOND_HELMET|OPBirthHELM #8|*","p":1000001.0,"a":1}
+{"u":"import-102880","t":1794925782464,"x":"DIAMOND_HOE|OPBirthHACKE #8|{minecraft:efficiency=18, minecraft:fortune=4, minecraft:unbreaking=12}","s":"DIAMOND_HOE|OPBirthHACKE #8|*","p":400000.0,"a":1}
+{"u":"import-102881","t":1794925787708,"x":"DIAMOND_HOE|OPBirthHACKE #8|{minecraft:efficiency=18, minecraft:fortune=4, minecraft:unbreaking=12}","s":"DIAMOND_HOE|OPBirthHACKE #8|*","p":500000.0,"a":1}
+{"u":"import-102883","t":1794925795527,"x":"DIAMOND_HOE|OPBirthHACKE #8|{minecraft:efficiency=18, minecraft:fortune=4, minecraft:unbreaking=12}","s":"DIAMOND_HOE|OPBirthHACKE #8|*","p":500000.0,"a":1}
+{"u":"import-102882","t":1794925801342,"x":"DIAMOND_HOE|OPBirthHACKE #8|{minecraft:efficiency=18, minecraft:fortune=4, minecraft:unbreaking=12}","s":"DIAMOND_HOE|OPBirthHACKE #8|*","p":500000.0,"a":1}
+{"u":"import-102879","t":1794925873199,"x":"DIAMOND_HOE|OPBirthHACKE #8|{minecraft:efficiency=18, minecraft:fortune=4, minecraft:unbreaking=12}","s":"DIAMOND_HOE|OPBirthHACKE #8|*","p":102002.0,"a":1}
+{"u":"import-55474","t":1794925897671,"x":"LLAMA_SPAWN_EGG|Lama-Spawn-Egg|{}","s":"LLAMA_SPAWN_EGG|Lama-Spawn-Egg|*","p":50000.0,"a":1}
+{"u":"import-35810","t":1794926004743,"x":"NETHERITE_AXE|Shard Axt|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Shard Axt|*","p":140000.0,"a":1}
+{"u":"import-80800","t":1794926221900,"x":"EGG|Brückenei|{}","s":"EGG|Brückenei|*","p":1875.0,"a":16}
+{"u":"import-66182","t":1794926307623,"x":"GOLDEN_HORSE_ARMOR|Betonmischer|{}","s":"GOLDEN_HORSE_ARMOR|Betonmischer|*","p":1200000.0,"a":1}
+{"u":"import-37483","t":1794926410434,"x":"NETHERITE_PICKAXE|Ingenieurspitzhacke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=4}","s":"NETHERITE_PICKAXE|Ingenieurspitzhacke|*","p":3000000.0,"a":1}
+{"u":"import-4765","t":1794926422463,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":30000.0,"a":1}
+{"u":"import-13204","t":1794926450757,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE||*","p":70000.0,"a":1}
+{"u":"import-107790","t":1794926466191,"x":"GOLDEN_HORSE_ARMOR|Riesenspinne|{}","s":"GOLDEN_HORSE_ARMOR|Riesenspinne|*","p":8500000.0,"a":1}
+{"u":"import-1352","t":1794926563899,"x":"GOLDEN_HORSE_ARMOR|Superball|{minecraft:mending=1}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":1500000.0,"a":1}
+{"u":"import-27221","t":1794926599661,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":600001.0,"a":1}
+{"u":"import-24465","t":1794926664204,"x":"NETHERITE_SWORD|Zeus Götterblitz|{minecraft:knockback=2, minecraft:mending=1, minecraft:sharpness=5, minecraft:sweeping_edge=3, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Zeus Götterblitz|*","p":850001.0,"a":1}
+{"u":"import-28433","t":1794926676958,"x":"NETHERITE_SWORD|Zombieklinge|{minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Zombieklinge|*","p":150000.0,"a":1}
+{"u":"import-28432","t":1794926689271,"x":"NETHERITE_SWORD|Zombieklinge|{minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Zombieklinge|*","p":107103.0,"a":1}
+{"u":"import-40658","t":1794926739059,"x":"FISHING_ROD|Profi Angel v3|{minecraft:impaling=2, minecraft:luck_of_the_sea=6, minecraft:lure=6, minecraft:mending=3, minecraft:unbreaking=10}","s":"FISHING_ROD|Profi Angel v3|*","p":700000.0,"a":1}
+{"u":"import-69925","t":1794927007901,"x":"GOLDEN_HORSE_ARMOR|Langer Arm|{}","s":"GOLDEN_HORSE_ARMOR|Langer Arm|*","p":450000.0,"a":1}
+{"u":"import-35123","t":1794927291578,"x":"GOLDEN_HORSE_ARMOR|Helm des Olymp|{minecraft:fire_protection=7, minecraft:mending=2, minecraft:projectile_protection=6, minecraft:protection=10, minecraft:unbreaking=8}","s":"GOLDEN_HORSE_ARMOR|Helm des Olymp|*","p":400000.0,"a":1}
+{"u":"import-24788","t":1794927293175,"x":"GOLDEN_HORSE_ARMOR|Unendliches T-BONE STEAK|{}","s":"GOLDEN_HORSE_ARMOR|Unendliches T-BONE STEAK|*","p":1722838.0,"a":1}
+{"u":"import-26355","t":1794927293175,"x":"GOLDEN_HORSE_ARMOR|Elementarhandschuh|{}","s":"GOLDEN_HORSE_ARMOR|Elementarhandschuh|*","p":2500000.0,"a":1}
+{"u":"import-53640","t":1794927293175,"x":"NETHERITE_SWORD|Jagdmesser|{minecraft:mending=1, minecraft:sharpness=8, minecraft:sweeping_edge=3, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Jagdmesser|*","p":1500000.0,"a":1}
+{"u":"import-56780","t":1794927293175,"x":"ELYTRA|SkyGuys Grieferflügel (Unzerstörbar)|{minecraft:loyalty=10, minecraft:protection=5}","s":"ELYTRA|SkyGuys Grieferflügel (Unzerstörbar)|*","p":994704.0,"a":1}
+{"u":"import-27222","t":1794927309010,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":617633.0,"a":1}
+{"u":"import-45389","t":1794927325981,"x":"PAPER|Emmy am Strand 4/5★|{}","s":"PAPER|Emmy am Strand 4/5★|*","p":655000.0,"a":1}
+{"u":"import-31244","t":1794927333157,"x":"SHEARS|Korallenbuschschneider|{minecraft:mending=1, minecraft:silk_touch=1}","s":"SHEARS|Korallenbuschschneider|*","p":150000.0,"a":1}
+{"u":"import-98321","t":1794927347107,"x":"DIAMOND_HELMET|Erntemeisterhelm|{minecraft:aqua_affinity=1, minecraft:mending=1, minecraft:protection=6, minecraft:respiration=3, minecraft:unbreaking=4}","s":"DIAMOND_HELMET|Erntemeisterhelm|*","p":300000.0,"a":1}
+{"u":"import-26356","t":1794927353463,"x":"GOLDEN_HORSE_ARMOR|Elementarhandschuh|{}","s":"GOLDEN_HORSE_ARMOR|Elementarhandschuh|*","p":2525000.0,"a":1}
+{"u":"import-35124","t":1794927355591,"x":"GOLDEN_HORSE_ARMOR|Helm des Olymp|{minecraft:fire_protection=7, minecraft:mending=2, minecraft:projectile_protection=6, minecraft:protection=10, minecraft:unbreaking=8}","s":"GOLDEN_HORSE_ARMOR|Helm des Olymp|*","p":408000.0,"a":1}
+{"u":"import-53641","t":1794927368022,"x":"NETHERITE_SWORD|Jagdmesser|{minecraft:mending=1, minecraft:sharpness=8, minecraft:sweeping_edge=3, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Jagdmesser|*","p":1515000.0,"a":1}
+{"u":"import-56781","t":1794927389777,"x":"ELYTRA|SkyGuys Grieferflügel (Unzerstörbar)|{minecraft:loyalty=10, minecraft:protection=5}","s":"ELYTRA|SkyGuys Grieferflügel (Unzerstörbar)|*","p":1087790.0,"a":1}
+{"u":"import-24789","t":1794927398406,"x":"GOLDEN_HORSE_ARMOR|Unendliches T-BONE STEAK|{}","s":"GOLDEN_HORSE_ARMOR|Unendliches T-BONE STEAK|*","p":1775043.0,"a":1}
+{"u":"import-56782","t":1794927423939,"x":"ELYTRA|SkyGuys Grieferflügel (Unzerstörbar)|{minecraft:loyalty=10, minecraft:protection=5}","s":"ELYTRA|SkyGuys Grieferflügel (Unzerstörbar)|*","p":1109655.0,"a":1}
+{"u":"import-24790","t":1794927476460,"x":"GOLDEN_HORSE_ARMOR|Unendliches T-BONE STEAK|{}","s":"GOLDEN_HORSE_ARMOR|Unendliches T-BONE STEAK|*","p":1847119.0,"a":1}
+{"u":"import-22935","t":1794927529630,"x":"NETHERITE_SWORD|Excalibur|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=5, minecraft:sweeping_edge=3, minecraft:unbreaking=3}","s":"NETHERITE_SWORD|Excalibur|*","p":200001.0,"a":1}
+{"u":"import-24791","t":1794927535035,"x":"GOLDEN_HORSE_ARMOR|Unendliches T-BONE STEAK|{}","s":"GOLDEN_HORSE_ARMOR|Unendliches T-BONE STEAK|*","p":1865591.0,"a":1}
+{"u":"import-27224","t":1794927588473,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":700000.0,"a":1}
+{"u":"import-107634","t":1794927589669,"x":"IRON_LEGGINGS|Werwolfshose|{minecraft:blast_protection=6, minecraft:mending=1, minecraft:protection=6, minecraft:swift_sneak=3, minecraft:unbreaking=6}","s":"IRON_LEGGINGS|Werwolfshose|*","p":1500000.0,"a":1}
+{"u":"import-4438","t":1794927606600,"x":"LEATHER_LEGGINGS|H4CKER.exe|{minecraft:aqua_affinity=5, minecraft:mending=1, minecraft:protection=22, minecraft:unbreaking=2}","s":"LEATHER_LEGGINGS|H4CKER.exe|*","p":250000.0,"a":1}
+{"u":"import-41138","t":1794927625872,"x":"IRON_LEGGINGS|X Will's Hose X|{minecraft:mending=2, minecraft:protection=8, minecraft:thorns=7, minecraft:unbreaking=12}","s":"IRON_LEGGINGS|X Will's Hose X|*","p":3000000.0,"a":1}
+{"u":"import-4439","t":1794927644471,"x":"LEATHER_CHESTPLATE|H4CKER.exe|{minecraft:aqua_affinity=5, minecraft:mending=1, minecraft:protection=22, minecraft:unbreaking=2}","s":"LEATHER_CHESTPLATE|H4CKER.exe|*","p":250000.0,"a":1}
+{"u":"import-5695","t":1794927655391,"x":"NETHERITE_HELMET|Normaler ★ Helm|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_HELMET|Normaler ★ Helm|*","p":2000.0,"a":1}
+{"u":"import-111363","t":1794927663057,"x":"GOLDEN_HORSE_ARMOR|Netherrack Brenner|{}","s":"GOLDEN_HORSE_ARMOR|Netherrack Brenner|*","p":599000.0,"a":1}
+{"u":"import-6183","t":1794927667202,"x":"NETHERITE_CHESTPLATE|Normale ★ Brust|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_CHESTPLATE|Normale ★ Brust|*","p":12500.0,"a":1}
+{"u":"import-27223","t":1794927672202,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":105002.0,"a":1}
+{"u":"import-111241","t":1794927826788,"x":"FISHING_ROD|Yetiangel|{minecraft:luck_of_the_sea=5, minecraft:lure=5, minecraft:mending=1, minecraft:unbreaking=6}","s":"FISHING_ROD|Yetiangel|*","p":749999.0,"a":1}
+{"u":"import-61521","t":1794927836825,"x":"MACE|☄ Donnerfaust ☄|{minecraft:breach=3, minecraft:density=4, minecraft:mending=1, minecraft:unbreaking=3, minecraft:wind_burst=4}","s":"MACE|☄ Donnerfaust ☄|*","p":520000.0,"a":1}
+{"u":"import-15535","t":1794927862171,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":3333.0,"a":2}
+{"u":"import-44183","t":1794927862994,"x":"STICK|Schrumpfstab|{minecraft:fire_aspect=3}","s":"STICK|Schrumpfstab|*","p":1800000.0,"a":1}
+{"u":"import-61520","t":1794927904773,"x":"MACE|☄ Donnerfaust ☄|{minecraft:breach=3, minecraft:density=4, minecraft:mending=1, minecraft:unbreaking=3, minecraft:wind_burst=4}","s":"MACE|☄ Donnerfaust ☄|*","p":460001.0,"a":1}
+{"u":"import-64116","t":1794927940303,"x":"NETHERITE_SHOVEL|SweetDreamzzz Traumgräber|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_SHOVEL|SweetDreamzzz Traumgräber|*","p":100000.0,"a":1}
+{"u":"import-49820","t":1794928125794,"x":"DIAMOND_BOOTS|.. Flinks Admin-Stiefel ..|{minecraft:depth_strider=5, minecraft:feather_falling=8, minecraft:protection=10, minecraft:soul_speed=5, minecraft:unbreaking=10}","s":"DIAMOND_BOOTS|.. Flinks Admin-Stiefel ..|*","p":500001.0,"a":1}
+{"u":"import-40231","t":1794928141144,"x":"DIAMOND_LEGGINGS|.. Flinks Admin-Hose ..|{minecraft:protection=10, minecraft:swift_sneak=3, minecraft:unbreaking=10}","s":"DIAMOND_LEGGINGS|.. Flinks Admin-Hose ..|*","p":510002.0,"a":1}
+{"u":"import-57577","t":1794928153498,"x":"DIAMOND_CHESTPLATE|.. Flinks Admin-Brustplatte ..|{minecraft:fire_protection=8, minecraft:protection=10, minecraft:thorns=8, minecraft:unbreaking=10}","s":"DIAMOND_CHESTPLATE|.. Flinks Admin-Brustplatte ..|*","p":918000.0,"a":1}
+{"u":"import-56035","t":1794928166615,"x":"DIAMOND_HELMET|.. Flinks Admin-Helm ..|{minecraft:aqua_affinity=6, minecraft:protection=10, minecraft:respiration=8, minecraft:unbreaking=10}","s":"DIAMOND_HELMET|.. Flinks Admin-Helm ..|*","p":714000.0,"a":1}
+{"u":"import-49821","t":1794928168872,"x":"DIAMOND_BOOTS|.. Flinks Admin-Stiefel ..|{minecraft:depth_strider=5, minecraft:feather_falling=8, minecraft:protection=10, minecraft:soul_speed=5, minecraft:unbreaking=10}","s":"DIAMOND_BOOTS|.. Flinks Admin-Stiefel ..|*","p":510002.0,"a":1}
+{"u":"import-85081","t":1794928169956,"x":"FISHING_ROD|Erzfischerangel|{minecraft:luck_of_the_sea=6, minecraft:lure=6, minecraft:mending=2, minecraft:unbreaking=8}","s":"FISHING_ROD|Erzfischerangel|*","p":1000000.0,"a":1}
+{"u":"import-65080","t":1794928180254,"x":"PLAYER_HEAD|Violettes Ei|{}","s":"PLAYER_HEAD|Violettes Ei|*","p":1346.0,"a":1}
+{"u":"import-40232","t":1794928234297,"x":"DIAMOND_LEGGINGS|.. Flinks Admin-Hose ..|{minecraft:protection=10, minecraft:swift_sneak=3, minecraft:unbreaking=10}","s":"DIAMOND_LEGGINGS|.. Flinks Admin-Hose ..|*","p":530608.0,"a":1}
+{"u":"import-103377","t":1794928447975,"x":"DIAMOND_HELMET|OPBirthHELM #8|{minecraft:mending=2, minecraft:protection=12, minecraft:respiration=8, minecraft:unbreaking=8}","s":"DIAMOND_HELMET|OPBirthHELM #8|*","p":1900001.0,"a":1}
+{"u":"import-1356","t":1794928721966,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":2000000.0,"a":1}
+{"u":"import-1355","t":1794928734143,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":2000000.0,"a":1}
+{"u":"import-40545","t":1794928752926,"x":"IRON_BOOTS|Wächterstiefel|{minecraft:feather_falling=5, minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=7}","s":"IRON_BOOTS|Wächterstiefel|*","p":250000.0,"a":1}
+{"u":"import-13205","t":1794928839069,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE||*","p":50000.0,"a":1}
+{"u":"import-1353","t":1794928854246,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":12345.0,"a":1}
+{"u":"import-1354","t":1794928854246,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":11025.0,"a":1}
+{"u":"import-110960","t":1794928943185,"x":"SHIELD|Yetischild|{minecraft:mending=1, minecraft:unbreaking=5}","s":"SHIELD|Yetischild|*","p":95000.0,"a":1}
+{"u":"import-109909","t":1794928947882,"x":"CROSSBOW|Yetiarmbrust|{minecraft:mending=2, minecraft:multishot=1, minecraft:piercing=4, minecraft:quick_charge=4, minecraft:unbreaking=6}","s":"CROSSBOW|Yetiarmbrust|*","p":65000.0,"a":1}
+{"u":"import-42568","t":1794929011900,"x":"NETHERITE_HELMET|Allay Helm|{minecraft:aqua_affinity=1, minecraft:blast_protection=7, minecraft:fire_protection=7, minecraft:mending=1, minecraft:protection=10, minecraft:respiration=3, minecraft:thorns=3, minecraft:unbreaking=8}","s":"NETHERITE_HELMET|Allay Helm|*","p":700000.0,"a":1}
+{"u":"import-46343","t":1794929095201,"x":"DRIED_GHAST||{}","s":"DRIED_GHAST||*","p":12000.0,"a":1}
+{"u":"import-106162","t":1794929246377,"x":"CROSSBOW|Jägerarmbrust|{minecraft:mending=1, minecraft:multishot=1, minecraft:piercing=5, minecraft:quick_charge=4, minecraft:unbreaking=6}","s":"CROSSBOW|Jägerarmbrust|*","p":11000.0,"a":1}
+{"u":"import-85639","t":1794929275226,"x":"TRIDENT|Hummerdreizack|{minecraft:impaling=6, minecraft:loyalty=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"TRIDENT|Hummerdreizack|*","p":25001.0,"a":1}
+{"u":"import-13206","t":1794929363281,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE||*","p":80000.0,"a":1}
+{"u":"import-109465","t":1794929380880,"x":"SHEARS|Bedrockschere|{}","s":"SHEARS|Bedrockschere|*","p":270001.0,"a":1}
+{"u":"import-8047","t":1794929500811,"x":"GOLDEN_HORSE_ARMOR|Eulenflügel|{}","s":"GOLDEN_HORSE_ARMOR|Eulenflügel|*","p":95000.0,"a":1}
+{"u":"import-28434","t":1794929577937,"x":"NETHERITE_SWORD|Zombieklinge|{minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Zombieklinge|*","p":100000.0,"a":1}
+{"u":"import-102884","t":1794929653975,"x":"DIAMOND_HOE|OPBirthHACKE #8|{minecraft:efficiency=18, minecraft:fortune=4, minecraft:unbreaking=12}","s":"DIAMOND_HOE|OPBirthHACKE #8|*","p":450001.0,"a":1}
+{"u":"import-105392","t":1794929666023,"x":"CARVED_PUMPKIN||{}","s":"CARVED_PUMPKIN||*","p":0.05,"a":64}
+{"u":"import-97782","t":1794929686370,"x":"SHIELD|Erntemeisterschild|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=4}","s":"SHIELD|Erntemeisterschild|*","p":8000.0,"a":1}
+{"u":"import-10324","t":1794929709488,"x":"NETHERITE_PICKAXE||{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE||*","p":43000.0,"a":1}
+{"u":"import-6787","t":1794929994719,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":333.33,"a":30}
+{"u":"import-61461","t":1794930044887,"x":"BREEZE_SPAWN_EGG||{}","s":"BREEZE_SPAWN_EGG||*","p":20000000.0,"a":1}
+{"u":"import-6786","t":1794930054320,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":50.03,"a":30}
+{"u":"import-105750","t":1794930054948,"x":"MAGMA_CUBE_SPAWN_EGG|Magmawürfel-Spawn-Egg|{}","s":"MAGMA_CUBE_SPAWN_EGG|Magmawürfel-Spawn-Egg|*","p":35000000.0,"a":1}
+{"u":"import-111364","t":1794930160609,"x":"GOLDEN_HORSE_ARMOR|Netherrack Brenner|{}","s":"GOLDEN_HORSE_ARMOR|Netherrack Brenner|*","p":612000.0,"a":1}
+{"u":"import-111365","t":1794930195953,"x":"GOLDEN_HORSE_ARMOR|Netherrack Brenner|{}","s":"GOLDEN_HORSE_ARMOR|Netherrack Brenner|*","p":400000.0,"a":1}
+{"u":"import-106649","t":1794930558065,"x":"GOLDEN_HORSE_ARMOR|Plüsch Schleim 4/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Schleim 4/5★|*","p":2800000.0,"a":1}
+{"u":"import-96865","t":1794930568459,"x":"GOLDEN_HORSE_ARMOR|Plüsch Sumpfskelett 3/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Sumpfskelett 3/5★|*","p":1414000.0,"a":1}
+{"u":"import-105704","t":1794930581155,"x":"GOLDEN_HORSE_ARMOR|Plüsch Leuchttintenfisch 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Leuchttintenfisch 1/5★|*","p":104040.0,"a":1}
+{"u":"import-105393","t":1794930668024,"x":"CARVED_PUMPKIN||{}","s":"CARVED_PUMPKIN||*","p":0.05,"a":64}
+{"u":"import-67739","t":1794930681069,"x":"IRON_BOOTS|EXO-Stiefel|{minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:frost_walker=5, minecraft:mending=2, minecraft:protection=8, minecraft:unbreaking=10}","s":"IRON_BOOTS|EXO-Stiefel|*","p":2400000.0,"a":1}
+{"u":"import-110666","t":1794930779117,"x":"BOW|Yetibogen|{minecraft:flame=1, minecraft:infinity=1, minecraft:mending=1, minecraft:power=5, minecraft:unbreaking=5}","s":"BOW|Yetibogen|*","p":130000.0,"a":1}
+{"u":"import-7164","t":1794930842724,"x":"LIGHT|Sonnenlicht|{}","s":"LIGHT|Sonnenlicht|*","p":5999.8,"a":5}
+{"u":"import-7163","t":1794930878819,"x":"LIGHT|Sonnenlicht|{}","s":"LIGHT|Sonnenlicht|*","p":0.8,"a":5}
+{"u":"import-61522","t":1794930973792,"x":"MACE|☄ Donnerfaust ☄|{minecraft:breach=3, minecraft:density=4, minecraft:mending=1, minecraft:unbreaking=3, minecraft:wind_burst=4}","s":"MACE|☄ Donnerfaust ☄|*","p":520000.0,"a":1}
+{"u":"import-18678","t":1794931107459,"x":"NETHERITE_SWORD|Nachtkatana|{minecraft:mending=2, minecraft:sharpness=5, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Nachtkatana|*","p":270000.0,"a":1}
+{"u":"import-66509","t":1794931276882,"x":"IRON_CHESTPLATE|EXO-Harnisch|{minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=8, minecraft:unbreaking=10}","s":"IRON_CHESTPLATE|EXO-Harnisch|*","p":10000000.0,"a":1}
+{"u":"import-66510","t":1794931286295,"x":"IRON_CHESTPLATE|EXO-Harnisch|{minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=8, minecraft:unbreaking=10}","s":"IRON_CHESTPLATE|EXO-Harnisch|*","p":8750001.0,"a":1}
+{"u":"import-91559","t":1794931316872,"x":"BOW|Witherbogen|{minecraft:flame=1, minecraft:infinity=1, minecraft:mending=1, minecraft:power=5, minecraft:unbreaking=5}","s":"BOW|Witherbogen|*","p":400000.0,"a":1}
+{"u":"import-64484","t":1794931409477,"x":"NETHERITE_AXE|SweetDreamzzz Traumspalter|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_AXE|SweetDreamzzz Traumspalter|*","p":100000.0,"a":1}
+{"u":"import-7685","t":1794931459421,"x":"TNT|Unendliches TNT|{minecraft:mending=1}","s":"TNT|Unendliches TNT|*","p":666667.0,"a":3}
+{"u":"import-57587","t":1794931462403,"x":"DIAMOND_SWORD|SkyGuy´s Plünderwunder|{minecraft:looting=5, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"DIAMOND_SWORD|SkyGuy´s Plünderwunder|*","p":2000001.0,"a":1}
+{"u":"import-110253","t":1794931480737,"x":"SHEARS|Barrierschere|{}","s":"SHEARS|Barrierschere|*","p":7350.0,"a":1}
+{"u":"import-28435","t":1794931493402,"x":"NETHERITE_SWORD|Zombieklinge|{minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Zombieklinge|*","p":115841.0,"a":1}
+{"u":"import-39967","t":1794931504611,"x":"NETHERITE_PICKAXE|Amethystbrecher|{minecraft:efficiency=10, minecraft:fortune=4, minecraft:mending=1, minecraft:unbreaking=7}","s":"NETHERITE_PICKAXE|Amethystbrecher|*","p":30000000.0,"a":1}
+{"u":"import-17998","t":1794931560616,"x":"SHEARS|Duoschere|{minecraft:efficiency=5, minecraft:silk_touch=1}","s":"SHEARS|Duoschere|*","p":113334.0,"a":1}
+{"u":"import-110254","t":1794931588423,"x":"SHEARS|Barrierschere|{}","s":"SHEARS|Barrierschere|*","p":8104.0,"a":1}
+{"u":"import-55475","t":1794931608062,"x":"LLAMA_SPAWN_EGG|Lama-Spawn-Egg|{}","s":"LLAMA_SPAWN_EGG|Lama-Spawn-Egg|*","p":25000.5,"a":2}
+{"u":"import-4766","t":1794931613419,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":10000.0,"a":1}
+{"u":"import-39966","t":1794931630700,"x":"NETHERITE_PICKAXE|Amethystbrecher|{minecraft:efficiency=10, minecraft:fortune=4, minecraft:mending=1, minecraft:unbreaking=7}","s":"NETHERITE_PICKAXE|Amethystbrecher|*","p":25000001.0,"a":1}
+{"u":"import-110255","t":1794931688497,"x":"SHEARS|Barrierschere|{}","s":"SHEARS|Barrierschere|*","p":12533.0,"a":1}
+{"u":"import-54064","t":1794931847745,"x":"DIAMOND_HOE|Infinity Hacke|{minecraft:efficiency=3, minecraft:fortune=3}","s":"DIAMOND_HOE|Infinity Hacke|*","p":80001.0,"a":1}
+{"u":"import-13207","t":1794931861301,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE||*","p":50000.0,"a":1}
+{"u":"import-2593","t":1794931967691,"x":"DIAMOND_PICKAXE|OPSUCHT Miner OP-Spitzhacke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:unbreaking=8}","s":"DIAMOND_PICKAXE|OPSUCHT Miner OP-Spitzhacke|*","p":1800001.0,"a":1}
+{"u":"import-25725","t":1794932157455,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Statue|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Statue|*","p":400000.0,"a":1}
+{"u":"import-112395","t":1794932187859,"x":"ORANGE_SHULKER_BOX|Christians-Rüstung|{}","s":"ORANGE_SHULKER_BOX|Christians-Rüstung|*","p":1400000.0,"a":1}
+{"u":"import-25724","t":1794932213347,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Statue|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Statue|*","p":163867.0,"a":1}
+{"u":"import-52369","t":1794932284841,"x":"DIAMOND_LEGGINGS|Phils Jeans|{minecraft:mending=1, minecraft:protection=6, minecraft:swift_sneak=5, minecraft:unbreaking=10}","s":"DIAMOND_LEGGINGS|Phils Jeans|*","p":7000000.0,"a":1}
+{"u":"import-107113","t":1794932309925,"x":"GOLDEN_HORSE_ARMOR|Werwolfsmaske|{minecraft:blast_protection=6, minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=6}","s":"GOLDEN_HORSE_ARMOR|Werwolfsmaske|*","p":650000.0,"a":1}
+{"u":"import-51205","t":1794932358112,"x":"IRON_CHESTPLATE|Legionärsharnisch|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=4}","s":"IRON_CHESTPLATE|Legionärsharnisch|*","p":150000.0,"a":1}
+{"u":"import-47734","t":1794932404485,"x":"GOLDEN_HORSE_ARMOR|Lorbeerkrone|{}","s":"GOLDEN_HORSE_ARMOR|Lorbeerkrone|*","p":310001.0,"a":1}
+{"u":"import-105979","t":1794932542368,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"import-39179","t":1794932603159,"x":"POTION|Eile II Trank|{}","s":"POTION|Eile II Trank|*","p":200.0,"a":1}
+{"u":"import-30723","t":1794932622200,"x":"DIAMOND_HELMET|Shard Helm|{minecraft:aqua_affinity=1, minecraft:mending=1, minecraft:protection=5, minecraft:respiration=3, minecraft:unbreaking=5}","s":"DIAMOND_HELMET|Shard Helm|*","p":6000.0,"a":1}
+{"u":"import-15536","t":1794932670608,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":3888.5,"a":2}
+{"u":"import-81171","t":1794932801746,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Infocenter|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Infocenter|*","p":102002.0,"a":1}
+{"u":"import-110256","t":1794932886700,"x":"SHEARS|Barrierschere|{}","s":"SHEARS|Barrierschere|*","p":100000.0,"a":1}
+{"u":"import-110257","t":1794932900108,"x":"SHEARS|Barrierschere|{}","s":"SHEARS|Barrierschere|*","p":150000.0,"a":1}
+{"u":"import-112397","t":1794933126031,"x":"LIME_SHULKER_BOX|1 Shulker Holzbündel 140k pro stack|{}","s":"LIME_SHULKER_BOX|1 Shulker Holzbündel 140k pro stack|*","p":3780000.0,"a":1}
+{"u":"import-4767","t":1794933236905,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":4001.0,"a":1}
+{"u":"import-43087","t":1794933260137,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":2812.5,"a":64}
+{"u":"import-24094","t":1794933605534,"x":"GOLDEN_HORSE_ARMOR|Propellerhut|{minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=3}","s":"GOLDEN_HORSE_ARMOR|Propellerhut|*","p":150000.0,"a":1}
+{"u":"import-64485","t":1794933720159,"x":"NETHERITE_AXE|SweetDreamzzz Traumspalter|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_AXE|SweetDreamzzz Traumspalter|*","p":100000.0,"a":1}
+{"u":"import-109466","t":1794933748403,"x":"SHEARS|Bedrockschere|{}","s":"SHEARS|Bedrockschere|*","p":480000.0,"a":1}
+{"u":"import-58275","t":1794933986528,"x":"DIAMOND_CHESTPLATE|Lotteriebrustplatte|{minecraft:mending=1, minecraft:protection=4, minecraft:unbreaking=5}","s":"DIAMOND_CHESTPLATE|Lotteriebrustplatte|*","p":75000.0,"a":1}
+{"u":"import-98520","t":1794933993687,"x":"BOW|Erntemeisterbogen|{minecraft:mending=1, minecraft:power=5, minecraft:punch=3, minecraft:unbreaking=4}","s":"BOW|Erntemeisterbogen|*","p":10500.0,"a":1}
+{"u":"import-49822","t":1794934073444,"x":"DIAMOND_BOOTS|.. Flinks Admin-Stiefel ..|{minecraft:depth_strider=5, minecraft:feather_falling=8, minecraft:protection=10, minecraft:soul_speed=5, minecraft:unbreaking=10}","s":"DIAMOND_BOOTS|.. Flinks Admin-Stiefel ..|*","p":1000000.0,"a":1}
+{"u":"import-18812","t":1794934247391,"x":"MACE|ADMIN Banhammer|{minecraft:density=7, minecraft:looting=5, minecraft:mending=1, minecraft:unbreaking=6, minecraft:wind_burst=5}","s":"MACE|ADMIN Banhammer|*","p":1528541.0,"a":1}
+{"u":"import-105980","t":1794934265048,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"import-94887","t":1794934305384,"x":"PAPER|Farming and Hunting Boosterpack 2/5★|{}","s":"PAPER|Farming and Hunting Boosterpack 2/5★|*","p":52500.0,"a":1}
+{"u":"import-97696","t":1794934557580,"x":"GOLDEN_HORSE_ARMOR|Plüsch Schreiter 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Schreiter 1/5★|*","p":7000.0,"a":1}
+{"u":"import-13722","t":1794934560458,"x":"ELYTRA||{minecraft:mending=1}","s":"ELYTRA||*","p":89999.0,"a":1}
+{"u":"import-97544","t":1794934610983,"x":"GOLDEN_HORSE_ARMOR|Verschneite Teestube|{}","s":"GOLDEN_HORSE_ARMOR|Verschneite Teestube|*","p":150000.0,"a":1}
+{"u":"import-98357","t":1794934708453,"x":"GOLDEN_HORSE_ARMOR|Plüsch Katze 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Katze 1/5★|*","p":300000.0,"a":1}
+{"u":"import-101963","t":1794934728488,"x":"DIAMOND_BOOTS|OPBirthSCHUHE #8|{minecraft:feather_falling=8, minecraft:mending=2, minecraft:protection=18, minecraft:unbreaking=8}","s":"DIAMOND_BOOTS|OPBirthSCHUHE #8|*","p":2400000.0,"a":1}
+{"u":"import-103378","t":1794934741679,"x":"DIAMOND_HELMET|OPBirthHELM #8|{minecraft:mending=2, minecraft:protection=15, minecraft:respiration=8, minecraft:unbreaking=10}","s":"DIAMOND_HELMET|OPBirthHELM #8|*","p":2000000.0,"a":1}
+{"u":"import-102885","t":1794934753660,"x":"DIAMOND_HOE|OPBirthHACKE #8|{minecraft:efficiency=18, minecraft:fortune=4, minecraft:unbreaking=12}","s":"DIAMOND_HOE|OPBirthHACKE #8|*","p":450000.0,"a":1}
+{"u":"import-105981","t":1794934929378,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"import-65033","t":1794934986903,"x":"RECOVERY_COMPASS||{}","s":"RECOVERY_COMPASS||*","p":10502.0,"a":1}
+{"u":"import-88049","t":1794935006223,"x":"DIAMOND_PICKAXE|x SUCHT PICKE v2 x|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=6}","s":"DIAMOND_PICKAXE|x SUCHT PICKE v2 x|*","p":15000001.0,"a":1}
+{"u":"import-13208","t":1794935104951,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE||*","p":50001.0,"a":1}
+{"u":"import-81505","t":1794935189319,"x":"GOLDEN_HORSE_ARMOR|Geistersamurai|{}","s":"GOLDEN_HORSE_ARMOR|Geistersamurai|*","p":3060303.0,"a":1}
+{"u":"import-46012","t":1794935215115,"x":"GOLDEN_HORSE_ARMOR|OP Jet|{}","s":"GOLDEN_HORSE_ARMOR|OP Jet|*","p":15000001.0,"a":1}
+{"u":"import-20815","t":1794935317568,"x":"NETHERITE_SWORD|Hades Seelensense|{minecraft:fire_aspect=6, minecraft:mending=2, minecraft:sharpness=7, minecraft:sweeping_edge=6, minecraft:unbreaking=6}","s":"NETHERITE_SWORD|Hades Seelensense|*","p":500000.0,"a":1}
+{"u":"import-21018","t":1794935363105,"x":"GREEN_SHULKER_BOX|Holzfäller Paket|{}","s":"GREEN_SHULKER_BOX|Holzfäller Paket|*","p":216490.0,"a":1}
+{"u":"import-20816","t":1794935371341,"x":"NETHERITE_SWORD|Hades Seelensense|{minecraft:fire_aspect=6, minecraft:mending=2, minecraft:sharpness=7, minecraft:sweeping_edge=6, minecraft:unbreaking=6}","s":"NETHERITE_SWORD|Hades Seelensense|*","p":34219.0,"a":1}
+{"u":"import-719","t":1794935455696,"x":"GRAY_BUNDLE|Boosterpack Bundle|{}","s":"GRAY_BUNDLE|Boosterpack Bundle|*","p":3.0,"a":1}
+{"u":"import-720","t":1794935486628,"x":"LIGHT_GRAY_BUNDLE|Boosterpack Bundle|{}","s":"LIGHT_GRAY_BUNDLE|Boosterpack Bundle|*","p":3.0,"a":1}
+{"u":"import-79565","t":1794935611155,"x":"NETHERITE_HOE|Krabbenhacke|{minecraft:efficiency=6, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_HOE|Krabbenhacke|*","p":200000.0,"a":1}
+{"u":"import-16454","t":1794935614994,"x":"GOLDEN_HORSE_ARMOR|✳ Sonnen Talisman ✳|{}","s":"GOLDEN_HORSE_ARMOR|✳ Sonnen Talisman ✳|*","p":72931.0,"a":1}
+{"u":"import-52425","t":1794935622109,"x":"BRUSH|Sommerlicher Pinsel|{minecraft:fortune=4}","s":"BRUSH|Sommerlicher Pinsel|*","p":500.0,"a":1}
+{"u":"import-48452","t":1794935630546,"x":"TRIDENT|Tiefseezorn|{minecraft:impaling=6, minecraft:loyalty=3, minecraft:mending=1, minecraft:riptide=4, minecraft:unbreaking=7}","s":"TRIDENT|Tiefseezorn|*","p":104040.0,"a":1}
+{"u":"import-54741","t":1794935637937,"x":"SHEARS|Kaktus Cutter|{}","s":"SHEARS|Kaktus Cutter|*","p":100000.0,"a":1}
+{"u":"import-49215","t":1794935645103,"x":"GOLDEN_HORSE_ARMOR|Knochenmehlsack|{}","s":"GOLDEN_HORSE_ARMOR|Knochenmehlsack|*","p":601000.0,"a":1}
+{"u":"import-53502","t":1794935653357,"x":"GOLDEN_SHOVEL|Sandkastenschaufel|{minecraft:efficiency=10, minecraft:mending=1, minecraft:unbreaking=8}","s":"GOLDEN_SHOVEL|Sandkastenschaufel|*","p":50000.0,"a":1}
+{"u":"import-49032","t":1794935661500,"x":"NETHERITE_HOE|Tiki-Hacke|{minecraft:efficiency=10, minecraft:mending=1, minecraft:unbreaking=7}","s":"NETHERITE_HOE|Tiki-Hacke|*","p":29508.0,"a":1}
+{"u":"import-46344","t":1794935672503,"x":"DRIED_GHAST||{}","s":"DRIED_GHAST||*","p":97999.0,"a":1}
+{"u":"import-46345","t":1794935678748,"x":"DRIED_GHAST||{}","s":"DRIED_GHAST||*","p":50000.0,"a":2}
+{"u":"import-46346","t":1794935695065,"x":"DRIED_GHAST||{}","s":"DRIED_GHAST||*","p":100000.0,"a":1}
+{"u":"import-46347","t":1794935700440,"x":"DRIED_GHAST||{}","s":"DRIED_GHAST||*","p":100000.0,"a":1}
+{"u":"import-29834","t":1794935712613,"x":"SNIFFER_EGG||{}","s":"SNIFFER_EGG||*","p":1299.9,"a":10}
+{"u":"import-18679","t":1794935757646,"x":"NETHERITE_SWORD|Nachtkatana|{minecraft:mending=2, minecraft:sharpness=5, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Nachtkatana|*","p":66322.0,"a":1}
+{"u":"import-43088","t":1794935790106,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":1624.25,"a":64}
+{"u":"import-11229","t":1794935804061,"x":"NETHERITE_SWORD|Emmys Herzstab|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=6, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Emmys Herzstab|*","p":250000.0,"a":1}
+{"u":"import-43089","t":1794935822157,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":386.0,"a":27}
+{"u":"import-22024","t":1794935872840,"x":"STICK|OP MobStick|{}","s":"STICK|OP MobStick|*","p":278000.0,"a":1}
+{"u":"import-22025","t":1794935916927,"x":"STICK|OP MobStick|{}","s":"STICK|OP MobStick|*","p":6.0,"a":1}
+{"u":"import-33689","t":1794936014501,"x":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|*","p":150000.0,"a":1}
+{"u":"import-24095","t":1794936022145,"x":"GOLDEN_HORSE_ARMOR|Propellerhut|{minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=3}","s":"GOLDEN_HORSE_ARMOR|Propellerhut|*","p":45000.0,"a":1}
+{"u":"import-29942","t":1794936110593,"x":"DRAGON_EGG||{}","s":"DRAGON_EGG||*","p":79999.0,"a":1}
+{"u":"import-29943","t":1794936159140,"x":"DRAGON_EGG||{}","s":"DRAGON_EGG||*","p":27000.0,"a":1}
+{"u":"import-111939","t":1794936161136,"x":"GOLDEN_HORSE_ARMOR|Plüsch Shiny Klarabella 5/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Shiny Klarabella 5/5★|*","p":10000000.0,"a":1}
+{"u":"import-112144","t":1794936164003,"x":"PAPER|CB4Opsh,ExpFarmFree/sw Magic|{}","s":"PAPER|CB4Opsh,ExpFarmFree/sw Magic|*","p":5789.0,"a":1}
+{"u":"import-97264","t":1794936257433,"x":"GOLDEN_HORSE_ARMOR|Plüsch Diener 3/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Diener 3/5★|*","p":600000.0,"a":1}
+{"u":"import-112143","t":1794936279465,"x":"PAPER|CB4Opsh,ExpFarmFree/sw Magic|{}","s":"PAPER|CB4Opsh,ExpFarmFree/sw Magic|*","p":5789.0,"a":1}
+{"u":"import-82259","t":1794936302679,"x":"DIAMOND_SHOVEL|Hummerschaufel|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=2, minecraft:unbreaking=5}","s":"DIAMOND_SHOVEL|Hummerschaufel|*","p":150000.0,"a":1}
+{"u":"import-111599","t":1794936328139,"x":"GOLDEN_HORSE_ARMOR|Plüsch Wüstenzombie 3/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Wüstenzombie 3/5★|*","p":600000.0,"a":1}
+{"u":"import-45100","t":1794936329288,"x":"NETHERITE_SWORD|SweetDreamzzz Traumschwert|{minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=5, minecraft:sweeping_edge=3, minecraft:unbreaking=3}","s":"NETHERITE_SWORD|SweetDreamzzz Traumschwert|*","p":133333.0,"a":1}
+{"u":"import-106359","t":1794936406442,"x":"GOLDEN_HORSE_ARMOR|Plüsch Kamel 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Kamel 1/5★|*","p":150000.0,"a":1}
+{"u":"import-13209","t":1794936527404,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE||*","p":60000.0,"a":1}
+{"u":"import-69994","t":1794936579687,"x":"NETHERITE_SWORD|Blitzbringer|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=6, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Blitzbringer|*","p":2000000.0,"a":1}
+{"u":"import-5355","t":1794936611443,"x":"BOW|Höllenbogen|{minecraft:flame=7, minecraft:mending=2, minecraft:power=7, minecraft:unbreaking=5}","s":"BOW|Höllenbogen|*","p":200001.0,"a":1}
+{"u":"import-8451","t":1794936623212,"x":"NETHERITE_HOE|Höllenhacke|{minecraft:efficiency=7, minecraft:fire_aspect=7, minecraft:mending=2, minecraft:unbreaking=5}","s":"NETHERITE_HOE|Höllenhacke|*","p":31502.0,"a":1}
+{"u":"import-67931","t":1794936634851,"x":"NETHERITE_SHOVEL|Strandschaufel|{minecraft:efficiency=5, minecraft:mending=1, minecraft:unbreaking=3}","s":"NETHERITE_SHOVEL|Strandschaufel|*","p":70001.0,"a":1}
+{"u":"import-39376","t":1794936647421,"x":"NETHERITE_PICKAXE|Eisbrecherpicke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Eisbrecherpicke|*","p":270613.0,"a":1}
+{"u":"import-108365","t":1794936653748,"x":"NETHERITE_SWORD|Slowfallingzepter|{}","s":"NETHERITE_SWORD|Slowfallingzepter|*","p":17365.0,"a":1}
+{"u":"import-2885","t":1794936663986,"x":"NETHERITE_PICKAXE|Glowstonespitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Glowstonespitzhacke|*","p":350001.0,"a":1}
+{"u":"import-19702","t":1794936673830,"x":"FIREWORK_ROCKET|Mini Rakete|{}","s":"FIREWORK_ROCKET|Mini Rakete|*","p":31502.0,"a":1}
+{"u":"import-28436","t":1794936673830,"x":"NETHERITE_SWORD|Zombieklinge|{minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Zombieklinge|*","p":102002.0,"a":1}
+{"u":"import-31614","t":1794936699023,"x":"NETHERITE_SWORD|Glücksklinge|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=6, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Glücksklinge|*","p":350000.0,"a":1}
+{"u":"import-30724","t":1794936713022,"x":"DIAMOND_HELMET|Shard Helm|{minecraft:aqua_affinity=1, minecraft:mending=1, minecraft:protection=5, minecraft:respiration=3, minecraft:unbreaking=5}","s":"DIAMOND_HELMET|Shard Helm|*","p":75000.0,"a":1}
+{"u":"import-19704","t":1794936727002,"x":"FIREWORK_ROCKET|Mini Rakete|{}","s":"FIREWORK_ROCKET|Mini Rakete|*","p":30001.0,"a":1}
+{"u":"import-22549","t":1794936729650,"x":"TOTEM_OF_UNDYING|Unsichtbarkeitstalisman|{}","s":"TOTEM_OF_UNDYING|Unsichtbarkeitstalisman|*","p":400000.0,"a":1}
+{"u":"import-28437","t":1794936733226,"x":"NETHERITE_SWORD|Zombieklinge|{minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Zombieklinge|*","p":109246.0,"a":1}
+{"u":"import-19705","t":1794936733764,"x":"FIREWORK_ROCKET|Mini Rakete|{}","s":"FIREWORK_ROCKET|Mini Rakete|*","p":33078.0,"a":1}
+{"u":"import-68353","t":1794936738004,"x":"NETHERITE_AXE|Berserkeraxt|{minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Berserkeraxt|*","p":50001.0,"a":1}
+{"u":"import-23811","t":1794936753965,"x":"GOLDEN_HORSE_ARMOR|x Emmy´s Flügel x|{minecraft:fire_protection=5, minecraft:mending=1, minecraft:thorns=4, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|x Emmy´s Flügel x|*","p":418000.0,"a":1}
+{"u":"import-22548","t":1794936758898,"x":"TOTEM_OF_UNDYING|Unsichtbarkeitstalisman|{}","s":"TOTEM_OF_UNDYING|Unsichtbarkeitstalisman|*","p":260000.0,"a":1}
+{"u":"import-90041","t":1794936765452,"x":"GOLDEN_HORSE_ARMOR|Aero-Kokon|{}","s":"GOLDEN_HORSE_ARMOR|Aero-Kokon|*","p":100001.0,"a":1}
+{"u":"import-3454","t":1794936767674,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":49999.0,"a":1}
+{"u":"import-33690","t":1794936775844,"x":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|*","p":102002.0,"a":1}
+{"u":"import-11342","t":1794936785205,"x":"DIAMOND_CHESTPLATE||{}","s":"DIAMOND_CHESTPLATE||*","p":4000.0,"a":1}
+{"u":"import-26357","t":1794936792014,"x":"GOLDEN_HORSE_ARMOR|Elementarhandschuh|{}","s":"GOLDEN_HORSE_ARMOR|Elementarhandschuh|*","p":3000001.0,"a":1}
+{"u":"import-53751","t":1794936797081,"x":"DIAMOND_BOOTS||{minecraft:protection=2, minecraft:unbreaking=3}","s":"DIAMOND_BOOTS||*","p":10000.0,"a":1}
+{"u":"import-68354","t":1794936822361,"x":"NETHERITE_AXE|Berserkeraxt|{minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Berserkeraxt|*","p":52502.0,"a":1}
+{"u":"import-38506","t":1794936850370,"x":"NETHERITE_INGOT||{}","s":"NETHERITE_INGOT||*","p":12500.0,"a":4}
+{"u":"import-82332","t":1794936852912,"x":"PAPER|Grosser Mastery Fisch 4/5★|{}","s":"PAPER|Grosser Mastery Fisch 4/5★|*","p":11025.0,"a":1}
+{"u":"import-98008","t":1794936872871,"x":"PAPER|Reh 1/5★|{}","s":"PAPER|Reh 1/5★|*","p":1000.0,"a":1}
+{"u":"import-110117","t":1794936884233,"x":"GOLDEN_HORSE_ARMOR|Schutzgeist Talisman|{}","s":"GOLDEN_HORSE_ARMOR|Schutzgeist Talisman|*","p":150000.0,"a":1}
+{"u":"import-1357","t":1794936912859,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":2500000.0,"a":1}
+{"u":"import-3453","t":1794936929645,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":1103.0,"a":1}
+{"u":"import-19706","t":1794936950611,"x":"FIREWORK_ROCKET|Mini Rakete|{}","s":"FIREWORK_ROCKET|Mini Rakete|*","p":100000.0,"a":1}
+{"u":"import-33691","t":1794936952563,"x":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|*","p":114709.0,"a":1}
+{"u":"import-36179","t":1794936958944,"x":"GOLDEN_HORSE_ARMOR|Minenarbeiter 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Minenarbeiter 1/5★|*","p":5000.0,"a":1}
+{"u":"import-19703","t":1794936997428,"x":"FIREWORK_ROCKET|Mini Rakete|{}","s":"FIREWORK_ROCKET|Mini Rakete|*","p":15750.0,"a":1}
+{"u":"import-23554","t":1794937002655,"x":"GOLDEN_HORSE_ARMOR|Fischer 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Fischer 1/5★|*","p":5000.0,"a":1}
+{"u":"import-33692","t":1794937049371,"x":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|*","p":117004.0,"a":1}
+{"u":"import-39822","t":1794937085823,"x":"TOTEM_OF_UNDYING|Kleiner Beschützer Marcel|{}","s":"TOTEM_OF_UNDYING|Kleiner Beschützer Marcel|*","p":30000.0,"a":1}
+{"u":"import-12469","t":1794937157713,"x":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|{}","s":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|*","p":3000000.0,"a":1}
+{"u":"import-12470","t":1794937260739,"x":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|{}","s":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|*","p":2000001.0,"a":1}
+{"u":"import-60931","t":1794937288047,"x":"TNT_MINECART|SkyGuyTVs Minecart|{}","s":"TNT_MINECART|SkyGuyTVs Minecart|*","p":100000.0,"a":1}
+{"u":"import-23395","t":1794937366507,"x":"SUNFLOWER|Sonnenblume|{}","s":"SUNFLOWER|Sonnenblume|*","p":5000.0,"a":1}
+{"u":"import-15537","t":1794937412212,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":3888.5,"a":2}
+{"u":"import-15538","t":1794937427903,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":3888.5,"a":2}
+{"u":"import-68355","t":1794937480803,"x":"NETHERITE_AXE|Berserkeraxt|{minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Berserkeraxt|*","p":70000.0,"a":1}
+{"u":"import-15232","t":1794937507653,"x":"GOLDEN_HORSE_ARMOR|Geodenlokalisator|{}","s":"GOLDEN_HORSE_ARMOR|Geodenlokalisator|*","p":300001.0,"a":1}
+{"u":"import-109467","t":1794937539562,"x":"SHEARS|Bedrockschere|{}","s":"SHEARS|Bedrockschere|*","p":250000.0,"a":1}
+{"u":"import-53922","t":1794937683965,"x":"SHIELD|OPSUCHT Jäger Schild|{minecraft:mending=1, minecraft:unbreaking=3}","s":"SHIELD|OPSUCHT Jäger Schild|*","p":17000.0,"a":1}
+{"u":"import-6788","t":1794937839827,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
+{"u":"import-10325","t":1794937848836,"x":"NETHERITE_PICKAXE||{minecraft:efficiency=5, minecraft:fortune=3, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE||*","p":70001.0,"a":1}
+{"u":"import-10326","t":1794937860542,"x":"NETHERITE_PICKAXE||{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE||*","p":70001.0,"a":1}
+{"u":"import-10327","t":1794937878178,"x":"NETHERITE_PICKAXE||{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE||*","p":70001.0,"a":1}
+{"u":"import-12067","t":1794937926112,"x":"APPLE|Zwergenpilz|{}","s":"APPLE|Zwergenpilz|*","p":1000.0,"a":10}
+{"u":"import-3455","t":1794937961402,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":2205.0,"a":1}
+{"u":"import-6184","t":1794937961402,"x":"NETHERITE_CHESTPLATE|Normale ★ Brust|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_CHESTPLATE|Normale ★ Brust|*","p":2100.0,"a":1}
+{"u":"import-6185","t":1794938002564,"x":"NETHERITE_CHESTPLATE|Normale ★ Brust|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_CHESTPLATE|Normale ★ Brust|*","p":2500.0,"a":1}
+{"u":"import-3456","t":1794938070057,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":2625.0,"a":1}
+{"u":"import-6186","t":1794938105065,"x":"NETHERITE_CHESTPLATE|Normale ★ Brust|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_CHESTPLATE|Normale ★ Brust|*","p":2625.0,"a":1}
+{"u":"import-3457","t":1794938187312,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":10000.0,"a":1}
+{"u":"import-3458","t":1794938315826,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":15000.0,"a":1}
+{"u":"import-97784","t":1794938372912,"x":"SHIELD|Erntemeisterschild|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=4}","s":"SHIELD|Erntemeisterschild|*","p":10000.0,"a":1}
+{"u":"import-111847","t":1794938380949,"x":"SHEARS|Kerzenschneider|{}","s":"SHEARS|Kerzenschneider|*","p":60000.0,"a":1}
+{"u":"import-3459","t":1794938387416,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":25000.0,"a":1}
+{"u":"import-96427","t":1794938416350,"x":"PAPER|Wildschwein 1/5★|{}","s":"PAPER|Wildschwein 1/5★|*","p":1100.0,"a":1}
+{"u":"import-95411","t":1794938431154,"x":"GOLDEN_HORSE_ARMOR|Plüsch Tropenfisch 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Tropenfisch 1/5★|*","p":105000.0,"a":1}
+{"u":"import-99071","t":1794938434196,"x":"PAPER|Weisskopfseeadler 1/5★|{}","s":"PAPER|Weisskopfseeadler 1/5★|*","p":1100.0,"a":1}
+{"u":"import-106502","t":1794938437701,"x":"GOLDEN_HORSE_ARMOR|Plüsch Fuchs 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Fuchs 1/5★|*","p":159182.0,"a":1}
+{"u":"import-97416","t":1794938445016,"x":"GOLDEN_HORSE_ARMOR|Plüsch Nichtsnutz 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Nichtsnutz 1/5★|*","p":106029.0,"a":1}
+{"u":"import-97783","t":1794938475702,"x":"SHIELD|Erntemeisterschild|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=4}","s":"SHIELD|Erntemeisterschild|*","p":5001.0,"a":1}
+{"u":"import-107004","t":1794938475702,"x":"DIAMOND_PICKAXE|Erntemeisterspitzhacke|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=4}","s":"DIAMOND_PICKAXE|Erntemeisterspitzhacke|*","p":23153.0,"a":1}
+{"u":"import-99526","t":1794938506028,"x":"NETHERITE_AXE|Jägeraxt|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=2, minecraft:unbreaking=6}","s":"NETHERITE_AXE|Jägeraxt|*","p":59391.0,"a":1}
+{"u":"import-98623","t":1794938506471,"x":"GOLDEN_HORSE_ARMOR|Plüsch Kabeljau 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Kabeljau 1/5★|*","p":150000.0,"a":1}
+{"u":"import-5696","t":1794938538794,"x":"NETHERITE_HELMET|Normaler ★ Helm|{minecraft:mending=1, minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_HELMET|Normaler ★ Helm|*","p":20000.0,"a":1}
+{"u":"import-13210","t":1794938547231,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=4, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE||*","p":50001.0,"a":1}
+{"u":"import-97417","t":1794938556012,"x":"GOLDEN_HORSE_ARMOR|Plüsch Nichtsnutz 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Nichtsnutz 1/5★|*","p":108150.0,"a":1}
+{"u":"import-98622","t":1794938558261,"x":"GOLDEN_HORSE_ARMOR|Plüsch Kabeljau 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Kabeljau 1/5★|*","p":50001.0,"a":1}
+{"u":"import-15539","t":1794938565337,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":3888.5,"a":2}
+{"u":"import-107005","t":1794938577113,"x":"DIAMOND_PICKAXE|Erntemeisterspitzhacke|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=4}","s":"DIAMOND_PICKAXE|Erntemeisterspitzhacke|*","p":24311.0,"a":1}
+{"u":"import-45206","t":1794938640883,"x":"GOLDEN_HORSE_ARMOR|DJ NPC|{}","s":"GOLDEN_HORSE_ARMOR|DJ NPC|*","p":2200000.0,"a":1}
+{"u":"import-106943","t":1794938649989,"x":"GOLDEN_HORSE_ARMOR|Plüsch Verwüster 3/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Verwüster 3/5★|*","p":400001.0,"a":1}
+{"u":"import-3460","t":1794938658560,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":20000.0,"a":1}
+{"u":"import-3973","t":1794938698377,"x":"NETHERITE_BOOTS|Normale ★ Schuhe|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_BOOTS|Normale ★ Schuhe|*","p":15000.0,"a":1}
+{"u":"import-4768","t":1794938714696,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":3000.0,"a":1}
+{"u":"import-51206","t":1794938827972,"x":"IRON_CHESTPLATE|Legionärsharnisch|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=4}","s":"IRON_CHESTPLATE|Legionärsharnisch|*","p":250000.0,"a":1}
+{"u":"import-17999","t":1794938868657,"x":"SHEARS|Duoschere|{minecraft:efficiency=5, minecraft:silk_touch=1}","s":"SHEARS|Duoschere|*","p":50000.0,"a":1}
+{"u":"import-6789","t":1794938967566,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
+{"u":"import-98757","t":1794938987886,"x":"GOLDEN_HORSE_ARMOR|Plüsch Gürteltier 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Gürteltier 1/5★|*","p":10000.0,"a":1}
+{"u":"import-95178","t":1794939015447,"x":"GOLDEN_HORSE_ARMOR|Plüsch Lachs 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Lachs 1/5★|*","p":10000.0,"a":1}
+{"u":"import-110961","t":1794939094424,"x":"SHIELD|Yetischild|{minecraft:mending=1, minecraft:unbreaking=5}","s":"SHIELD|Yetischild|*","p":90000.0,"a":1}
+{"u":"import-97545","t":1794939131812,"x":"GOLDEN_HORSE_ARMOR|Verschneite Teestube|{}","s":"GOLDEN_HORSE_ARMOR|Verschneite Teestube|*","p":400001.0,"a":1}
+{"u":"import-23655","t":1794939248932,"x":"NETHERITE_AXE||{minecraft:efficiency=2, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=1}","s":"NETHERITE_AXE||*","p":30000.0,"a":1}
+{"u":"import-4769","t":1794939310582,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":5000.0,"a":1}
+{"u":"import-109286","t":1794939409422,"x":"NETHERITE_HOE|Yetihacke|{minecraft:efficiency=6, minecraft:mending=2, minecraft:unbreaking=4}","s":"NETHERITE_HOE|Yetihacke|*","p":100000.0,"a":1}
+{"u":"import-45569","t":1794939439495,"x":"DIAMOND_CHESTPLATE|Shard Brustplatte|{minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=5}","s":"DIAMOND_CHESTPLATE|Shard Brustplatte|*","p":20000.0,"a":1}
+{"u":"import-109285","t":1794939496370,"x":"NETHERITE_HOE|Yetihacke|{minecraft:efficiency=6, minecraft:mending=2, minecraft:unbreaking=4}","s":"NETHERITE_HOE|Yetihacke|*","p":100000.0,"a":1}
+{"u":"import-96428","t":1794939516259,"x":"PAPER|Wildschwein 1/5★|{}","s":"PAPER|Wildschwein 1/5★|*","p":333.33,"a":3}
+{"u":"import-45568","t":1794939517702,"x":"DIAMOND_CHESTPLATE|Shard Brustplatte|{minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=5}","s":"DIAMOND_CHESTPLATE|Shard Brustplatte|*","p":15001.0,"a":1}
+{"u":"import-109283","t":1794939517702,"x":"NETHERITE_HOE|Yetihacke|{minecraft:efficiency=6, minecraft:mending=2, minecraft:unbreaking=4}","s":"NETHERITE_HOE|Yetihacke|*","p":20000.0,"a":1}
+{"u":"import-109284","t":1794939517702,"x":"NETHERITE_HOE|Yetihacke|{minecraft:efficiency=6, minecraft:mending=2, minecraft:unbreaking=4}","s":"NETHERITE_HOE|Yetihacke|*","p":20000.0,"a":1}
+{"u":"import-106360","t":1794939611665,"x":"GOLDEN_HORSE_ARMOR|Plüsch Kamel 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Kamel 1/5★|*","p":52500.0,"a":1}
+{"u":"import-8878","t":1794939612100,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":15000.0,"a":1}
+{"u":"import-108138","t":1794939614514,"x":"GOLDEN_HORSE_ARMOR|Maßband|{}","s":"GOLDEN_HORSE_ARMOR|Maßband|*","p":350000.0,"a":1}
+{"u":"import-8879","t":1794939700072,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":8001.0,"a":1}
+{"u":"import-77711","t":1794939741209,"x":"NETHERITE_AXE|Axolotlaxt|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=8}","s":"NETHERITE_AXE|Axolotlaxt|*","p":80000000.0,"a":1}
+{"u":"import-2886","t":1794939761825,"x":"NETHERITE_PICKAXE|Glowstonespitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Glowstonespitzhacke|*","p":300000.0,"a":1}
+{"u":"import-48259","t":1794939788911,"x":"ENCHANTED_GOLDEN_APPLE||{}","s":"ENCHANTED_GOLDEN_APPLE||*","p":1763.44,"a":59}
+{"u":"import-44239","t":1794939791402,"x":"TOTEM_OF_UNDYING|Lebkuchen Christian|{}","s":"TOTEM_OF_UNDYING|Lebkuchen Christian|*","p":100001.0,"a":1}
+{"u":"import-98669","t":1794939817830,"x":"GOLDEN_HORSE_ARMOR|Plüsch Piglin 3/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Piglin 3/5★|*","p":2100.0,"a":1}
+{"u":"import-100267","t":1794939817830,"x":"GOLDEN_HORSE_ARMOR|Plüsch Pilzkuh 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Pilzkuh 2/5★|*","p":110409.0,"a":1}
+{"u":"import-33693","t":1794939845949,"x":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|*","p":102000.0,"a":1}
+{"u":"import-98670","t":1794939883075,"x":"GOLDEN_HORSE_ARMOR|Plüsch Piglin 3/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Piglin 3/5★|*","p":150000.0,"a":1}
+{"u":"import-100268","t":1794939883075,"x":"GOLDEN_HORSE_ARMOR|Plüsch Pilzkuh 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Pilzkuh 2/5★|*","p":250000.0,"a":1}
+{"u":"import-49056","t":1794939970537,"x":"GREEN_SHULKER_BOX|OPSUCHT Gräber Rucksack|{}","s":"GREEN_SHULKER_BOX|OPSUCHT Gräber Rucksack|*","p":120000.0,"a":1}
+{"u":"import-100269","t":1794939986662,"x":"GOLDEN_HORSE_ARMOR|Plüsch Pilzkuh 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Pilzkuh 2/5★|*","p":350000.0,"a":1}
+{"u":"import-98671","t":1794939987578,"x":"GOLDEN_HORSE_ARMOR|Plüsch Piglin 3/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Piglin 3/5★|*","p":153000.0,"a":1}
+{"u":"import-110882","t":1794940114277,"x":"IRON_LEGGINGS|Yetihose|{minecraft:mending=1, minecraft:protection=4, minecraft:unbreaking=5}","s":"IRON_LEGGINGS|Yetihose|*","p":300001.0,"a":1}
+{"u":"import-54590","t":1794940138045,"x":"AXOLOTL_BUCKET||{}","s":"AXOLOTL_BUCKET||*","p":19999.0,"a":1}
+{"u":"import-77247","t":1794940243998,"x":"NETHERITE_SWORD|Kunai|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"NETHERITE_SWORD|Kunai|*","p":100000.0,"a":1}
+{"u":"import-65796","t":1794940328503,"x":"IRON_CHESTPLATE|Schlangenbrustplatte|{minecraft:mending=2, minecraft:protection=9, minecraft:unbreaking=20}","s":"IRON_CHESTPLATE|Schlangenbrustplatte|*","p":150001.0,"a":1}
+{"u":"import-3974","t":1794940364089,"x":"NETHERITE_BOOTS|Normale ★ Schuhe|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_BOOTS|Normale ★ Schuhe|*","p":15000.0,"a":1}
+{"u":"import-21378","t":1794940367301,"x":"PAPER|Spawnersplitter|{}","s":"PAPER|Spawnersplitter|*","p":570000.0,"a":1}
+{"u":"import-68356","t":1794940387436,"x":"NETHERITE_AXE|Berserkeraxt|{minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Berserkeraxt|*","p":75001.0,"a":1}
+{"u":"import-1358","t":1794940416912,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":2500000.0,"a":1}
+{"u":"import-112398","t":1794940496560,"x":"NETHERITE_SWORD|Mobfarmschwert v2|{minecraft:bane_of_arthropods=6, minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=8, minecraft:smite=6, minecraft:sweeping_edge=6, minecraft:unbreaking=3}","s":"NETHERITE_SWORD|Mobfarmschwert v2|*","p":2000000.0,"a":1}
+{"u":"import-33274","t":1794940512463,"x":"DIAMOND_PICKAXE|Businezz Modpicke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"DIAMOND_PICKAXE|Businezz Modpicke|*","p":788316.0,"a":1}
+{"u":"import-48947","t":1794940530752,"x":"NETHERITE_BOOTS|Federschuhe|{minecraft:depth_strider=3, minecraft:mending=1, minecraft:protection=4, minecraft:soul_speed=3, minecraft:unbreaking=3}","s":"NETHERITE_BOOTS|Federschuhe|*","p":250000.0,"a":1}
+{"u":"import-112400","t":1794940556362,"x":"NETHERITE_SWORD|SOMMER Schwert|{minecraft:fire_aspect=10, minecraft:knockback=2, minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=8, minecraft:sweeping_edge=3, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|SOMMER Schwert|*","p":1020100.0,"a":1}
+{"u":"import-12851","t":1794940575268,"x":"GOLDEN_HORSE_ARMOR|Thanos Handschuh|{}","s":"GOLDEN_HORSE_ARMOR|Thanos Handschuh|*","p":510000.0,"a":1}
+{"u":"import-94888","t":1794940596338,"x":"PAPER|Farming and Hunting Boosterpack 2/5★|{}","s":"PAPER|Farming and Hunting Boosterpack 2/5★|*","p":40000.0,"a":1}
+{"u":"import-112399","t":1794940600859,"x":"NETHERITE_CHESTPLATE|x● Devins Brustplatte v3 ●x|{minecraft:fire_protection=7, minecraft:mending=1, minecraft:protection=10, minecraft:respiration=7, minecraft:thorns=4, minecraft:unbreaking=8}","s":"NETHERITE_CHESTPLATE|x● Devins Brustplatte v3 ●x|*","p":1900000.0,"a":1}
+{"u":"import-33275","t":1794940614400,"x":"DIAMOND_PICKAXE|Businezz Modpicke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"DIAMOND_PICKAXE|Businezz Modpicke|*","p":1050000.0,"a":1}
+{"u":"import-112401","t":1794940615371,"x":"SHULKER_BOX|DHL Päckchen|{}","s":"SHULKER_BOX|DHL Päckchen|*","p":500000.0,"a":1}
+{"u":"import-1359","t":1794940667876,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":2000000.0,"a":1}
+{"u":"import-51606","t":1794940678705,"x":"EGG|Kiesbombe|{}","s":"EGG|Kiesbombe|*","p":2100.0,"a":1}
+{"u":"import-33276","t":1794940689300,"x":"DIAMOND_PICKAXE|Businezz Modpicke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"DIAMOND_PICKAXE|Businezz Modpicke|*","p":1100000.0,"a":1}
+{"u":"import-48260","t":1794940693188,"x":"ENCHANTED_GOLDEN_APPLE||{}","s":"ENCHANTED_GOLDEN_APPLE||*","p":1691.31,"a":64}
+{"u":"import-19708","t":1794940707105,"x":"FIREWORK_ROCKET|Mini Rakete|{}","s":"FIREWORK_ROCKET|Mini Rakete|*","p":100000.0,"a":1}
+{"u":"import-19707","t":1794940733218,"x":"FIREWORK_ROCKET|Mini Rakete|{}","s":"FIREWORK_ROCKET|Mini Rakete|*","p":15752.0,"a":1}
+{"u":"import-59541","t":1794940738432,"x":"GOLDEN_HORSE_ARMOR|Gletscherhelm|{minecraft:aqua_affinity=1, minecraft:mending=1, minecraft:protection=6, minecraft:respiration=3, minecraft:sharpness=6, minecraft:unbreaking=4}","s":"GOLDEN_HORSE_ARMOR|Gletscherhelm|*","p":150000.0,"a":1}
+{"u":"import-36054","t":1794940916316,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":1000.0,"a":10}
+{"u":"import-40968","t":1794940927981,"x":"GOLDEN_HORSE_ARMOR|X Will's Helm X|{minecraft:mending=2, minecraft:protection=8, minecraft:thorns=7, minecraft:unbreaking=12}","s":"GOLDEN_HORSE_ARMOR|X Will's Helm X|*","p":599000.0,"a":1}
+{"u":"import-30273","t":1794940930154,"x":"GOLDEN_HORSE_ARMOR|Oxidtalisman|{}","s":"GOLDEN_HORSE_ARMOR|Oxidtalisman|*","p":50000.0,"a":1}
+{"u":"import-55732","t":1794941002043,"x":"GOLDEN_HORSE_ARMOR|Legionärshelm|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=4}","s":"GOLDEN_HORSE_ARMOR|Legionärshelm|*","p":350000.0,"a":1}
+{"u":"import-68867","t":1794941013245,"x":"GOLDEN_HORSE_ARMOR|Klebehand|{}","s":"GOLDEN_HORSE_ARMOR|Klebehand|*","p":90000.0,"a":1}
+{"u":"import-68866","t":1794941077674,"x":"GOLDEN_HORSE_ARMOR|Klebehand|{}","s":"GOLDEN_HORSE_ARMOR|Klebehand|*","p":50001.0,"a":1}
+{"u":"import-26358","t":1794941115700,"x":"GOLDEN_HORSE_ARMOR|Elementarhandschuh|{}","s":"GOLDEN_HORSE_ARMOR|Elementarhandschuh|*","p":5000000.0,"a":1}
+{"u":"import-1361","t":1794941117259,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":3250000.0,"a":1}
+{"u":"import-1360","t":1794941197046,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":2750001.0,"a":1}
+{"u":"import-23285","t":1794941205177,"x":"NETHERITE_SWORD|Kirschblütenfächer|{minecraft:fire_aspect=2, minecraft:knockback=2, minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"NETHERITE_SWORD|Kirschblütenfächer|*","p":550000.0,"a":1}
+{"u":"import-11230","t":1794941298181,"x":"NETHERITE_SWORD|Emmys Herzstab|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=6, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Emmys Herzstab|*","p":260000.0,"a":1}
+{"u":"import-92561","t":1794941384721,"x":"FISHING_ROD|Witherangel|{minecraft:luck_of_the_sea=5, minecraft:lure=5, minecraft:mending=1, minecraft:unbreaking=6}","s":"FISHING_ROD|Witherangel|*","p":150000.0,"a":1}
+{"u":"import-111242","t":1794941574651,"x":"FISHING_ROD|Yetiangel|{minecraft:luck_of_the_sea=5, minecraft:lure=5, minecraft:mending=1, minecraft:unbreaking=6}","s":"FISHING_ROD|Yetiangel|*","p":320000.0,"a":1}
+{"u":"import-2383","t":1794941615428,"x":"NETHERITE_AXE|Shard Timber Axt|{minecraft:efficiency=8, minecraft:unbreaking=50}","s":"NETHERITE_AXE|Shard Timber Axt|*","p":1111111.0,"a":1}
+{"u":"import-12852","t":1794941725738,"x":"GOLDEN_HORSE_ARMOR|Thanos Handschuh|{}","s":"GOLDEN_HORSE_ARMOR|Thanos Handschuh|*","p":1300001.0,"a":1}
+{"u":"import-15007","t":1794941769734,"x":"NETHERITE_AXE|Nether Forstaxt|{minecraft:efficiency=8, minecraft:mending=2, minecraft:unbreaking=7}","s":"NETHERITE_AXE|Nether Forstaxt|*","p":2099950.0,"a":1}
+{"u":"import-8881","t":1794941828410,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":9000.0,"a":5}
+{"u":"import-8880","t":1794941839017,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":9000.0,"a":5}
+{"u":"import-24096","t":1794941843168,"x":"GOLDEN_HORSE_ARMOR|Propellerhut|{minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=3}","s":"GOLDEN_HORSE_ARMOR|Propellerhut|*","p":100000.0,"a":1}
+{"u":"import-100440","t":1794941865949,"x":"DIAMOND_CHESTPLATE|OPBirthBRUSTPLATTE #8|{minecraft:mending=2, minecraft:protection=15, minecraft:unbreaking=10}","s":"DIAMOND_CHESTPLATE|OPBirthBRUSTPLATTE #8|*","p":4500000.0,"a":1}
+{"u":"import-8882","t":1794941866446,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":8666.67,"a":3}
+{"u":"import-24097","t":1794941906258,"x":"GOLDEN_HORSE_ARMOR|Propellerhut|{minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=3}","s":"GOLDEN_HORSE_ARMOR|Propellerhut|*","p":100000.0,"a":1}
+{"u":"import-42494","t":1794942025290,"x":"SHEARS|Licht-/Luftblock-Schneider|{minecraft:efficiency=5, minecraft:silk_touch=1}","s":"SHEARS|Licht-/Luftblock-Schneider|*","p":130000.0,"a":1}
+{"u":"import-12471","t":1794942129550,"x":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|{}","s":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|*","p":4000000.0,"a":1}
+{"u":"import-13723","t":1794942168323,"x":"ELYTRA||{minecraft:mending=1}","s":"ELYTRA||*","p":89999.0,"a":1}
+{"u":"import-98624","t":1794942191648,"x":"GOLDEN_HORSE_ARMOR|Plüsch Kabeljau 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Kabeljau 1/5★|*","p":20000.0,"a":1}
+{"u":"import-98435","t":1794942199589,"x":"GOLDEN_HORSE_ARMOR|Plüsch Tintenfisch 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Tintenfisch 1/5★|*","p":50000.0,"a":1}
+{"u":"import-106909","t":1794942201851,"x":"COOKIE|Geburtstagskekse|{}","s":"COOKIE|Geburtstagskekse|*","p":390.62,"a":64}
+{"u":"import-97962","t":1794942207290,"x":"GOLDEN_HORSE_ARMOR|Plüsch Küken 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Küken 1/5★|*","p":25000.0,"a":1}
+{"u":"import-62246","t":1794942368055,"x":"LIGHT_BLUE_SHULKER_BOX||{}","s":"LIGHT_BLUE_SHULKER_BOX||*","p":185000.0,"a":1}
+{"u":"import-107246","t":1794942373390,"x":"IRON_BOOTS|Werwolfsschuhe|{minecraft:blast_protection=6, minecraft:feather_falling=4, minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=6}","s":"IRON_BOOTS|Werwolfsschuhe|*","p":50000.0,"a":1}
+{"u":"import-41660","t":1794942435990,"x":"NETHERITE_SWORD|Wasserwaage|{minecraft:knockback=3, minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Wasserwaage|*","p":80000.0,"a":1}
+{"u":"import-27225","t":1794942442842,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":500000.0,"a":1}
+{"u":"import-22026","t":1794942472834,"x":"STICK|OP MobStick|{}","s":"STICK|OP MobStick|*","p":80000.0,"a":1}
+{"u":"import-7449","t":1794942477995,"x":"PAPER|Emmys Diamant|{}","s":"PAPER|Emmys Diamant|*","p":14375.0,"a":16}
+{"u":"import-58040","t":1794942525793,"x":"SHEARS|Seelaternen | Schneider|{minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=4}","s":"SHEARS|Seelaternen | Schneider|*","p":25000.0,"a":1}
+{"u":"import-28872","t":1794942585443,"x":"GOLDEN_HORSE_ARMOR|Emmys Videokamera|{}","s":"GOLDEN_HORSE_ARMOR|Emmys Videokamera|*","p":150000.0,"a":1}
+{"u":"import-73202","t":1794942651402,"x":"GOLDEN_HORSE_ARMOR|Schaukel|{}","s":"GOLDEN_HORSE_ARMOR|Schaukel|*","p":250000.0,"a":1}
+{"u":"import-73203","t":1794942660204,"x":"GOLDEN_HORSE_ARMOR|Schaukel|{}","s":"GOLDEN_HORSE_ARMOR|Schaukel|*","p":75001.0,"a":1}
+{"u":"import-39300","t":1794942704651,"x":"GOLDEN_HORSE_ARMOR|LaFiorani Venza Luxury Edition 3/3★|{}","s":"GOLDEN_HORSE_ARMOR|LaFiorani Venza Luxury Edition 3/3★|*","p":40000000.0,"a":1}
+{"u":"import-47829","t":1794942724290,"x":"ZOMBIE_SPAWN_EGG||{}","s":"ZOMBIE_SPAWN_EGG||*","p":100001.0,"a":1}
+{"u":"import-110258","t":1794942821302,"x":"SHEARS|Barrierschere|{}","s":"SHEARS|Barrierschere|*","p":100000.0,"a":1}
+{"u":"import-97004","t":1794942847642,"x":"GOLDEN_HORSE_ARMOR|Plüsch Sattelghast 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Sattelghast 2/5★|*","p":700001.0,"a":1}
+{"u":"import-105982","t":1794943129916,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"import-18000","t":1794943167832,"x":"SHEARS|Duoschere|{minecraft:efficiency=5, minecraft:silk_touch=1}","s":"SHEARS|Duoschere|*","p":50000.0,"a":1}
+{"u":"import-4770","t":1794943349415,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":7500.0,"a":1}
+{"u":"import-4771","t":1794943361309,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":7500.0,"a":1}
+{"u":"import-94890","t":1794943373337,"x":"PAPER|Farming and Hunting Boosterpack 2/5★|{}","s":"PAPER|Farming and Hunting Boosterpack 2/5★|*","p":150000.0,"a":1}
+{"u":"import-4772","t":1794943375475,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":20000.0,"a":1}
+{"u":"import-94891","t":1794943377944,"x":"PAPER|Farming and Hunting Boosterpack 2/5★|{}","s":"PAPER|Farming and Hunting Boosterpack 2/5★|*","p":150000.0,"a":1}
+{"u":"import-94892","t":1794943464568,"x":"PAPER|Farming and Hunting Boosterpack 2/5★|{}","s":"PAPER|Farming and Hunting Boosterpack 2/5★|*","p":115000.0,"a":20}
+{"u":"import-94889","t":1794943471442,"x":"PAPER|Farming and Hunting Boosterpack 2/5★|{}","s":"PAPER|Farming and Hunting Boosterpack 2/5★|*","p":115000.0,"a":20}
+{"u":"import-96825","t":1794943473996,"x":"GOLDEN_HORSE_ARMOR|Plüsch Plünderer 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Plünderer 2/5★|*","p":226.0,"a":1}
+{"u":"import-13724","t":1794943508140,"x":"ELYTRA||{minecraft:mending=1}","s":"ELYTRA||*","p":89999.0,"a":1}
+{"u":"import-18361","t":1794943562394,"x":"NETHERITE_AXE|Mini Pilzaxt|{minecraft:efficiency=6, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=8}","s":"NETHERITE_AXE|Mini Pilzaxt|*","p":150001.0,"a":1}
+{"u":"import-96826","t":1794943588746,"x":"GOLDEN_HORSE_ARMOR|Plüsch Plünderer 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Plünderer 2/5★|*","p":63000.0,"a":1}
+{"u":"import-96827","t":1794943642839,"x":"GOLDEN_HORSE_ARMOR|Plüsch Plünderer 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Plünderer 2/5★|*","p":77175.0,"a":1}
+{"u":"import-63362","t":1794943747514,"x":"END_CRYSTAL|Enderkristall|{}","s":"END_CRYSTAL|Enderkristall|*","p":1342.0,"a":1}
+{"u":"import-77248","t":1794943812449,"x":"NETHERITE_SWORD|Kunai|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"NETHERITE_SWORD|Kunai|*","p":90000.0,"a":1}
+{"u":"import-11343","t":1794943849167,"x":"DIAMOND_CHESTPLATE||{}","s":"DIAMOND_CHESTPLATE||*","p":2.0,"a":1}
+{"u":"import-105983","t":1794943871906,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"import-21656","t":1794943991642,"x":"PAPER|OP Werkzeugkoffer|{}","s":"PAPER|OP Werkzeugkoffer|*","p":83333.33,"a":3}
+{"u":"import-66183","t":1794944006106,"x":"GOLDEN_HORSE_ARMOR|Betonmischer|{}","s":"GOLDEN_HORSE_ARMOR|Betonmischer|*","p":1000000.0,"a":1}
+{"u":"import-27631","t":1794944055076,"x":"GOLDEN_HORSE_ARMOR|+20% Speed Upgrade Modul 3/3★|{}","s":"GOLDEN_HORSE_ARMOR|+20% Speed Upgrade Modul 3/3★|*","p":3950000.0,"a":1}
+{"u":"import-27630","t":1794944066845,"x":"GOLDEN_HORSE_ARMOR|+20% Speed Upgrade Modul 3/3★|{}","s":"GOLDEN_HORSE_ARMOR|+20% Speed Upgrade Modul 3/3★|*","p":4000000.0,"a":1}
+{"u":"import-68695","t":1794944110710,"x":"PLAYER_HEAD|Christianoooo|{}","s":"PLAYER_HEAD|Christianoooo|*","p":5001.0,"a":1}
+{"u":"import-4773","t":1794944112304,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":25000.0,"a":1}
+{"u":"import-34788","t":1794944176516,"x":"PLAYER_HEAD|EinfachEmmy|{}","s":"PLAYER_HEAD|EinfachEmmy|*","p":22000.0,"a":1}
+{"u":"import-53812","t":1794944247877,"x":"NAME_TAG||{}","s":"NAME_TAG||*","p":405.0,"a":1}
+{"u":"import-34010","t":1794944294246,"x":"GOLDEN_HORSE_ARMOR|Gießkanne|{}","s":"GOLDEN_HORSE_ARMOR|Gießkanne|*","p":89000.0,"a":1}
+{"u":"import-4774","t":1794944294954,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":1000.0,"a":1}
+{"u":"import-82651","t":1794944304835,"x":"FISHING_ROD|Hightechangel|{minecraft:luck_of_the_sea=7, minecraft:lure=7, minecraft:mending=2, minecraft:unbreaking=9}","s":"FISHING_ROD|Hightechangel|*","p":15000000.0,"a":1}
+{"u":"import-44728","t":1794944478033,"x":"NETHERITE_PICKAXE|SweetDreamzzz Traumpicke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE|SweetDreamzzz Traumpicke|*","p":100000.0,"a":1}
+{"u":"import-40200","t":1794944498806,"x":"BUCKET|Unendlicher Eimer|{}","s":"BUCKET|Unendlicher Eimer|*","p":1000.0,"a":1}
+{"u":"import-30274","t":1794944512249,"x":"GOLDEN_HORSE_ARMOR|Oxidtalisman|{}","s":"GOLDEN_HORSE_ARMOR|Oxidtalisman|*","p":6000.0,"a":1}
+{"u":"import-71137","t":1794944522055,"x":"SHIELD|Großwächterschild|{minecraft:mending=2, minecraft:unbreaking=6}","s":"SHIELD|Großwächterschild|*","p":10500.0,"a":1}
+{"u":"import-2384","t":1794944530479,"x":"NETHERITE_AXE|Shard Timber Axt|{minecraft:efficiency=8, minecraft:unbreaking=50}","s":"NETHERITE_AXE|Shard Timber Axt|*","p":1500000.0,"a":1}
+{"u":"import-11579","t":1794945190854,"x":"NETHERITE_SWORD|Windkatana|{minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=7, minecraft:sweeping_edge=4, minecraft:unbreaking=6}","s":"NETHERITE_SWORD|Windkatana|*","p":200000.0,"a":1}
+{"u":"import-38683","t":1794945200350,"x":"GOLDEN_HORSE_ARMOR|Meerjungfrauenflosse|{}","s":"GOLDEN_HORSE_ARMOR|Meerjungfrauenflosse|*","p":2000000.0,"a":1}
+{"u":"import-40201","t":1794945437944,"x":"BUCKET|Unendlicher Eimer|{}","s":"BUCKET|Unendlicher Eimer|*","p":150001.0,"a":1}
+{"u":"import-43090","t":1794945440232,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":2812.5,"a":64}
+{"u":"import-38625","t":1794945587342,"x":"NETHERITE_PICKAXE|Glück Spitzhacke|{minecraft:efficiency=5, minecraft:fortune=4, minecraft:mending=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE|Glück Spitzhacke|*","p":1100000.0,"a":1}
+{"u":"import-23812","t":1794945705645,"x":"GOLDEN_HORSE_ARMOR|x Emmy´s Flügel x|{minecraft:fire_protection=5, minecraft:mending=1, minecraft:thorns=4, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|x Emmy´s Flügel x|*","p":1000000.0,"a":1}
+{"u":"import-29944","t":1794945991148,"x":"DRAGON_EGG||{}","s":"DRAGON_EGG||*","p":79999.0,"a":1}
+{"u":"import-110443","t":1794946246662,"x":"PAPER|Wills Döner|{}","s":"PAPER|Wills Döner|*","p":120000.0,"a":1}
+{"u":"import-10328","t":1794946263553,"x":"NETHERITE_PICKAXE||{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE||*","p":100000.0,"a":1}
+{"u":"import-46348","t":1794946349352,"x":"DRIED_GHAST||{}","s":"DRIED_GHAST||*","p":55000.0,"a":1}
+{"u":"import-27227","t":1794946490955,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":700000.0,"a":1}
+{"u":"import-45691","t":1794946545596,"x":"GOLD_NUGGET|Goldenes Abzeichen|{minecraft:mending=1}","s":"GOLD_NUGGET|Goldenes Abzeichen|*","p":65000.0,"a":1}
+{"u":"import-27226","t":1794946597965,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":321303.0,"a":1}
+{"u":"import-3461","t":1794946625901,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":5000.0,"a":1}
+{"u":"import-3462","t":1794946631255,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":6767.0,"a":1}
+{"u":"import-58064","t":1794946635906,"x":"GOLDEN_HORSE_ARMOR|Onimaske|{}","s":"GOLDEN_HORSE_ARMOR|Onimaske|*","p":925000.0,"a":1}
+{"u":"import-46420","t":1794946683358,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":49001.0,"a":1}
+{"u":"import-46421","t":1794946699242,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":49001.0,"a":1}
+{"u":"import-47950","t":1794946962038,"x":"GOLDEN_HORSE_ARMOR|Plüsch Mrs_Da|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Mrs_Da|*","p":30000.0,"a":1}
+{"u":"import-47907","t":1794946970279,"x":"GOLDEN_HORSE_ARMOR|Plüsch LeoFanel|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch LeoFanel|*","p":84000.0,"a":1}
+{"u":"import-47871","t":1794946971298,"x":"GOLDEN_HORSE_ARMOR|Plüsch Mr_Da|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Mr_Da|*","p":60000.0,"a":1}
+{"u":"import-106503","t":1794946971298,"x":"GOLDEN_HORSE_ARMOR|Plüsch Fuchs 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Fuchs 1/5★|*","p":36466.0,"a":1}
+{"u":"import-42650","t":1794947003481,"x":"ZOGLIN_SPAWN_EGG|Zoglin-Spawn-Egg|{}","s":"ZOGLIN_SPAWN_EGG|Zoglin-Spawn-Egg|*","p":450000.0,"a":1}
+{"u":"import-98521","t":1794947024283,"x":"BOW|Erntemeisterbogen|{minecraft:mending=1, minecraft:power=5, minecraft:punch=3, minecraft:unbreaking=4}","s":"BOW|Erntemeisterbogen|*","p":10000.0,"a":1}
+{"u":"import-106504","t":1794947061141,"x":"GOLDEN_HORSE_ARMOR|Plüsch Fuchs 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Fuchs 1/5★|*","p":100000.0,"a":1}
+{"u":"import-47951","t":1794947064568,"x":"GOLDEN_HORSE_ARMOR|Plüsch Mrs_Da|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Mrs_Da|*","p":31500.0,"a":1}
+{"u":"import-47872","t":1794947081918,"x":"GOLDEN_HORSE_ARMOR|Plüsch Mr_Da|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Mr_Da|*","p":63000.0,"a":1}
+{"u":"import-31050","t":1794947094449,"x":"PLAYER_HEAD|SkyGuyTV|{}","s":"PLAYER_HEAD|SkyGuyTV|*","p":10000.0,"a":1}
+{"u":"import-4775","t":1794947119331,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":40000.0,"a":1}
+{"u":"import-19709","t":1794947167575,"x":"FIREWORK_ROCKET|Mini Rakete|{}","s":"FIREWORK_ROCKET|Mini Rakete|*","p":42857.29,"a":7}
+{"u":"import-106505","t":1794947179441,"x":"GOLDEN_HORSE_ARMOR|Plüsch Fuchs 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Fuchs 1/5★|*","p":108244.0,"a":1}
+{"u":"import-106506","t":1794947215589,"x":"GOLDEN_HORSE_ARMOR|Plüsch Fuchs 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Fuchs 1/5★|*","p":150000.0,"a":1}
+{"u":"import-6790","t":1794947218969,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":17500.0,"a":4}
+{"u":"import-109287","t":1794947455140,"x":"NETHERITE_HOE|Yetihacke|{minecraft:efficiency=6, minecraft:mending=2, minecraft:unbreaking=4}","s":"NETHERITE_HOE|Yetihacke|*","p":11028.0,"a":1}
+{"u":"import-55476","t":1794947590847,"x":"LLAMA_SPAWN_EGG|Lama-Spawn-Egg|{}","s":"LLAMA_SPAWN_EGG|Lama-Spawn-Egg|*","p":15000.0,"a":1}
+{"u":"import-97785","t":1794947636714,"x":"SHIELD|Erntemeisterschild|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=4}","s":"SHIELD|Erntemeisterschild|*","p":55000.0,"a":1}
+{"u":"import-2887","t":1794947657780,"x":"NETHERITE_PICKAXE|Glowstonespitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Glowstonespitzhacke|*","p":250001.0,"a":1}
+{"u":"import-43091","t":1794947658153,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":1546.89,"a":64}
+{"u":"import-106447","t":1794947658512,"x":"GOLDEN_HORSE_ARMOR|OP Globus|{minecraft:loyalty=8}","s":"GOLDEN_HORSE_ARMOR|OP Globus|*","p":175000.0,"a":1}
+{"u":"import-108366","t":1794947686369,"x":"NETHERITE_SWORD|Slowfallingzepter|{}","s":"NETHERITE_SWORD|Slowfallingzepter|*","p":50000.0,"a":1}
+{"u":"import-35125","t":1794947692507,"x":"GOLDEN_HORSE_ARMOR|Helm des Olymp|{minecraft:fire_protection=6, minecraft:mending=2, minecraft:projectile_protection=10, minecraft:protection=8, minecraft:unbreaking=8}","s":"GOLDEN_HORSE_ARMOR|Helm des Olymp|*","p":150000.0,"a":1}
+{"u":"import-43096","t":1794947694647,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":1546.89,"a":64}
+{"u":"import-43094","t":1794947738857,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":1546.89,"a":64}
+{"u":"import-43095","t":1794947754350,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":1546.89,"a":64}
+{"u":"import-89891","t":1794947765822,"x":"NETHERITE_PICKAXE|Kora's Silkpicke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE|Kora's Silkpicke|*","p":269000.0,"a":1}
+{"u":"import-43092","t":1794947778055,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":1546.89,"a":64}
+{"u":"import-43093","t":1794947795802,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":1546.89,"a":64}
+{"u":"import-35126","t":1794947799694,"x":"GOLDEN_HORSE_ARMOR|Helm des Olymp|{minecraft:fire_protection=6, minecraft:mending=2, minecraft:projectile_protection=10, minecraft:protection=8, minecraft:unbreaking=8}","s":"GOLDEN_HORSE_ARMOR|Helm des Olymp|*","p":226667.0,"a":1}
+{"u":"import-43097","t":1794947810915,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":1546.89,"a":64}
+{"u":"import-89890","t":1794947815016,"x":"NETHERITE_PICKAXE|Kora's Silkpicke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE|Kora's Silkpicke|*","p":8042.0,"a":1}
+{"u":"import-35127","t":1794947824492,"x":"GOLDEN_HORSE_ARMOR|Helm des Olymp|{minecraft:fire_protection=6, minecraft:mending=2, minecraft:projectile_protection=10, minecraft:protection=8, minecraft:unbreaking=8}","s":"GOLDEN_HORSE_ARMOR|Helm des Olymp|*","p":235826.0,"a":1}
+{"u":"import-43098","t":1794947828554,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":1546.89,"a":64}
+{"u":"import-29946","t":1794947833945,"x":"DRAGON_EGG||{}","s":"DRAGON_EGG||*","p":79999.0,"a":1}
+{"u":"import-43099","t":1794947836896,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":1624.25,"a":64}
+{"u":"import-29945","t":1794947924192,"x":"DRAGON_EGG||{}","s":"DRAGON_EGG||*","p":10000.0,"a":1}
+{"u":"import-94893","t":1794948030363,"x":"PAPER|Farming and Hunting Boosterpack 2/5★|{}","s":"PAPER|Farming and Hunting Boosterpack 2/5★|*","p":100000.0,"a":1}
+{"u":"import-107330","t":1794948045904,"x":"GOLDEN_HORSE_ARMOR|Gärtnerkanone|{}","s":"GOLDEN_HORSE_ARMOR|Gärtnerkanone|*","p":208080.0,"a":1}
+{"u":"import-94894","t":1794948048970,"x":"PAPER|Farming and Hunting Boosterpack 2/5★|{}","s":"PAPER|Farming and Hunting Boosterpack 2/5★|*","p":100000.0,"a":1}
+{"u":"import-94895","t":1794948058334,"x":"PAPER|Farming and Hunting Boosterpack 2/5★|{}","s":"PAPER|Farming and Hunting Boosterpack 2/5★|*","p":11000.0,"a":1}
+{"u":"import-94897","t":1794948066411,"x":"PAPER|Farming and Hunting Boosterpack 2/5★|{}","s":"PAPER|Farming and Hunting Boosterpack 2/5★|*","p":100000.0,"a":1}
+{"u":"import-94896","t":1794948087678,"x":"PAPER|Farming and Hunting Boosterpack 2/5★|{}","s":"PAPER|Farming and Hunting Boosterpack 2/5★|*","p":100000.0,"a":2}
+{"u":"import-107331","t":1794948126491,"x":"GOLDEN_HORSE_ARMOR|Gärtnerkanone|{}","s":"GOLDEN_HORSE_ARMOR|Gärtnerkanone|*","p":416160.0,"a":1}
+{"u":"import-9533","t":1794948259209,"x":"ENDER_PEARL|Unendliche Enderperle|{minecraft:infinity=1}","s":"ENDER_PEARL|Unendliche Enderperle|*","p":300001.0,"a":1}
+{"u":"import-2888","t":1794948282115,"x":"NETHERITE_PICKAXE|Glowstonespitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Glowstonespitzhacke|*","p":227785.0,"a":1}
+{"u":"import-69373","t":1794948309894,"x":"GOLDEN_HORSE_ARMOR|DEIN Case Opening|{}","s":"GOLDEN_HORSE_ARMOR|DEIN Case Opening|*","p":800001.0,"a":1}
+{"u":"import-2891","t":1794948379560,"x":"NETHERITE_PICKAXE|Glowstonespitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Glowstonespitzhacke|*","p":420000.0,"a":1}
+{"u":"import-2889","t":1794948387139,"x":"NETHERITE_PICKAXE|Glowstonespitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Glowstonespitzhacke|*","p":400000.0,"a":1}
+{"u":"import-67103","t":1794948392753,"x":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|{minecraft:aqua_affinity=1, minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=8, minecraft:respiration=5, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|*","p":700001.0,"a":1}
+{"u":"import-15540","t":1794948407707,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":3888.5,"a":2}
+{"u":"import-36055","t":1794948423311,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":12000.0,"a":10}
+{"u":"import-15541","t":1794948425608,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":3888.5,"a":2}
+{"u":"import-2890","t":1794948460145,"x":"NETHERITE_PICKAXE|Glowstonespitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Glowstonespitzhacke|*","p":408000.0,"a":1}
+{"u":"import-15542","t":1794948466305,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":3600.0,"a":20}
+{"u":"import-67318","t":1794948525109,"x":"IRON_LEGGINGS|EXO-Beinschienen|{minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=8, minecraft:swift_sneak=5, minecraft:unbreaking=10}","s":"IRON_LEGGINGS|EXO-Beinschienen|*","p":2000000.0,"a":1}
+{"u":"import-4776","t":1794948530361,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":7000.0,"a":1}
+{"u":"import-4777","t":1794948545788,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":10000.0,"a":1}
+{"u":"import-107332","t":1794948635454,"x":"GOLDEN_HORSE_ARMOR|Gärtnerkanone|{}","s":"GOLDEN_HORSE_ARMOR|Gärtnerkanone|*","p":1770001.0,"a":1}
+{"u":"import-2201","t":1794948697352,"x":"NETHERITE_SHOVEL|Höllenschaufel|{minecraft:efficiency=7, minecraft:fire_aspect=7, minecraft:mending=2, minecraft:unbreaking=5}","s":"NETHERITE_SHOVEL|Höllenschaufel|*","p":500000.0,"a":1}
+{"u":"import-43546","t":1794948995605,"x":"SHEARS|Heckenschere|{minecraft:mending=1, minecraft:unbreaking=8}","s":"SHEARS|Heckenschere|*","p":250000.0,"a":1}
+{"u":"import-37145","t":1794949001989,"x":"NETHERITE_SWORD|Mini One Hit Wonder|{minecraft:fire_aspect=3, minecraft:knockback=2, minecraft:mending=1, minecraft:sweeping_edge=3, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Mini One Hit Wonder|*","p":1400000.0,"a":1}
+{"u":"import-15543","t":1794949134842,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":3888.5,"a":2}
+{"u":"import-35292","t":1794949180649,"x":"IRON_BOOTS|Stiefel des Olymp|{minecraft:fire_protection=6, minecraft:mending=2, minecraft:projectile_protection=6, minecraft:protection=9, minecraft:unbreaking=8}","s":"IRON_BOOTS|Stiefel des Olymp|*","p":2000000.0,"a":1}
+{"u":"import-46422","t":1794949229293,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":130000.0,"a":1}
+{"u":"import-35293","t":1794949294484,"x":"IRON_BOOTS|Stiefel des Olymp|{minecraft:fire_protection=6, minecraft:mending=2, minecraft:projectile_protection=6, minecraft:protection=9, minecraft:unbreaking=8}","s":"IRON_BOOTS|Stiefel des Olymp|*","p":1000001.0,"a":1}
+{"u":"import-46423","t":1794949379368,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":120000.0,"a":1}
+{"u":"import-102132","t":1794949481899,"x":"GOLDEN_HORSE_ARMOR|Weißer Party-Ballon|{}","s":"GOLDEN_HORSE_ARMOR|Weißer Party-Ballon|*","p":3000.0,"a":1}
+{"u":"import-106791","t":1794949495665,"x":"GOLDEN_HORSE_ARMOR|Plüsch Allay 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Allay 2/5★|*","p":300000.0,"a":1}
+{"u":"import-102439","t":1794949604958,"x":"GOLDEN_HORSE_ARMOR|Gelber Party-Ballon|{}","s":"GOLDEN_HORSE_ARMOR|Gelber Party-Ballon|*","p":80000.0,"a":1}
+{"u":"import-102263","t":1794949611698,"x":"GOLDEN_HORSE_ARMOR|Blauer Party-Ballon|{}","s":"GOLDEN_HORSE_ARMOR|Blauer Party-Ballon|*","p":80000.0,"a":1}
+{"u":"import-16220","t":1794949617410,"x":"CHICKEN_SPAWN_EGG|Huhn-Spawn-Egg|{}","s":"CHICKEN_SPAWN_EGG|Huhn-Spawn-Egg|*","p":510000.0,"a":1}
+{"u":"import-65741","t":1794949629269,"x":"TADPOLE_SPAWN_EGG|Kaulquappen-Spawn-Egg|{}","s":"TADPOLE_SPAWN_EGG|Kaulquappen-Spawn-Egg|*","p":140000.0,"a":1}
+{"u":"import-25908","t":1794949819501,"x":"NETHERITE_AXE|Tote Korallenaxt|{minecraft:efficiency=6, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Tote Korallenaxt|*","p":150001.0,"a":1}
+{"u":"import-22027","t":1794949835748,"x":"STICK|OP MobStick|{}","s":"STICK|OP MobStick|*","p":150000.0,"a":1}
+{"u":"import-43798","t":1794949851451,"x":"STICK|Wachstumsstab|{minecraft:infinity=1}","s":"STICK|Wachstumsstab|*","p":555555.0,"a":1}
+{"u":"import-44184","t":1794949854589,"x":"STICK|Schrumpfstab|{minecraft:fire_aspect=3}","s":"STICK|Schrumpfstab|*","p":1111111.0,"a":1}
+{"u":"import-63015","t":1794949879610,"x":"STICK|Geh(weg) Stock|{minecraft:fire_aspect=2, minecraft:knockback=10, minecraft:mending=10, minecraft:sharpness=5}","s":"STICK|Geh(weg) Stock|*","p":125001.0,"a":1}
+{"u":"import-25909","t":1794949927885,"x":"NETHERITE_AXE|Tote Korallenaxt|{minecraft:efficiency=6, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Tote Korallenaxt|*","p":153002.0,"a":1}
+{"u":"import-44185","t":1794949958721,"x":"STICK|Schrumpfstab|{minecraft:fire_aspect=3}","s":"STICK|Schrumpfstab|*","p":1122223.0,"a":1}
+{"u":"import-44186","t":1794949974831,"x":"STICK|Schrumpfstab|{minecraft:fire_aspect=3}","s":"STICK|Schrumpfstab|*","p":1222222.0,"a":1}
+{"u":"import-46424","t":1794949981499,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":130000.0,"a":1}
+{"u":"import-46426","t":1794950225483,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":130000.0,"a":1}
+{"u":"import-46425","t":1794950249486,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":130000.0,"a":1}
+{"u":"import-67104","t":1794950792552,"x":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|{minecraft:aqua_affinity=1, minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=8, minecraft:respiration=5, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|*","p":900001.0,"a":1}
+{"u":"import-80568","t":1794950989224,"x":"FISHING_ROD|Lotterieangel|{minecraft:luck_of_the_sea=3, minecraft:lure=4, minecraft:mending=1, minecraft:unbreaking=5}","s":"FISHING_ROD|Lotterieangel|*","p":350000.0,"a":1}
+{"u":"import-80569","t":1794951059004,"x":"FISHING_ROD|Lotterieangel|{minecraft:luck_of_the_sea=3, minecraft:lure=4, minecraft:mending=1, minecraft:unbreaking=5}","s":"FISHING_ROD|Lotterieangel|*","p":52502.0,"a":1}
+{"u":"import-58951","t":1794951412169,"x":"DONKEY_SPAWN_EGG|Esel-Spawn-Egg|{}","s":"DONKEY_SPAWN_EGG|Esel-Spawn-Egg|*","p":100000.0,"a":1}
+{"u":"import-50536","t":1794951546050,"x":"GOLDEN_HORSE_ARMOR|Moosstab|{}","s":"GOLDEN_HORSE_ARMOR|Moosstab|*","p":120001.0,"a":1}
+{"u":"import-68868","t":1794951616247,"x":"GOLDEN_HORSE_ARMOR|Klebehand|{}","s":"GOLDEN_HORSE_ARMOR|Klebehand|*","p":1321.0,"a":1}
+{"u":"import-4634","t":1794951627169,"x":"STRUCTURE_VOID||{}","s":"STRUCTURE_VOID||*","p":72.36,"a":64}
+{"u":"import-42651","t":1794951638221,"x":"ZOGLIN_SPAWN_EGG|Zoglin-Spawn-Egg|{}","s":"ZOGLIN_SPAWN_EGG|Zoglin-Spawn-Egg|*","p":145325.0,"a":1}
+{"u":"import-9534","t":1794951652677,"x":"ENDER_PEARL|Unendliche Enderperle|{minecraft:infinity=1}","s":"ENDER_PEARL|Unendliche Enderperle|*","p":86823.0,"a":1}
+{"u":"import-4635","t":1794951695594,"x":"STRUCTURE_VOID||{}","s":"STRUCTURE_VOID||*","p":79.8,"a":64}
+{"u":"import-9535","t":1794951743775,"x":"ENDER_PEARL|Unendliche Enderperle|{minecraft:infinity=1}","s":"ENDER_PEARL|Unendliche Enderperle|*","p":150000.0,"a":1}
+{"u":"import-9536","t":1794951818241,"x":"ENDER_PEARL|Unendliche Enderperle|{minecraft:infinity=1}","s":"ENDER_PEARL|Unendliche Enderperle|*","p":153000.0,"a":1}
+{"u":"import-4636","t":1794951863383,"x":"STRUCTURE_VOID||{}","s":"STRUCTURE_VOID||*","p":970.31,"a":64}
+{"u":"import-9537","t":1794951958199,"x":"ENDER_PEARL|Unendliche Enderperle|{minecraft:infinity=1}","s":"ENDER_PEARL|Unendliche Enderperle|*","p":168927.0,"a":1}
+{"u":"import-110118","t":1794952017144,"x":"GOLDEN_HORSE_ARMOR|Schutzgeist Talisman|{}","s":"GOLDEN_HORSE_ARMOR|Schutzgeist Talisman|*","p":199001.0,"a":1}
+{"u":"import-9538","t":1794952109886,"x":"ENDER_PEARL|Unendliche Enderperle|{minecraft:infinity=1}","s":"ENDER_PEARL|Unendliche Enderperle|*","p":312120.0,"a":1}
+{"u":"import-32395","t":1794952192889,"x":"LAVA_BUCKET|Unendlicher Lavaeimer|{}","s":"LAVA_BUCKET|Unendlicher Lavaeimer|*","p":260000.0,"a":1}
+{"u":"import-9539","t":1794952206580,"x":"ENDER_PEARL|Unendliche Enderperle|{minecraft:infinity=1}","s":"ENDER_PEARL|Unendliche Enderperle|*","p":331226.0,"a":1}
+{"u":"import-63178","t":1794952231994,"x":"POTION|Trank der Unterwasseratmung|{}","s":"POTION|Trank der Unterwasseratmung|*","p":65000.0,"a":1}
+{"u":"import-20817","t":1794952235438,"x":"NETHERITE_SWORD|Hades Seelensense|{minecraft:fire_aspect=6, minecraft:mending=2, minecraft:sharpness=7, minecraft:sweeping_edge=6, minecraft:unbreaking=6}","s":"NETHERITE_SWORD|Hades Seelensense|*","p":270001.0,"a":1}
+{"u":"import-53074","t":1794952268513,"x":"DIAMOND_HOE||{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"DIAMOND_HOE||*","p":50000.0,"a":1}
+{"u":"import-73290","t":1794952355792,"x":"GOLDEN_HORSE_ARMOR|Kasse|{}","s":"GOLDEN_HORSE_ARMOR|Kasse|*","p":100001.0,"a":1}
+{"u":"import-68869","t":1794952580842,"x":"GOLDEN_HORSE_ARMOR|Klebehand|{}","s":"GOLDEN_HORSE_ARMOR|Klebehand|*","p":100000.0,"a":1}
+{"u":"import-7686","t":1794952793707,"x":"TNT|Unendliches TNT|{minecraft:mending=1}","s":"TNT|Unendliches TNT|*","p":850000.0,"a":1}
+{"u":"import-4778","t":1794953270007,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":16000.0,"a":1}
+{"u":"import-112402","t":1794953699931,"x":"GOLDEN_HORSE_ARMOR|Plüschtier Meerschweinchen|{}","s":"GOLDEN_HORSE_ARMOR|Plüschtier Meerschweinchen|*","p":925000.0,"a":1}
+{"u":"import-79004","t":1794953722277,"x":"GOLDEN_HORSE_ARMOR|Silberfischtalisman|{}","s":"GOLDEN_HORSE_ARMOR|Silberfischtalisman|*","p":95000.0,"a":1}
+{"u":"import-108367","t":1794953742285,"x":"NETHERITE_SWORD|Slowfallingzepter|{}","s":"NETHERITE_SWORD|Slowfallingzepter|*","p":125000.0,"a":1}
+{"u":"import-2892","t":1794953883502,"x":"NETHERITE_PICKAXE|Glowstonespitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Glowstonespitzhacke|*","p":420000.0,"a":1}
+{"u":"import-3975","t":1794954204716,"x":"NETHERITE_BOOTS|Normale ★ Schuhe|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_BOOTS|Normale ★ Schuhe|*","p":20000.0,"a":1}
+{"u":"import-31245","t":1794954233927,"x":"SHEARS|Korallenbuschschneider|{minecraft:mending=1, minecraft:silk_touch=1}","s":"SHEARS|Korallenbuschschneider|*","p":105002.0,"a":1}
+{"u":"import-109729","t":1794954330743,"x":"GOLDEN_HORSE_ARMOR|Relikt der Bastionen|{}","s":"GOLDEN_HORSE_ARMOR|Relikt der Bastionen|*","p":75001.0,"a":1}
+{"u":"import-109730","t":1794954344937,"x":"GOLDEN_HORSE_ARMOR|Relikt der Bastionen|{}","s":"GOLDEN_HORSE_ARMOR|Relikt der Bastionen|*","p":75001.0,"a":1}
+{"u":"import-105984","t":1794954368773,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"import-35128","t":1794954647440,"x":"GOLDEN_HORSE_ARMOR|Helm des Olymp|{minecraft:fire_protection=7, minecraft:mending=2, minecraft:projectile_protection=6, minecraft:protection=10, minecraft:unbreaking=8}","s":"GOLDEN_HORSE_ARMOR|Helm des Olymp|*","p":1000000.0,"a":1}
+{"u":"import-94898","t":1794955158019,"x":"PAPER|Farming and Hunting Boosterpack 2/5★|{}","s":"PAPER|Farming and Hunting Boosterpack 2/5★|*","p":120000.0,"a":1}
+{"u":"import-18362","t":1794955167982,"x":"NETHERITE_AXE|Mini Pilzaxt|{minecraft:efficiency=6, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=8}","s":"NETHERITE_AXE|Mini Pilzaxt|*","p":200001.0,"a":1}
+{"u":"import-90042","t":1794955219535,"x":"GOLDEN_HORSE_ARMOR|Aero-Kokon|{}","s":"GOLDEN_HORSE_ARMOR|Aero-Kokon|*","p":75001.0,"a":1}
+{"u":"import-18363","t":1794955258300,"x":"NETHERITE_AXE|Mini Pilzaxt|{minecraft:efficiency=6, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=8}","s":"NETHERITE_AXE|Mini Pilzaxt|*","p":204002.0,"a":1}
+{"u":"import-108368","t":1794955291557,"x":"NETHERITE_SWORD|Slowfallingzepter|{}","s":"NETHERITE_SWORD|Slowfallingzepter|*","p":75001.0,"a":1}
+{"u":"import-90043","t":1794955327071,"x":"GOLDEN_HORSE_ARMOR|Aero-Kokon|{}","s":"GOLDEN_HORSE_ARMOR|Aero-Kokon|*","p":78752.0,"a":1}
+{"u":"import-46427","t":1794955930992,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":150000.0,"a":1}
+{"u":"import-36423","t":1794956236461,"x":"YELLOW_SHULKER_BOX|Besonderes Kopf Paket|{}","s":"YELLOW_SHULKER_BOX|Besonderes Kopf Paket|*","p":400000.0,"a":1}
+{"u":"import-4779","t":1794956616927,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":25000.0,"a":1}
+{"u":"import-15008","t":1794956661704,"x":"NETHERITE_AXE|Nether Forstaxt|{minecraft:efficiency=8, minecraft:mending=2, minecraft:unbreaking=7}","s":"NETHERITE_AXE|Nether Forstaxt|*","p":2500001.0,"a":1}
+{"u":"import-98243","t":1794956773326,"x":"IRON_BOOTS|Jägerschuhe|{minecraft:feather_falling=5, minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=6}","s":"IRON_BOOTS|Jägerschuhe|*","p":9500.0,"a":1}
+{"u":"import-5697","t":1794956789162,"x":"NETHERITE_HELMET|Normaler ★ Helm|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_HELMET|Normaler ★ Helm|*","p":10000.0,"a":1}
+{"u":"import-36777","t":1794957051708,"x":"NETHERITE_SHOVEL|Gletscherschaufel|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=4}","s":"NETHERITE_SHOVEL|Gletscherschaufel|*","p":21110.0,"a":1}
+{"u":"import-36778","t":1794957158503,"x":"NETHERITE_SHOVEL|Gletscherschaufel|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=4}","s":"NETHERITE_SHOVEL|Gletscherschaufel|*","p":22166.0,"a":1}
+{"u":"import-43547","t":1794957187821,"x":"SHEARS|Heckenschere|{minecraft:mending=1, minecraft:unbreaking=8}","s":"SHEARS|Heckenschere|*","p":250000.0,"a":1}
+{"u":"import-12068","t":1794957208986,"x":"APPLE|Zwergenpilz|{}","s":"APPLE|Zwergenpilz|*","p":1.38,"a":8}
+{"u":"import-36056","t":1794957208986,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":4.0,"a":1}
+{"u":"import-112180","t":1794957234085,"x":"RED_CANDLE|2. Adventskerze|{}","s":"RED_CANDLE|2. Adventskerze|*","p":2500.0,"a":1}
+{"u":"import-58969","t":1794957286184,"x":"ELYTRA|Flügel des Olymps|{minecraft:mending=1, minecraft:unbreaking=3}","s":"ELYTRA|Flügel des Olymps|*","p":35000.0,"a":1}
+{"u":"import-64526","t":1794957286905,"x":"BLUE_GLAZED_TERRACOTTA||{}","s":"BLUE_GLAZED_TERRACOTTA||*","p":0.2,"a":64}
+{"u":"import-36057","t":1794957295200,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":5.0,"a":1}
+{"u":"import-29297","t":1794957299435,"x":"ELYTRA|Kapitänsflügel|{minecraft:mending=1, minecraft:unbreaking=4}","s":"ELYTRA|Kapitänsflügel|*","p":50000.0,"a":1}
+{"u":"import-36779","t":1794957313547,"x":"NETHERITE_SHOVEL|Gletscherschaufel|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=4}","s":"NETHERITE_SHOVEL|Gletscherschaufel|*","p":36112.0,"a":1}
+{"u":"import-12069","t":1794957317648,"x":"APPLE|Zwergenpilz|{}","s":"APPLE|Zwergenpilz|*","p":10.38,"a":8}
+{"u":"import-26103","t":1794957343098,"x":"OMINOUS_TRIAL_KEY||{}","s":"OMINOUS_TRIAL_KEY||*","p":787.57,"a":7}
+{"u":"import-98970","t":1794957361844,"x":"GOLDEN_HORSE_ARMOR|Plüsch Schwein 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Schwein 2/5★|*","p":250000.0,"a":1}
+{"u":"import-62372","t":1794957364385,"x":"WILD_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"WILD_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":336.0,"a":2}
+{"u":"import-97005","t":1794957397031,"x":"GOLDEN_HORSE_ARMOR|Plüsch Sattelghast 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Sattelghast 2/5★|*","p":250000.0,"a":1}
+{"u":"import-12070","t":1794957412708,"x":"APPLE|Zwergenpilz|{}","s":"APPLE|Zwergenpilz|*","p":15.12,"a":8}
+{"u":"import-36058","t":1794957412708,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":10.0,"a":1}
+{"u":"import-15544","t":1794957433035,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":1050.0,"a":17}
+{"u":"import-36780","t":1794957434932,"x":"NETHERITE_SHOVEL|Gletscherschaufel|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=4}","s":"NETHERITE_SHOVEL|Gletscherschaufel|*","p":51000.0,"a":1}
+{"u":"import-12071","t":1794957493344,"x":"APPLE|Zwergenpilz|{}","s":"APPLE|Zwergenpilz|*","p":17.75,"a":8}
+{"u":"import-36059","t":1794957513683,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":1000.0,"a":1}
+{"u":"import-2385","t":1794957527300,"x":"NETHERITE_AXE|Shard Timber Axt|{minecraft:efficiency=8, minecraft:unbreaking=50}","s":"NETHERITE_AXE|Shard Timber Axt|*","p":1900000.0,"a":1}
+{"u":"import-36781","t":1794957535094,"x":"NETHERITE_SHOVEL|Gletscherschaufel|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=4}","s":"NETHERITE_SHOVEL|Gletscherschaufel|*","p":53550.0,"a":1}
+{"u":"import-12072","t":1794957620763,"x":"APPLE|Zwergenpilz|{}","s":"APPLE|Zwergenpilz|*","p":1250.0,"a":8}
+{"u":"import-44729","t":1794958381602,"x":"NETHERITE_PICKAXE|SweetDreamzzz Traumpicke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE|SweetDreamzzz Traumpicke|*","p":111111.0,"a":1}
+{"u":"import-88727","t":1794959206435,"x":"GOLDEN_HORSE_ARMOR|Skelett Plüschtier|{}","s":"GOLDEN_HORSE_ARMOR|Skelett Plüschtier|*","p":750000.0,"a":1}
+{"u":"import-95181","t":1794959582185,"x":"GOLDEN_HORSE_ARMOR|Plüsch Lachs 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Lachs 1/5★|*","p":150000.0,"a":1}
+{"u":"import-95413","t":1794959593488,"x":"GOLDEN_HORSE_ARMOR|Plüsch Tropenfisch 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Tropenfisch 1/5★|*","p":150000.0,"a":1}
+{"u":"import-85083","t":1794959596849,"x":"FISHING_ROD|Erzfischerangel|{minecraft:luck_of_the_sea=6, minecraft:lure=6, minecraft:mending=2, minecraft:unbreaking=8}","s":"FISHING_ROD|Erzfischerangel|*","p":1000000.0,"a":1}
+{"u":"import-85082","t":1794959675579,"x":"FISHING_ROD|Erzfischerangel|{minecraft:luck_of_the_sea=6, minecraft:lure=6, minecraft:mending=2, minecraft:unbreaking=8}","s":"FISHING_ROD|Erzfischerangel|*","p":612002.0,"a":1}
+{"u":"import-95179","t":1794959675579,"x":"GOLDEN_HORSE_ARMOR|Plüsch Lachs 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Lachs 1/5★|*","p":30001.0,"a":1}
+{"u":"import-95412","t":1794959675579,"x":"GOLDEN_HORSE_ARMOR|Plüsch Tropenfisch 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Tropenfisch 1/5★|*","p":31502.0,"a":1}
+{"u":"import-97488","t":1794959683794,"x":"GOLDEN_HORSE_ARMOR|Plüsch Papagei 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Papagei 1/5★|*","p":150000.0,"a":1}
+{"u":"import-95180","t":1794959708955,"x":"GOLDEN_HORSE_ARMOR|Plüsch Lachs 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Lachs 1/5★|*","p":150000.0,"a":1}
