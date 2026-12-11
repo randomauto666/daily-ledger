@@ -861,3 +861,24 @@
 {"u":"b407f79f7cb3fdc0b08e34f03e72d2bc","t":1797021592332,"x":"IRON_CHESTPLATE|Eiskriegerbrustplatte|{minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=9}","s":"IRON_CHESTPLATE|Eiskriegerbrustplatte|*","p":550001.0,"a":1}
 {"u":"363091c26371a27ef5bdffa7fe5af22a","t":1797021615707,"x":"ELYTRA||{minecraft:mending=1, minecraft:unbreaking=3}","s":"ELYTRA||*","p":90000.0,"a":1}
 {"u":"f620f3e4fb6127100bbbd1e8d602ec97","t":1797021622335,"x":"FIREWORK_ROCKET|Unendliche Rakete|{}","s":"FIREWORK_ROCKET|Unendliche Rakete|*","p":3800000.0,"a":1}
+{"u":"00a123b01e38a6934cc8d251ae65b0e7","t":1797021742342,"x":"LIGHT_GRAY_SHULKER_BOX|OPSUCHT Miner Rucksack|{}","s":"LIGHT_GRAY_SHULKER_BOX|OPSUCHT Miner Rucksack|*","p":160000.0,"a":1}
+{"u":"d20c198b187b723f3eefa73f184584cd","t":1797021826183,"x":"ZOGLIN_SPAWN_EGG|Zoglin-Spawn-Egg|{}","s":"ZOGLIN_SPAWN_EGG|Zoglin-Spawn-Egg|*","p":399999.0,"a":1}
+{"u":"ee1dbd5d46f2ccee69d2fe932edea0b9","t":1797021846582,"x":"AXOLOTL_SPAWN_EGG|Axolotl-Spawn-Egg|{}","s":"AXOLOTL_SPAWN_EGG|Axolotl-Spawn-Egg|*","p":1700000.0,"a":1}
+{"u":"e5cb1e55b7931269b3906336f1f4df46","t":1797021847329,"x":"NETHERITE_PICKAXE|Philips Ownerhacke|{minecraft:efficiency=16, minecraft:fortune=7, minecraft:mending=2, minecraft:unbreaking=10}","s":"NETHERITE_PICKAXE|Philips Ownerhacke|*","p":3.618E8,"a":1}
+{"u":"230af3c72a67ae87eb8577db8f969c25","t":1797021892329,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":3.0,"a":1}
+{"u":"f1cad26feb148ff4f4a57904ec888f51","t":1797021907329,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":1690394.0,"a":1}
+{"u":"c81a900c77f00b5dfb20ea9c2238f4b2","t":1797021907336,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":1624292.0,"a":1}
+{"u":"0ff0ec49935d6fd1dd1c3fe473bc24a4","t":1797022011945,"x":"PAPER|Witherskelett Collectible 1/5★|{}","s":"PAPER|Witherskelett Collectible 1/5★|*","p":1000.0,"a":1}
+{"u":"4d86b4b8ab98f9d22024f711372e6bb5","t":1797022144360,"x":"MUSIC_DISC_LAVA_CHICKEN|Weihnachtslieder|{}","s":"MUSIC_DISC_LAVA_CHICKEN|Weihnachtslieder|*","p":99999.0,"a":1}
+{"u":"18405ffb39380e4c252bc22d8f34b37c","t":1797022316009,"x":"SHEARS|Kaktus Cutter|{}","s":"SHEARS|Kaktus Cutter|*","p":150000.0,"a":1}
+{"u":"31ccbb4ed093c2dccc38b8cbab01dd9e","t":1797022317608,"x":"PAPER|Creaking Collectible 1/5★|{}","s":"PAPER|Creaking Collectible 1/5★|*","p":25000.0,"a":1}
+{"u":"38b7b21f866c365837f66bed2f042f8c","t":1797022436929,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":2812.5,"a":64}
+{"u":"4a68231d0aa56cb9a17d8e9bcf4f161c","t":1797022582332,"x":"NETHERITE_PICKAXE|NurZenox's Weihnachtshacke|{minecraft:efficiency=8, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=8}","s":"NETHERITE_PICKAXE|NurZenox's Weihnachtshacke|*","p":1.5000001E7,"a":1}
+{"u":"8cd9277b401ed08fec75597a4786dbf8","t":1797022827346,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE||*","p":50000.0,"a":1}
+{"u":"fcf23413c9e1c7688dce39efca69e370","t":1797022924436,"x":"SHIELD|Kälteschild|{minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=5}","s":"SHIELD|Kälteschild|*","p":250000.0,"a":1}
+{"u":"0a629a368613e8bfcb05633cc8ed8a0f","t":1797022944695,"x":"GOLDEN_HORSE_ARMOR|Eiskriegerhelm|{minecraft:mending=1, minecraft:protection=8, minecraft:respiration=4, minecraft:unbreaking=9}","s":"GOLDEN_HORSE_ARMOR|Eiskriegerhelm|*","p":550000.0,"a":1}
+{"u":"2ac9a9ff3534f07c86d2e44680aa28b1","t":1797022953724,"x":"IRON_BOOTS|Eiskriegerschuhe|{minecraft:feather_falling=4, minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=9}","s":"IRON_BOOTS|Eiskriegerschuhe|*","p":350000.0,"a":1}
+{"u":"7002a9a766cd88ba04fa4737a3253fc9","t":1797022969524,"x":"GOLDEN_HORSE_ARMOR|Eiswandererhelm|{minecraft:mending=1, minecraft:protection=6, minecraft:respiration=4, minecraft:unbreaking=7}","s":"GOLDEN_HORSE_ARMOR|Eiswandererhelm|*","p":550000.0,"a":1}
+{"u":"a875609ad42cf8a4fdd4177e0ae1bdd2","t":1797023212329,"x":"GOLDEN_HORSE_ARMOR|Anakins Jedi-Starfighter|{}","s":"GOLDEN_HORSE_ARMOR|Anakins Jedi-Starfighter|*","p":1800001.0,"a":1}
+{"u":"9eb6839467879319cf11360188a1de9a","t":1797023243025,"x":"NETHERITE_PICKAXE||{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE||*","p":100000.0,"a":1}
+{"u":"7b78bd7f71a7ed0360313d9a91ad691d","t":1797023361728,"x":"NETHERITE_SWORD|Mini One Hit Wonder|{minecraft:fire_aspect=3, minecraft:knockback=2, minecraft:mending=1, minecraft:sweeping_edge=3, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Mini One Hit Wonder|*","p":1000000.0,"a":1}
