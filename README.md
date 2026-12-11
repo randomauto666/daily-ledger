@@ -1,2 +1,3 @@
 # daily-ledger
-Daily notes
+
+Automatisch gepflegte Notizen.

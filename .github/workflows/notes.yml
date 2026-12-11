@@ -1,0 +1,40 @@
+name: notes
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: notes
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - name: collect
+        run: python3 collector.py
+        env:
+          PRIMARY_HEALTH: ${{ vars.PRIMARY_HEALTH }}
+          LISTEN_SECONDS: "540"
+      - name: save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "keine Änderungen"
+            exit 0
+          fi
+          git commit -m "update" -q
+          for i in 1 2 3; do
+            git pull --rebase -q && git push -q && exit 0
+            sleep 5
+          done
+          exit 1
