@@ -625,3 +625,28 @@
 {"u":"dffeb826956d011c23e9054da14b10f2","t":1797195453761,"x":"SHIELD|Drachenschild|{minecraft:mending=1, minecraft:unbreaking=3}","s":"SHIELD|Drachenschild|*","p":1000000.0,"a":1}
 {"u":"f33925ef55ede19245731f589ed2f8af","t":1797195495549,"x":"GOLDEN_HORSE_ARMOR|Ballon der Liebe|{}","s":"GOLDEN_HORSE_ARMOR|Ballon der Liebe|*","p":25000.0,"a":1}
 {"u":"bb53ab6a1bb1e010e1c67ded0bdc7178","t":1797195509414,"x":"GOLDEN_HORSE_ARMOR|Plüsch Lama 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Lama 2/5★|*","p":100000.0,"a":1}
+{"u":"410890b8a8c567658cab281bc022f15a","t":1797195564782,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":82690.0,"a":1}
+{"u":"f114727addc4fb9e92548734dcdfbb09","t":1797195594782,"x":"GOLDEN_HORSE_ARMOR|Netherrack Brenner|{}","s":"GOLDEN_HORSE_ARMOR|Netherrack Brenner|*","p":153000.0,"a":1}
+{"u":"683373dd1d5f52325ae020fcd952ad7b","t":1797195613685,"x":"NETHERITE_HELMET|Normaler ★ Helm|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_HELMET|Normaler ★ Helm|*","p":100000.0,"a":1}
+{"u":"389c66fdd9fc028c3f087ddc7aded824","t":1797195617514,"x":"GOLDEN_HORSE_ARMOR|X Will's Helm X|{minecraft:mending=2, minecraft:protection=8, minecraft:thorns=7, minecraft:unbreaking=12}","s":"GOLDEN_HORSE_ARMOR|X Will's Helm X|*","p":390000.0,"a":1}
+{"u":"4909273d1bad511a387b5bf0b16a1a43","t":1797195635843,"x":"NETHERITE_CHESTPLATE||{minecraft:mending=1, minecraft:protection=4, minecraft:thorns=2, minecraft:unbreaking=3}","s":"NETHERITE_CHESTPLATE||*","p":50000.0,"a":1}
+{"u":"73b824bdcd11e8f2bc57237bca6e07bb","t":1797195639781,"x":"GOLDEN_HORSE_ARMOR|Oxidtalisman|{}","s":"GOLDEN_HORSE_ARMOR|Oxidtalisman|*","p":8042.0,"a":1}
+{"u":"0dd4c6bf3693ba672f206c0612c0e8a5","t":1797195658994,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":44444.0,"a":1}
+{"u":"e2f25b2d76c5ca2c510194f08e680a6c","t":1797195698820,"x":"DIAMOND_BOOTS|Winterelfenschuhe|{minecraft:feather_falling=3, minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=6}","s":"DIAMOND_BOOTS|Winterelfenschuhe|*","p":75000.0,"a":1}
+{"u":"d03bddaf276ec16b65922eea801f4ebf","t":1797195723723,"x":"GOLDEN_HORSE_ARMOR|Plüsch Zoglin 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Zoglin 2/5★|*","p":200000.0,"a":1}
+{"u":"94a308abf6f56f05a721b4f03cc555e8","t":1797195784469,"x":"GOLDEN_HORSE_ARMOR|Shard Blockzerstörer|{}","s":"GOLDEN_HORSE_ARMOR|Shard Blockzerstörer|*","p":1359000.0,"a":1}
+{"u":"4db1bb3045f77927ca401a19bdee298f","t":1797195830742,"x":"DIAMOND_SHOVEL|Schaufel des Eroberers|{minecraft:efficiency=7, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"DIAMOND_SHOVEL|Schaufel des Eroberers|*","p":60000.0,"a":1}
+{"u":"05e875a8e4152275d0b2a0d0c7fc47f3","t":1797195864781,"x":"NETHERITE_SWORD|Slowfallingzepter|{}","s":"NETHERITE_SWORD|Slowfallingzepter|*","p":40000.0,"a":1}
+{"u":"5a6c8b9a29059c31339b2d09c6dee301","t":1797195924378,"x":"GOLDEN_HORSE_ARMOR|LaFiorani Venza Luxury Edition 3/3★|{}","s":"GOLDEN_HORSE_ARMOR|LaFiorani Venza Luxury Edition 3/3★|*","p":6.0E7,"a":1}
+{"u":"21574b039454716088b4a21a0644240b","t":1797196014538,"x":"PLAYER_HEAD|Neonblaues Weihnachtsgeschenk|{}","s":"PLAYER_HEAD|Neonblaues Weihnachtsgeschenk|*","p":10000.0,"a":1}
+{"u":"1f8e973c62cb3cab071ed74bf8282fe9","t":1797196065857,"x":"GOLDEN_HORSE_ARMOR|Weihnachts Flink|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachts Flink|*","p":175000.0,"a":1}
+{"u":"50a7351b5d54c1a7a7862b5f95f34c6a","t":1797196197455,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":3888.5,"a":2}
+{"u":"062e23b8d26bb5e54aaa1ae55f0577dd","t":1797196245766,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":3888.5,"a":2}
+{"u":"cdb34ed936411f995aa3fd48bab92f09","t":1797196299065,"x":"GOLDEN_HORSE_ARMOR|Redstone Jetpack|{}","s":"GOLDEN_HORSE_ARMOR|Redstone Jetpack|*","p":7000000.0,"a":1}
+{"u":"67abddda2c1b13d22f853780c8768e29","t":1797196487959,"x":"IRON_BOOTS|Stiefel des Olymp|{minecraft:mending=2, minecraft:unbreaking=8}","s":"IRON_BOOTS|Stiefel des Olymp|*","p":750000.0,"a":1}
+{"u":"6fadfe8284d0a66ba54797f2da75c08c","t":1797196584782,"x":"IRON_BOOTS|Emmys Adminschuhe V2|{minecraft:feather_falling=10, minecraft:mending=2, minecraft:protection=10, minecraft:soul_speed=5, minecraft:unbreaking=12}","s":"IRON_BOOTS|Emmys Adminschuhe V2|*","p":640000.0,"a":1}
+{"u":"5bbad2225bb6231ff517851fead4c40c","t":1797196628235,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":3888.5,"a":2}
+{"u":"ba01a7841af2657ce7fde2fe15bbb9a2","t":1797197005213,"x":"GOLDEN_HORSE_ARMOR|Yamakuza Roller 3/3★|{}","s":"GOLDEN_HORSE_ARMOR|Yamakuza Roller 3/3★|*","p":3.0E7,"a":1}
+{"u":"61635cbb2f4acd92467d1a4109d590f3","t":1797197079792,"x":"COAL|Unendliche Kohle|{}","s":"COAL|Unendliche Kohle|*","p":1700001.0,"a":1}
+{"u":"f17357f58f920fa300ec17380f818890","t":1797197128883,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":360000.0,"a":1}
+{"u":"e18e5c09db04498fdc8eeaa5abc75389","t":1797197178097,"x":"PLAYER_HEAD||{}","s":"PLAYER_HEAD||*","p":10000.0,"a":1}
