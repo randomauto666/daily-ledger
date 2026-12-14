@@ -80,3 +80,23 @@
 {"u":"daf387540c7d12d53ec592cd3f696a3b","t":1797241396662,"x":"GOLDEN_HORSE_ARMOR|Beezooka|{}","s":"GOLDEN_HORSE_ARMOR|Beezooka|*","p":750000.0,"a":1}
 {"u":"fc902c8749f2f8e9d7263ea1cf5bc4fd","t":1797241561916,"x":"GOLDEN_HORSE_ARMOR|Item Vitrine|{}","s":"GOLDEN_HORSE_ARMOR|Item Vitrine|*","p":254000.0,"a":1}
 {"u":"3874f6e43ffe8657d0fed4cb28061729","t":1797241743945,"x":"NETHERITE_AXE|Runenbrecher|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Runenbrecher|*","p":6950001.0,"a":1}
+{"u":"9debb2144c1353ad7fd1eac0935180a3","t":1797242710395,"x":"GOLDEN_HORSE_ARMOR|Tragbare Steinsäge|{}","s":"GOLDEN_HORSE_ARMOR|Tragbare Steinsäge|*","p":350000.0,"a":1}
+{"u":"00c22d7b411edc3df9e60611f2dd8131","t":1797242874114,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":1500000.0,"a":1}
+{"u":"25976019afeb9a2bf8d243a7be1a3abe","t":1797242958948,"x":"DIAMOND_BOOTS|Winterelfenschuhe|{minecraft:feather_falling=3, minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=6}","s":"DIAMOND_BOOTS|Winterelfenschuhe|*","p":8400.0,"a":1}
+{"u":"3b0bedfbe1fdb579376fc843cf2eb06d","t":1797242979332,"x":"MACE|ADMIN Banhammer|{minecraft:density=7, minecraft:looting=5, minecraft:mending=1, minecraft:unbreaking=6, minecraft:wind_burst=5}","s":"MACE|ADMIN Banhammer|*","p":1000000.0,"a":1}
+{"u":"54067f4cf576dc4a54e2308e9e8a33dc","t":1797243063946,"x":"PAPER|OP Werkzeugkoffer|{}","s":"PAPER|OP Werkzeugkoffer|*","p":80000.0,"a":5}
+{"u":"02683091b413b006c10da9f10804150d","t":1797243300725,"x":"YELLOW_SHULKER_BOX|Minenarbeiteranzug|{}","s":"YELLOW_SHULKER_BOX|Minenarbeiteranzug|*","p":2900000.0,"a":1}
+{"u":"e333e17db409ea8dc4977b2750223242","t":1797243408942,"x":"FISHING_ROD|Witherangel|{minecraft:luck_of_the_sea=5, minecraft:lure=5, minecraft:mending=1, minecraft:unbreaking=6}","s":"FISHING_ROD|Witherangel|*","p":500000.0,"a":1}
+{"u":"8f0c3503974180fe59c5e98abc445289","t":1797243481599,"x":"GOLDEN_HORSE_ARMOR|Item Vitrine|{}","s":"GOLDEN_HORSE_ARMOR|Item Vitrine|*","p":254000.0,"a":1}
+{"u":"3a207ef8884eea07bc37490901723b2b","t":1797243544852,"x":"GOLDEN_HORSE_ARMOR|Kupferstatue 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Kupferstatue 1/5★|*","p":2500.0,"a":1}
+{"u":"a04af2ea1699634b7e1c89b1dc14a993","t":1797243554261,"x":"GOLDEN_HORSE_ARMOR|Redstone Block 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Redstone Block 1/5★|*","p":2500.0,"a":1}
+{"u":"d962cf77ee0bb86167d33f341e9791ea","t":1797243608074,"x":"DIAMOND_HORSE_ARMOR|Festmuffelaxt|{}","s":"DIAMOND_HORSE_ARMOR|Festmuffelaxt|*","p":9001.0,"a":1}
+{"u":"6d307c23fecf913b24166c7d5f34eb40","t":1797243620067,"x":"IRON_BOOTS|Stiefel des Olymp|{minecraft:mending=2, minecraft:unbreaking=8}","s":"IRON_BOOTS|Stiefel des Olymp|*","p":850000.0,"a":1}
+{"u":"5106e78fb3f5c7a98c0f239c36a6e315","t":1797243623073,"x":"SHIELD|Winterelfenschild|{minecraft:mending=1, minecraft:unbreaking=6}","s":"SHIELD|Winterelfenschild|*","p":7350.0,"a":1}
+{"u":"ed1b8e88072cd1a7debcbdc7f9882925","t":1797243638075,"x":"IRON_LEGGINGS|Frosthose|{minecraft:mending=1, minecraft:unbreaking=6}","s":"IRON_LEGGINGS|Frosthose|*","p":6946.0,"a":1}
+{"u":"c21436b93a6fe0bb729d1659880241d3","t":1797243653075,"x":"GOLDEN_HORSE_ARMOR|Plüsch Kamel 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Kamel 1/5★|*","p":15750.0,"a":1}
+{"u":"93f584da41877f668fd3aa08166464af","t":1797243668075,"x":"GOLDEN_HORSE_ARMOR|Plüsch Nichtsnutz 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Nichtsnutz 1/5★|*","p":15750.0,"a":1}
+{"u":"1783980cbb1a495f6e4a10ffbde29c33","t":1797243807112,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":329999.0,"a":1}
+{"u":"cd791d5ebc6ee85dac7612efd1f59508","t":1797243942636,"x":"IRON_LEGGINGS|Eiswandererhose|{minecraft:mending=1, minecraft:protection=6, minecraft:swift_sneak=3, minecraft:unbreaking=7}","s":"IRON_LEGGINGS|Eiswandererhose|*","p":199000.0,"a":1}
+{"u":"25aa1839eb03ff88be60b68eb7386a80","t":1797243998074,"x":"GOLDEN_HORSE_ARMOR|Plüsch Wüstenzombie 3/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Wüstenzombie 3/5★|*","p":287174.0,"a":1}
+{"u":"260b91f321bcab83fddea305f2ed3562","t":1797244028073,"x":"RED_CANDLE|Christianoooos Adventskerze|{}","s":"RED_CANDLE|Christianoooos Adventskerze|*","p":2000.0,"a":1}
