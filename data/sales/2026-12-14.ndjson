@@ -41,3 +41,28 @@
 {"u":"53fb1d711f2248af33b10ad0b64d56b5","t":1797235915634,"x":"GOLDEN_HORSE_ARMOR|Item Vitrine|{}","s":"GOLDEN_HORSE_ARMOR|Item Vitrine|*","p":254000.0,"a":1}
 {"u":"f8e11fe3bc2c10276407df7647fc5fdf","t":1797236028947,"x":"DIAMOND_AXE|Winterelfenaxt|{minecraft:efficiency=5, minecraft:fortune=4, minecraft:mending=1, minecraft:unbreaking=6}","s":"DIAMOND_AXE|Winterelfenaxt|*","p":8325.0,"a":1}
 {"u":"0580693dac754220f3b4f87e4826d2a6","t":1797236302763,"x":"FISHING_ROD|Winterelfenangel|{minecraft:luck_of_the_sea=3, minecraft:lure=3, minecraft:mending=1, minecraft:unbreaking=6}","s":"FISHING_ROD|Winterelfenangel|*","p":100000.0,"a":1}
+{"u":"1c4a682b3d272096373a545a263e5dbe","t":1797236829731,"x":"NETHERITE_SWORD|Hades Seelensense|{minecraft:fire_aspect=6, minecraft:mending=2, minecraft:sharpness=7, minecraft:sweeping_edge=6, minecraft:unbreaking=6}","s":"NETHERITE_SWORD|Hades Seelensense|*","p":350000.0,"a":1}
+{"u":"c036dc73b7d6bab2eef5b98b9f089e08","t":1797237529510,"x":"LEATHER_BOOTS|Schneestiefel|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=4}","s":"LEATHER_BOOTS|Schneestiefel|*","p":355000.0,"a":1}
+{"u":"f98ad71d79a8becd66cfb97cefc7d437","t":1797237609272,"x":"GOLDEN_HORSE_ARMOR|Thron des Weihnachtsmanns|{}","s":"GOLDEN_HORSE_ARMOR|Thron des Weihnachtsmanns|*","p":555000.0,"a":1}
+{"u":"20db49df3b62648d195287cdb024eae4","t":1797237618197,"x":"NETHERITE_SWORD|Schneezepter|{minecraft:mending=1, minecraft:sharpness=5, minecraft:swift_sneak=3, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Schneezepter|*","p":999000.0,"a":1}
+{"u":"518b721fce27ffa647a945b62834cfe4","t":1797237744802,"x":"NETHERITE_SHOVEL|Nussknackerschaufel|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=7}","s":"NETHERITE_SHOVEL|Nussknackerschaufel|*","p":755000.0,"a":1}
+{"u":"3e5fc67e79290e707e9e1d093921f604","t":1797237751519,"x":"NETHERITE_HOE|Nussknackerhacke|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=7}","s":"NETHERITE_HOE|Nussknackerhacke|*","p":800000.0,"a":1}
+{"u":"e6325f9afb3ca5a2142a1b4842670044","t":1797237918956,"x":"NETHERITE_HOE|Nussknackerhacke|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=7}","s":"NETHERITE_HOE|Nussknackerhacke|*","p":600001.0,"a":1}
+{"u":"5f046226f0c7fb2247fc2e7ad62556dd","t":1797238130179,"x":"BEACON|Shard Leuchtfeuer|{}","s":"BEACON|Shard Leuchtfeuer|*","p":300000.0,"a":1}
+{"u":"2f4e520fa4063448af0e6c766458ba8c","t":1797238165152,"x":"GOLDEN_HORSE_ARMOR|Spanienflagge|{}","s":"GOLDEN_HORSE_ARMOR|Spanienflagge|*","p":249000.0,"a":1}
+{"u":"1aef4a239ca964f8f8e7419b68f94a76","t":1797238233951,"x":"RED_SHULKER_BOX||{}","s":"RED_SHULKER_BOX||*","p":140773.0,"a":1}
+{"u":"b73a525e72207db6d7ac095e1ecc5e46","t":1797238329714,"x":"GOLDEN_HORSE_ARMOR|Megaperle|{}","s":"GOLDEN_HORSE_ARMOR|Megaperle|*","p":380000.0,"a":1}
+{"u":"0f81404d944ce19bc2b3639069cab307","t":1797238383952,"x":"NETHERITE_SHOVEL|Tonschaufler|{minecraft:efficiency=6, minecraft:mending=2, minecraft:silk_touch=1, minecraft:unbreaking=7}","s":"NETHERITE_SHOVEL|Tonschaufler|*","p":364140.0,"a":1}
+{"u":"dff851c731491253b4c26d224dbb79ab","t":1797238383959,"x":"GOLDEN_HORSE_ARMOR|Rote Kreide|{}","s":"GOLDEN_HORSE_ARMOR|Rote Kreide|*","p":34729.0,"a":1}
+{"u":"7209be8b851b1a5054fd5fce33116661","t":1797238383967,"x":"SHIELD|Kälteschild|{minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=5}","s":"SHIELD|Kälteschild|*","p":200000.0,"a":1}
+{"u":"f5c3615420ed17438dec3fdf9278250a","t":1797238398953,"x":"IRON_BOOTS|Eiskriegerschuhe|{minecraft:feather_falling=4, minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=9}","s":"IRON_BOOTS|Eiskriegerschuhe|*","p":150000.0,"a":1}
+{"u":"204e0772f7386b73d3a1270d8d55c154","t":1797238413952,"x":"GOLDEN_HORSE_ARMOR|Gießkanne|{}","s":"GOLDEN_HORSE_ARMOR|Gießkanne|*","p":200000.0,"a":1}
+{"u":"cbd98d15127f85fa9b4c6f524627e86f","t":1797238428952,"x":"NETHERITE_SWORD|Nachtkatana|{minecraft:mending=2, minecraft:sharpness=5, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Nachtkatana|*","p":200000.0,"a":1}
+{"u":"13c41b927216128ea1b4b75f2658d334","t":1797238443952,"x":"NETHERITE_SWORD|Nachtkatana|{minecraft:mending=2, minecraft:sharpness=5, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Nachtkatana|*","p":200000.0,"a":1}
+{"u":"d43f89e13ee78d51eb88b8bec890e68a","t":1797238473953,"x":"GOLDEN_HORSE_ARMOR|Radiergummi|{}","s":"GOLDEN_HORSE_ARMOR|Radiergummi|*","p":50000.0,"a":1}
+{"u":"9520af9dd9e96aa80d0edf113bfa6632","t":1797238503952,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":400000.0,"a":1}
+{"u":"8133e3dd4f4bc3997c6a5c9a05215454","t":1797238503960,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":357000.0,"a":1}
+{"u":"695624719174c6af88edd506258c414c","t":1797238518953,"x":"GOLDEN_HORSE_ARMOR|Megaperle|{}","s":"GOLDEN_HORSE_ARMOR|Megaperle|*","p":250000.0,"a":1}
+{"u":"6f9308bed3e8edb5d681d4333ded5de9","t":1797238533953,"x":"NETHERITE_SWORD|Kirschblütenfächer|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"NETHERITE_SWORD|Kirschblütenfächer|*","p":204000.0,"a":1}
+{"u":"18579f4a9d206eb7dbae0633298a5ca5","t":1797238548953,"x":"SHEARS|Rankenschneider|{minecraft:efficiency=5, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"SHEARS|Rankenschneider|*","p":1000.0,"a":1}
+{"u":"851e9e0404a6040c3b1e1271260fab24","t":1797238608952,"x":"GOLDEN_HORSE_ARMOR|Winterlaterne|{}","s":"GOLDEN_HORSE_ARMOR|Winterlaterne|*","p":10500.0,"a":1}
