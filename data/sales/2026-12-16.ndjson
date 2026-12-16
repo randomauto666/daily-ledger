@@ -87,3 +87,33 @@
 {"u":"7aa79df9eb13dfa75139d4359cbef0a7","t":1797426847828,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
 {"u":"cc75b1cf5680abd104a67d6ed2c43ae1","t":1797426920150,"x":"PLAYER_HEAD|EinfachEmmy|{}","s":"PLAYER_HEAD|EinfachEmmy|*","p":501.0,"a":1}
 {"u":"dda1984d451fdc48ce3dce2084e2f9b0","t":1797427276632,"x":"ELYTRA|Shard Elytra|{minecraft:mending=1, minecraft:unbreaking=5}","s":"ELYTRA|Shard Elytra|*","p":250000.0,"a":1}
+{"u":"3f07ff2e12bd5bf8976d31d06e83f834","t":1797427497254,"x":"NETHERITE_HELMET|Normaler ★ Helm|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_HELMET|Normaler ★ Helm|*","p":50000.0,"a":1}
+{"u":"329c433a568dcb4c88085a33e982e5da","t":1797427805146,"x":"IRON_LEGGINGS|Eiskriegerhose|{minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=9}","s":"IRON_LEGGINGS|Eiskriegerhose|*","p":120000.0,"a":1}
+{"u":"b78df0377b9247a6d88765028a4ac49d","t":1797427835146,"x":"NETHERITE_PICKAXE|Signalspitzhacke|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_PICKAXE|Signalspitzhacke|*","p":2888.0,"a":1}
+{"u":"d58396f89f5a8bcce0aa564a224c2a1c","t":1797427895150,"x":"LAVA_BUCKET|Unendlicher Lavaeimer|{}","s":"LAVA_BUCKET|Unendlicher Lavaeimer|*","p":55125.0,"a":1}
+{"u":"66500fad79d82f2adbc44c698f284e31","t":1797427923630,"x":"TOTEM_OF_UNDYING|Poseidon's Talisman|{}","s":"TOTEM_OF_UNDYING|Poseidon's Talisman|*","p":1500.0,"a":1}
+{"u":"b7097708f29ff3f0f5cb6cbede08c8b5","t":1797427970150,"x":"NETHERITE_SWORD|OPBirthSCHWERT|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=9, minecraft:sweeping_edge=4, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|OPBirthSCHWERT|*","p":712106.0,"a":1}
+{"u":"548902237f5e2c0de2aca8ff904ed3e7","t":1797427985153,"x":"GOLDEN_HORSE_ARMOR|Moosstab|{}","s":"GOLDEN_HORSE_ARMOR|Moosstab|*","p":31500.0,"a":1}
+{"u":"1b9a969c9e2ad5e30dc114b163403901","t":1797427985159,"x":"GOLDEN_HORSE_ARMOR|Moosstab|{}","s":"GOLDEN_HORSE_ARMOR|Moosstab|*","p":36750.0,"a":1}
+{"u":"ca129450f17ab1a676172ecd936ca633","t":1797427999559,"x":"ELYTRA||{minecraft:mending=1, minecraft:unbreaking=3}","s":"ELYTRA||*","p":90000.0,"a":1}
+{"u":"b9cfcc97efa48e9297dfd5d553d59944","t":1797428033096,"x":"PAPER|Weihnachtlicher Marcel 5/5★|{}","s":"PAPER|Weihnachtlicher Marcel 5/5★|*","p":6500000.0,"a":1}
+{"u":"fd4a4e100db82f198a4fe2e8734d62b9","t":1797428238569,"x":"NETHERITE_PICKAXE|II OPSUCHT Bannhammer II|{}","s":"NETHERITE_PICKAXE|II OPSUCHT Bannhammer II|*","p":200000.0,"a":1}
+{"u":"a1df4cc127e4a44ec43a931d985b4517","t":1797428298092,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":399999.0,"a":1}
+{"u":"3338393bcaa5cad22ed4545be740e5c0","t":1797428300158,"x":"WATER_BUCKET|Unendlicher Wassereimer|{}","s":"WATER_BUCKET|Unendlicher Wassereimer|*","p":125000.0,"a":1}
+{"u":"9334e3b85ef95d7926b7c4adf0827197","t":1797428317293,"x":"NETHER_STAR|OP-Weihnachtsstern|{}","s":"NETHER_STAR|OP-Weihnachtsstern|*","p":1555000.0,"a":1}
+{"u":"12ec8bea812a41a451bc142cce920b47","t":1797428320988,"x":"PAPER|Vote Belohnungen 2/5★|{}","s":"PAPER|Vote Belohnungen 2/5★|*","p":20000.0,"a":1}
+{"u":"134e3a413926c8bdf484d63f3259be26","t":1797428330154,"x":"WATER_BUCKET|Unendlicher Wassereimer|{}","s":"WATER_BUCKET|Unendlicher Wassereimer|*","p":125000.0,"a":1}
+{"u":"0038c9ce03f0cf0b9fd40ae877fac384","t":1797428375151,"x":"WATER_BUCKET|Unendlicher Wassereimer|{}","s":"WATER_BUCKET|Unendlicher Wassereimer|*","p":130050.0,"a":1}
+{"u":"e198ea996f40198590fc33efbfb45fb9","t":1797428390150,"x":"NETHERITE_HOE|Höllenhacke|{minecraft:efficiency=7, minecraft:fire_aspect=7, minecraft:mending=2, minecraft:unbreaking=5}","s":"NETHERITE_HOE|Höllenhacke|*","p":500001.0,"a":1}
+{"u":"a05a6ceb19edd308afadd6164669140a","t":1797428390159,"x":"GOLDEN_HORSE_ARMOR|Radiergummi|{}","s":"GOLDEN_HORSE_ARMOR|Radiergummi|*","p":208080.0,"a":1}
+{"u":"b38fc60a78365a3c0c8b260f763df49a","t":1797428405152,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":306000.0,"a":1}
+{"u":"c3eeaaf1918d8c32e427d295fccbf725","t":1797428406158,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":50000.0,"a":1}
+{"u":"38bebb423ffc35308ddb8e8c5e794e92","t":1797428435149,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":255000.0,"a":1}
+{"u":"ed92ee9384d477876d9841e6b2873d50","t":1797428450154,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":260100.0,"a":1}
+{"u":"c966546c4e0ecd8cbe30324f143ffb50","t":1797428480150,"x":"TOTEM_OF_UNDYING|Flammentalisman|{}","s":"TOTEM_OF_UNDYING|Flammentalisman|*","p":270609.0,"a":1}
+{"u":"f3a3e61bc5b495d1d0aa3c48877ae2a1","t":1797428480162,"x":"NETHERITE_HOE|Eiswandererhacke|{minecraft:efficiency=6, minecraft:mending=2, minecraft:unbreaking=6}","s":"NETHERITE_HOE|Eiswandererhacke|*","p":35000.0,"a":1}
+{"u":"48bd30fa929453a0b546ed2b6a6960a3","t":1797428632121,"x":"MILK_BUCKET|Santas Milch|{}","s":"MILK_BUCKET|Santas Milch|*","p":9999.0,"a":1}
+{"u":"279c433ad3d1e9a6be9038858e5759a0","t":1797428689923,"x":"DIAMOND_SHOVEL|Schildkrötenschaufel|{minecraft:efficiency=5, minecraft:mending=1, minecraft:unbreaking=4}","s":"DIAMOND_SHOVEL|Schildkrötenschaufel|*","p":250000.0,"a":1}
+{"u":"841d0ab4de2218505f475090322cc946","t":1797428735143,"x":"NETHERITE_HELMET|Normaler ★ Helm|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_HELMET|Normaler ★ Helm|*","p":10500.0,"a":1}
+{"u":"f7aa07499ae76538e068ab6edf78cea0","t":1797428938149,"x":"IRON_CHESTPLATE|Eiskriegerbrustplatte|{minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=9}","s":"IRON_CHESTPLATE|Eiskriegerbrustplatte|*","p":375000.0,"a":1}
+{"u":"3e28a1f87c36d8f605d71c12e60ab7c7","t":1797428997916,"x":"ENCHANTED_GOLDEN_APPLE||{}","s":"ENCHANTED_GOLDEN_APPLE||*","p":4687.5,"a":64}
