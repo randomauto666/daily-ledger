@@ -227,3 +227,48 @@
 {"u":"c0ff24fa604d2daf963fa8e0f781cd33","t":1797436172339,"x":"GOLDEN_HORSE_ARMOR|Königlicher OP Thron|{}","s":"GOLDEN_HORSE_ARMOR|Königlicher OP Thron|*","p":800000.0,"a":1}
 {"u":"162a8294b5f383c7f71121d70b5a7912","t":1797436190196,"x":"GOLDEN_HORSE_ARMOR|Thron des Weihnachtsmanns|{}","s":"GOLDEN_HORSE_ARMOR|Thron des Weihnachtsmanns|*","p":855000.0,"a":1}
 {"u":"606948d15faf4c43a6c29e8db2f850f2","t":1797436359496,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":700000.0,"a":1}
+{"u":"a3740ac5094c42f3ad755cdd1ec5459d","t":1797436425324,"x":"NETHERITE_AXE||{minecraft:efficiency=5, minecraft:mending=1, minecraft:sharpness=5, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_AXE||*","p":150000.0,"a":1}
+{"u":"e3d8d0f0101af47be1ef3bb698f8f4f0","t":1797436552273,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"6d972d2a43e95b1407a4caf3ba158bff","t":1797436715148,"x":"NETHERITE_SWORD|Endportal Schwert|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=8, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Endportal Schwert|*","p":400400.0,"a":1}
+{"u":"7f24ab7a19141e39ab252c611c79bd83","t":1797436775143,"x":"GOLDEN_HORSE_ARMOR|Plüschi Navex|{}","s":"GOLDEN_HORSE_ARMOR|Plüschi Navex|*","p":492080.0,"a":1}
+{"u":"0be154e92aa13adf288ada37b93b9720","t":1797436775152,"x":"STRUCTURE_VOID||{}","s":"STRUCTURE_VOID||*","p":100.0,"a":5}
+{"u":"98495626f5e021633eda1c7228650575","t":1797436790145,"x":"SUNFLOWER|Sonnenblume|{}","s":"SUNFLOWER|Sonnenblume|*","p":600.0,"a":1}
+{"u":"531b84f01bd41feee46690ccccaf8d02","t":1797436792562,"x":"WHITE_SHULKER_BOX|Quarz Paket|{}","s":"WHITE_SHULKER_BOX|Quarz Paket|*","p":750000.0,"a":1}
+{"u":"09551187bb0b71f51adbe10c564c2721","t":1797436806074,"x":"NETHERITE_HELMET|Normaler ★ Helm|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_HELMET|Normaler ★ Helm|*","p":40000.0,"a":1}
+{"u":"e2a10260de570cb19410497ee2a7d5fe","t":1797436811758,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"9564d80f19d34317ba5c72a38bbac413","t":1797436818962,"x":"SHULKER_BOX||{}","s":"SHULKER_BOX||*","p":4000000.0,"a":1}
+{"u":"8e876b47161296b0e3831bfcefc00fec","t":1797436850718,"x":"SHIELD|Kälteschild|{minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=5}","s":"SHIELD|Kälteschild|*","p":400000.0,"a":1}
+{"u":"5cba4a80ccdf5d2f3bd275aefc6e7332","t":1797436880150,"x":"DIAMOND_CHESTPLATE|Brustplatte des Eroberers|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=6}","s":"DIAMOND_CHESTPLATE|Brustplatte des Eroberers|*","p":125000.0,"a":1}
+{"u":"73e318b74c6dc91f0b2a0cc5b35d6f85","t":1797436933944,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":44444.0,"a":1}
+{"u":"cc7519f0ce8a50cbbb08aac78a7ef9dd","t":1797436947439,"x":"SHEARS|Heckenschere|{minecraft:mending=1, minecraft:unbreaking=8}","s":"SHEARS|Heckenschere|*","p":250000.0,"a":1}
+{"u":"8956eee79247cdcc620c3e1c7af523b0","t":1797436961800,"x":"DIAMOND_BOOTS|12 OPSUCHT Schuhe 12|{minecraft:feather_falling=4, minecraft:fire_protection=4, minecraft:mending=1, minecraft:protection=5, minecraft:thorns=3, minecraft:unbreaking=5}","s":"DIAMOND_BOOTS|12 OPSUCHT Schuhe 12|*","p":200000.0,"a":1}
+{"u":"574501ec65eee2a8c3b6e2feb8cc0c4b","t":1797436996620,"x":"NETHERITE_SPEAR||{}","s":"NETHERITE_SPEAR||*","p":22222.0,"a":1}
+{"u":"a0969f58a233c259b16e3e38fec10a3c","t":1797437030145,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":3001.0,"a":1}
+{"u":"622a0f3e32a604c62cb023b488617ad3","t":1797437045144,"x":"RED_TULIP|Rote Rose|{minecraft:looting=3, minecraft:luck_of_the_sea=3, minecraft:thorns=2}","s":"RED_TULIP|Rote Rose|*","p":25001.0,"a":1}
+{"u":"ca02b7aaaf067efc0f41f108c5d0d1cc","t":1797437075146,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":3001.0,"a":1}
+{"u":"abc5bf97b443339e21ff529cee704153","t":1797437108232,"x":"DIAMOND_PICKAXE|OliSchus Modpicke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"DIAMOND_PICKAXE|OliSchus Modpicke|*","p":1700000.0,"a":1}
+{"u":"e57f3b835a04e4d159076b374e84f742","t":1797437120145,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":3001.0,"a":1}
+{"u":"3a811a8e8c7052457da3fdeacf10b758","t":1797437125914,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":150000.0,"a":1}
+{"u":"eee7af958a8a32128680b15d2d290f24","t":1797437135145,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":3001.0,"a":1}
+{"u":"65e6d88c7d12389c17381b8e2aad11fe","t":1797437150145,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":3002.0,"a":1}
+{"u":"01515ddc03259f984c08fc82c784ed86","t":1797437165144,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":4000.0,"a":1}
+{"u":"53ee715462c211d727e0e3b0615e2150","t":1797437180145,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":3001.0,"a":1}
+{"u":"2a1186d34cb69603da4b7c595b70d6cf","t":1797437252746,"x":"PLAYER_HEAD|Christianoooo|{}","s":"PLAYER_HEAD|Christianoooo|*","p":50000.0,"a":1}
+{"u":"4d63d7fa65b0e36266fd83a23cfb6e58","t":1797437408358,"x":"NETHERITE_AXE|Eiswandereraxt|{minecraft:efficiency=8, minecraft:mending=2, minecraft:sharpness=8, minecraft:unbreaking=6}","s":"NETHERITE_AXE|Eiswandereraxt|*","p":4000000.0,"a":1}
+{"u":"5a10ef4c2aba4212e946b37e63863ce0","t":1797437412509,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":18000.0,"a":1}
+{"u":"4ffec43cecf378a4a861ea075927a6be","t":1797437467701,"x":"PAPER|OPSUCHT Kinderpunsch|{}","s":"PAPER|OPSUCHT Kinderpunsch|*","p":95000.0,"a":1}
+{"u":"9ce037a6abe20ef7bd4484415301be30","t":1797437531554,"x":"NETHERITE_CHESTPLATE|Normale ★ Brust|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_CHESTPLATE|Normale ★ Brust|*","p":49999.0,"a":1}
+{"u":"c61842ea382bb91e6703885de4d23e2d","t":1797437557790,"x":"NETHERITE_PICKAXE|x Emmy´s Bauhacke x 3/3★|{minecraft:efficiency=10, minecraft:fortune=4, minecraft:knockback=5, minecraft:mending=1, minecraft:sharpness=8, minecraft:unbreaking=9}","s":"NETHERITE_PICKAXE|x Emmy´s Bauhacke x 3/3★|*","p":4.3E7,"a":1}
+{"u":"a3638e3e494c80c71a486d2a59c89929","t":1797437571144,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"5ff1f4386a1a22763dc86831781377ec","t":1797437588557,"x":"OAK_LOG||{}","s":"OAK_LOG||*","p":156.25,"a":64}
+{"u":"7e97c044a3ed156a38df95e43aa750ef","t":1797437601680,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
+{"u":"6428b6eda3710483a0fd5a6eb58628a4","t":1797437746796,"x":"SNOW_GOLEM_SPAWN_EGG|Olaf der Schneemann|{}","s":"SNOW_GOLEM_SPAWN_EGG|Olaf der Schneemann|*","p":600000.0,"a":1}
+{"u":"d2310175f68990cc7b991c7fb34a63dd","t":1797437798134,"x":"CHICKEN_SPAWN_EGG|Huhn-Spawn-Egg|{}","s":"CHICKEN_SPAWN_EGG|Huhn-Spawn-Egg|*","p":300000.0,"a":1}
+{"u":"dc533619cd8a1815a8e52fea60a47d76","t":1797437810147,"x":"APPLE|Zwergenpilz|{}","s":"APPLE|Zwergenpilz|*","p":15001.0,"a":1}
+{"u":"e29f2c587616c1fd1642e3e793c016d7","t":1797437810154,"x":"IRON_BOOTS|Stiefel des Olymp|{minecraft:fire_protection=6, minecraft:mending=2, minecraft:projectile_protection=8, minecraft:protection=8, minecraft:unbreaking=8}","s":"IRON_BOOTS|Stiefel des Olymp|*","p":800001.0,"a":1}
+{"u":"56a7e61ca59ede977a5e41a60d7adcf0","t":1797437846341,"x":"GOLDEN_HORSE_ARMOR|Gaming Stuhl|{}","s":"GOLDEN_HORSE_ARMOR|Gaming Stuhl|*","p":50000.0,"a":1}
+{"u":"8666ba9e4e55e0dbdc25428035b8b0cb","t":1797437862673,"x":"GOLDEN_HORSE_ARMOR|Weihnachts Emmy|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachts Emmy|*","p":100000.0,"a":1}
+{"u":"ef41946b599a3dbc06a0185c58c2a559","t":1797437897570,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
+{"u":"4f07581fe1e7526e166c4ffac91e237e","t":1797437967893,"x":"POTION|Glühwein|{}","s":"POTION|Glühwein|*","p":100000.0,"a":1}
+{"u":"18a55d07c76c3299142d3d252d107abf","t":1797438028256,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":2500000.0,"a":1}
+{"u":"033a85effdfee92721a5f5f6d1b89827","t":1797438143941,"x":"SHULKER_SHELL||{}","s":"SHULKER_SHELL||*","p":475000.0,"a":2}
