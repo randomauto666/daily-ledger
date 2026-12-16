@@ -53,8 +53,8 @@ public final class AhKeys {
          int run = 0;
          for (int i = 0; i <= line.length(); ++i) {
             char c = i < line.length() ? line.charAt(i) : ' ';
-            boolean f = "★✯✪✭✮".indexOf(c) >= 0;
-            boolean e = "☆✩✰".indexOf(c) >= 0;
+            boolean f = "★✯✪✭✮⭐✦".indexOf(c) >= 0;
+            boolean e = "☆✩✰✧".indexOf(c) >= 0;
             if (!f && !e) {
                if (run >= 3 || labelled && run >= 1) {
                   return name + " " + full + "/" + run + "★";

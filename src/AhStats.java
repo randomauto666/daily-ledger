@@ -11,7 +11,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.TreeMap;
 
-/** Baut ah-stats.json (14 Tage, exakte Schlüssel) und ah-history.json (30 Tage, Stern-Schlüssel) im Format, das MULTIMOD liest. */
+/** Baut ah-stats.json (exakte Schlüssel) und ah-history.json (Stern-Schlüssel) aus allen je gesammelten Verkäufen, im Format, das MULTIMOD liest. */
 public final class AhStats {
    private static final ZoneId ZONE = ZoneId.of("Europe/Berlin");
    private static final long DAY = 86_400_000L;
@@ -23,18 +23,16 @@ public final class AhStats {
    private AhStats() {
    }
 
-   /** Erzeugt [ah-stats.json, ah-history.json] aus allen Verkäufen; ältere als 30 Tage werden ignoriert. */
+   /** Erzeugt [ah-stats.json, ah-history.json] aus allen Verkäufen – dauerhaft, ohne Zeitgrenze. */
    public static String[] build(Iterable<Sale> rows, long now) {
 
       Map<String, List<Double>> exact = new HashMap<>();
       Map<String, List<double[]>> star = new HashMap<>();
       for (Sale r : rows) {
-         if (r.at() < now - 30 * DAY || r.at() > now) {
+         if (r.at() > now) {
             continue;
          }
-         if (r.at() >= now - 14 * DAY) {
-            exact.computeIfAbsent(r.exact(), k -> new ArrayList<>()).add(r.unit());
-         }
+         exact.computeIfAbsent(r.exact(), k -> new ArrayList<>()).add(r.unit());
          star.computeIfAbsent(r.star(), k -> new ArrayList<>()).add(new double[]{r.at(), r.unit()});
       }
 
@@ -47,7 +45,7 @@ public final class AhStats {
       });
       JsonObject stats = new JsonObject();
       stats.addProperty("generated", Instant.ofEpochMilli(now).toString());
-      stats.addProperty("days", 14);
+      stats.addProperty("days", 0);
       stats.add("items", statsItems);
 
       JsonObject histItems = new JsonObject();
@@ -80,7 +78,7 @@ public final class AhStats {
       });
       JsonObject hist = new JsonObject();
       hist.addProperty("generated", Instant.ofEpochMilli(now).toString());
-      hist.addProperty("days", 30);
+      hist.addProperty("days", 0);
       hist.add("items", histItems);
 
       return new String[]{stats.toString(), hist.toString()};

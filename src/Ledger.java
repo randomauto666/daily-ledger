@@ -32,7 +32,9 @@ import java.util.stream.Stream;
  *
  * <pre>
  * collect &lt;salesDir&gt; &lt;sekunden&gt;   Auktions-Stream mithören, Verkäufe nach salesDir/JJJJ-MM-TT.ndjson (UTC) anhängen
- * build   &lt;salesDir&gt; &lt;outDir&gt;     ah-stats.json und ah-history.json aus den letzten 30 Tagen erzeugen
+ * build   &lt;salesDir&gt; &lt;outDir&gt; [listingsDir]  ah-stats.json, ah-history.json (alle Verkäufe) und ah-listings.json (alle Angebote)
+ * listings &lt;listingsDir&gt;           aktuelle Angebote abrufen und neue dauerhaft anhängen
+ * seed    &lt;ah-prices.json&gt; &lt;listingsDir&gt;  Startbestand aus dem Zwischenspeicher eines Clients
  * </pre>
  *
  * Eine Zeile je Verkauf: {"u": Auktions-ID, "t": ms, "x": exakter Schlüssel, "s": Stern-Schlüssel, "p": Stückpreis, "a": Menge}.
@@ -55,8 +57,16 @@ public final class Ledger {
          l.collect(Long.parseLong(args[2]) * 1000L);
       } else if (args.length == 3 && args[0].equals("build")) {
          System.out.println(build(Path.of(args[1]), Path.of(args[2]), System.currentTimeMillis()));
+      } else if (args.length == 4 && args[0].equals("build")) {
+         long now = System.currentTimeMillis();
+         System.out.println(build(Path.of(args[1]), Path.of(args[2]), now));
+         System.out.println(Listings.build(Path.of(args[3]), Path.of(args[2]), now));
+      } else if (args.length == 2 && args[0].equals("listings")) {
+         System.out.println(Listings.collect(Path.of(args[1]), System.currentTimeMillis()) + " neue Angebote");
+      } else if (args.length == 3 && args[0].equals("seed")) {
+         System.out.println(Listings.seed(Path.of(args[1]), Path.of(args[2])) + " Angebote übernommen");
       } else {
-         System.err.println("Aufruf: Ledger collect <salesDir> <sekunden> | build <salesDir> <outDir>");
+         System.err.println("Aufruf: Ledger collect <salesDir> <sekunden> | build <salesDir> <outDir> [listingsDir] | listings <listingsDir> | seed <ah-prices.json> <listingsDir>");
          System.exit(2);
       }
    }
@@ -201,13 +211,11 @@ public final class Ledger {
    }
 
    static String build(Path salesDir, Path outDir, long now) throws IOException {
-      LocalDate first = LocalDate.ofInstant(Instant.ofEpochMilli(now - 31 * DAY), ZoneOffset.UTC);
       Map<String, AhStats.Sale> all = new LinkedHashMap<>();
       List<Path> files = new ArrayList<>();
       if (Files.isDirectory(salesDir)) {
          try (Stream<Path> s = Files.list(salesDir)) {
             s.filter(p -> p.getFileName().toString().matches("\\d{4}-\\d{2}-\\d{2}\\.ndjson"))
-               .filter(p -> !LocalDate.parse(p.getFileName().toString().substring(0, 10)).isBefore(first))
                .sorted()
                .forEach(files::add);
          }
