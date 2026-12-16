@@ -295,3 +295,34 @@
 {"u":"27d87d088e250a504a37d1aa381f29cc","t":1797439898705,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":9800.0,"a":1}
 {"u":"6d22ffe4115addc892784ab97e4502af","t":1797439947132,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE||*","p":50000.0,"a":1}
 {"u":"26347ccd156ea8a1593f449bb7fdd8a4","t":1797439985150,"x":"GOLDEN_HORSE_ARMOR|Rote Kreide|{}","s":"GOLDEN_HORSE_ARMOR|Rote Kreide|*","p":102000.0,"a":1}
+{"u":"a7bcce543f40b0c8e1094296f90b3acc","t":1797440048445,"x":"PAPER|Wills Döner|{}","s":"PAPER|Wills Döner|*","p":66700.0,"a":3}
+{"u":"8a1b9c36e632e2729b8079355e9059b7","t":1797440073536,"x":"AXOLOTL_BUCKET||{}","s":"AXOLOTL_BUCKET||*","p":19999.0,"a":1}
+{"u":"6fa4308a9381853d34ee2bcb0634d56e","t":1797440076781,"x":"AXOLOTL_BUCKET||{}","s":"AXOLOTL_BUCKET||*","p":19999.0,"a":1}
+{"u":"a2c94bdaa06de196e9f8d7555e79e06f","t":1797440118963,"x":"BEDROCK|Bedrock|{}","s":"BEDROCK|Bedrock|*","p":26000.0,"a":10}
+{"u":"2fb0a5ee84b0aac264b41534e749c7b9","t":1797440159626,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":10000.0,"a":1}
+{"u":"ee9e8ead4c133ae96c158116085f5455","t":1797440165150,"x":"IRON_HELMET|JonCarrs Helm|{minecraft:aqua_affinity=1, minecraft:blast_protection=7, minecraft:mending=2, minecraft:protection=8, minecraft:respiration=5, minecraft:unbreaking=15}","s":"IRON_HELMET|JonCarrs Helm|*","p":260103.0,"a":1}
+{"u":"734a7fba2146a3b9ea2178d3da7712fa","t":1797440225153,"x":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|*","p":400554.0,"a":1}
+{"u":"a7c7f4d562dc520d5f24e28d56affb85","t":1797440236650,"x":"NETHERITE_SWORD|Jagdmesser|{minecraft:mending=1, minecraft:sharpness=8, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Jagdmesser|*","p":85000.0,"a":1}
+{"u":"2218513684f7c245f318f1adca018db7","t":1797440270150,"x":"ORANGE_SHULKER_BOX|Süßes oder Saures?|{}","s":"ORANGE_SHULKER_BOX|Süßes oder Saures?|*","p":306000.0,"a":1}
+{"u":"b994e0a5c99d4bdcf54ec04e0e35c31b","t":1797440343649,"x":"NETHERITE_SWORD|Jagdmesser|{minecraft:mending=1, minecraft:sharpness=8, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Jagdmesser|*","p":2400000.0,"a":1}
+{"u":"4f3518f073c175fc3f5b99eaa53bae6a","t":1797440374106,"x":"NETHERITE_PICKAXE||{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE||*","p":100000.0,"a":1}
+{"u":"07d65785c279f4ecade4cbfbca624428","t":1797440557149,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":10000.0,"a":1}
+{"u":"7f71274ca6fa0cf94b8d53ae2c7cd669","t":1797440726170,"x":"TOTEM_OF_UNDYING|OP Aktenkoffer|{}","s":"TOTEM_OF_UNDYING|OP Aktenkoffer|*","p":450000.0,"a":1}
+{"u":"7d3075325f8da8b543231a085f548c4d","t":1797440762807,"x":"BEDROCK|Bedrock|{}","s":"BEDROCK|Bedrock|*","p":45000.0,"a":10}
+{"u":"a3e94cb13748c6780461c2a8c87f6fb3","t":1797440774116,"x":"NETHERITE_SWORD|Jagdmesser|{minecraft:mending=1, minecraft:sharpness=8, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Jagdmesser|*","p":1450000.0,"a":1}
+{"u":"11b329cfad8601700199fb0f1ec86335","t":1797440778581,"x":"NETHERITE_SWORD|Kirschblütenfächer|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"NETHERITE_SWORD|Kirschblütenfächer|*","p":599000.0,"a":1}
+{"u":"33a488c424c42b4eda9c109f15331ca4","t":1797440786897,"x":"FIREWORK_ROCKET|Unendliche Rakete|{}","s":"FIREWORK_ROCKET|Unendliche Rakete|*","p":3900000.0,"a":1}
+{"u":"fa87d35bad00062fb827f103d9a6d24f","t":1797440813215,"x":"FILLED_MAP||{}","s":"FILLED_MAP||*","p":40000.0,"a":1}
+{"u":"58edef8b11769cf84d12cd2f8e35fac0","t":1797440828946,"x":"LAVA_BUCKET|Unendlicher Lavaeimer|{}","s":"LAVA_BUCKET|Unendlicher Lavaeimer|*","p":299999.0,"a":1}
+{"u":"c8da7ebe8ff6912005821f8a7de78e36","t":1797440990273,"x":"NETHERITE_PICKAXE|TNT Spitzhacke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_PICKAXE|TNT Spitzhacke|*","p":7000000.0,"a":1}
+{"u":"e8c4889110ac6b9866a5e903f7b39601","t":1797441001299,"x":"GOLDEN_HORSE_ARMOR|Weihnachts Emmy|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachts Emmy|*","p":499999.0,"a":1}
+{"u":"ea775a565d259372db0022270b2b6bb2","t":1797441071617,"x":"APPLE|Zwergenpilz|{}","s":"APPLE|Zwergenpilz|*","p":9375.0,"a":16}
+{"u":"3f3e075e8739a8f959d2d10cfc73212a","t":1797441149382,"x":"NETHERITE_HOE|Motorsense|{minecraft:fortune=4, minecraft:mending=1, minecraft:unbreaking=8}","s":"NETHERITE_HOE|Motorsense|*","p":300000.0,"a":1}
+{"u":"596e1240d47bcfc389e2d4f299589fba","t":1797441151508,"x":"GOLDEN_HORSE_ARMOR|Weihnachtsglocke|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachtsglocke|*","p":1000000.0,"a":1}
+{"u":"5486292274f5b89b89eb41c01d971d61","t":1797441192801,"x":"NETHERITE_SWORD|Glücksklinge|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=6, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Glücksklinge|*","p":350000.0,"a":1}
+{"u":"b004cf89372db6d729bd42acafcf63a5","t":1797441196982,"x":"DIAMOND_PICKAXE|Winterelfenspitzhacke|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=6}","s":"DIAMOND_PICKAXE|Winterelfenspitzhacke|*","p":145000.0,"a":1}
+{"u":"e6048c7e519c3a2b68ade3ab8df0cda6","t":1797441215144,"x":"SOUL_LANTERN|Winterlicht|{minecraft:aqua_affinity=1}","s":"SOUL_LANTERN|Winterlicht|*","p":50001.0,"a":1}
+{"u":"cfe2da62862855c4b5de24521d174392","t":1797441259671,"x":"TOTEM_OF_UNDYING|Poseidon's Talisman|{}","s":"TOTEM_OF_UNDYING|Poseidon's Talisman|*","p":200000.0,"a":1}
+{"u":"8ef8a8d6e83406bf443f346bd5cd29f2","t":1797441300255,"x":"PLAYER_HEAD|Christianoooo|{}","s":"PLAYER_HEAD|Christianoooo|*","p":40.0,"a":1}
+{"u":"1884bc8da96fb4008944421f5a0c3b50","t":1797441368045,"x":"PILLAGER_SPAWN_EGG|Plünderer-Spawn-Egg|{}","s":"PILLAGER_SPAWN_EGG|Plünderer-Spawn-Egg|*","p":450000.0,"a":1}
+{"u":"bfb6858dbf96a48f2ca40d51ea0dff6d","t":1797441557896,"x":"NETHERITE_PICKAXE|Frostspitzhacke|{minecraft:efficiency=5, minecraft:fortune=4, minecraft:mending=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Frostspitzhacke|*","p":450000.0,"a":1}
