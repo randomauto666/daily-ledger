@@ -119,3 +119,39 @@
 {"u":"73dae7491943d55c6b8077e319ba5b84","t":1797528672044,"x":"NETHERITE_PICKAXE|Erdbeeren Picke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE|Erdbeeren Picke|*","p":4999000.0,"a":1}
 {"u":"cdb5d9f06509ed11c77cf4fbf6b4df2f","t":1797528722025,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":5000.0,"a":4}
 {"u":"34da709abf0549c09ab878b3b905c325","t":1797528736191,"x":"ELYTRA||{minecraft:mending=1, minecraft:unbreaking=3}","s":"ELYTRA||*","p":89900.0,"a":1}
+{"u":"fdff48a7479843fd9f0f7a5ae231c495","t":1797528747297,"x":"OCELOT_SPAWN_EGG|Ozelot-Spawn-Egg|{}","s":"OCELOT_SPAWN_EGG|Ozelot-Spawn-Egg|*","p":150000.0,"a":1}
+{"u":"211e306c128b3c14af5e7dba70bee1d0","t":1797528771864,"x":"GOLDEN_HORSE_ARMOR|Plüsch Kabeljau 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Kabeljau 1/5★|*","p":150000.0,"a":1}
+{"u":"062eea0986ced3ca25dd99ff93c2302b","t":1797528953441,"x":"DIAMOND_AXE|OPSUCHT Holzfäller Axt|{minecraft:efficiency=5, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_AXE|OPSUCHT Holzfäller Axt|*","p":14750.0,"a":1}
+{"u":"489d9595420f9330190f4b1ce06b65c8","t":1797529090861,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":1575.0,"a":1}
+{"u":"8ea0f4513a9f8da807604938e955a580","t":1797529105855,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":10000.0,"a":1}
+{"u":"349367e4af2b74ccd7bd15902378f149","t":1797529105861,"x":"ENCHANTED_BOOK|Buch des Grinders|{}","s":"ENCHANTED_BOOK|Buch des Grinders|*","p":2600.0,"a":1}
+{"u":"9b443961705f416ad21a8a66660a38e5","t":1797529120852,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":1575.0,"a":1}
+{"u":"c0a0ce23f8cde3306e8e8f8226caabfa","t":1797529187749,"x":"PAPER|Weihnachtlicher Marcel 5/5★|{}","s":"PAPER|Weihnachtlicher Marcel 5/5★|*","p":1.0E7,"a":1}
+{"u":"51b61966443daa8d18f2754dd20dee3e","t":1797529235754,"x":"GOLDEN_HORSE_ARMOR|Minerhelm|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=7}","s":"GOLDEN_HORSE_ARMOR|Minerhelm|*","p":400000.0,"a":1}
+{"u":"a9dd1e548da1c0ee1e65ecb59dc67974","t":1797529315851,"x":"SNIFFER_EGG||{}","s":"SNIFFER_EGG||*","p":50001.0,"a":1}
+{"u":"0f1b463d5f9935df38cf345181e98eb1","t":1797529377423,"x":"CRAFTER|Automatische Werkbank V2|{}","s":"CRAFTER|Automatische Werkbank V2|*","p":3500000.0,"a":1}
+{"u":"7c4f92c86f7730255a77686313142c21","t":1797529499085,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":120000.0,"a":1}
+{"u":"9952d13f833b7a7fc478b1e891ebfc5c","t":1797529638271,"x":"IRON_LEGGINGS|Hexenhose|{minecraft:mending=1, minecraft:protection=5, minecraft:thorns=4, minecraft:unbreaking=4}","s":"IRON_LEGGINGS|Hexenhose|*","p":70000.0,"a":1}
+{"u":"caf918b3dbc15162a5c6de34f4c4f41a","t":1797529657592,"x":"MUSIC_DISC_CHIRP|Festtagsmelodie|{minecraft:loyalty=4}","s":"MUSIC_DISC_CHIRP|Festtagsmelodie|*","p":199999.0,"a":1}
+{"u":"7f9568fab84584db2d8163e0a9a8d639","t":1797529657893,"x":"NETHERITE_SWORD|Jagdmesser|{minecraft:mending=1, minecraft:sharpness=8, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Jagdmesser|*","p":2200000.0,"a":1}
+{"u":"37769aa23cfdf9bc25367346969181a2","t":1797529660851,"x":"GOLDEN_HORSE_ARMOR|Großer Glücklicher Ghast|{}","s":"GOLDEN_HORSE_ARMOR|Großer Glücklicher Ghast|*","p":10500.0,"a":1}
+{"u":"d17ee1676eb5f1280c2df795068ef384","t":1797529675853,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":54.28,"a":32}
+{"u":"8bb83af3240c060c147b58f465a864c9","t":1797529678820,"x":"MUSIC_DISC_CHIRP|Festtagsmelodie|{minecraft:loyalty=4}","s":"MUSIC_DISC_CHIRP|Festtagsmelodie|*","p":29990.0,"a":1}
+{"u":"9be77ea15ab62359766da04f134b1ddd","t":1797529753449,"x":"SHIELD|Witherschild|{minecraft:mending=1, minecraft:unbreaking=5}","s":"SHIELD|Witherschild|*","p":200000.0,"a":1}
+{"u":"cc60663de825fbf6f132fb9011cde2d3","t":1797529769216,"x":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|{}","s":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|*","p":1850000.0,"a":1}
+{"u":"10d94a2b8924d2960ef62656e088d41b","t":1797529803268,"x":"JACK_O_LANTERN|Kürbislaterne|{}","s":"JACK_O_LANTERN|Kürbislaterne|*","p":9999.0,"a":1}
+{"u":"0f6e030993d72731020fa616545f1543","t":1797529810852,"x":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|{}","s":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|*","p":1500001.0,"a":1}
+{"u":"816f6c0f5c4411d8b6e97bd05b0c6146","t":1797529912729,"x":"DIAMOND_PICKAXE|OliSchus Modpicke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"DIAMOND_PICKAXE|OliSchus Modpicke|*","p":1900000.0,"a":1}
+{"u":"6fd5bc8d3588ca80080bff92d7ad260b","t":1797529945853,"x":"GOLDEN_HORSE_ARMOR|Strandschirm|{}","s":"GOLDEN_HORSE_ARMOR|Strandschirm|*","p":400000.0,"a":1}
+{"u":"8c41508a4a536206ead41b3fa42f8f42","t":1797529975882,"x":"DIAMOND_LEGGINGS|Winterhose|{minecraft:mending=1, minecraft:protection=4, minecraft:unbreaking=3}","s":"DIAMOND_LEGGINGS|Winterhose|*","p":2319.0,"a":1}
+{"u":"918bb5067f28482d81a0c1f6a16076b3","t":1797530002566,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=4, minecraft:fortune=2}","s":"DIAMOND_PICKAXE||*","p":30000.0,"a":1}
+{"u":"63917b73042b375092bedab52fa34ae0","t":1797530005854,"x":"FISHING_ROD|Winterelfenangel|{minecraft:luck_of_the_sea=3, minecraft:lure=3, minecraft:mending=1, minecraft:unbreaking=6}","s":"FISHING_ROD|Winterelfenangel|*","p":40000.0,"a":1}
+{"u":"c0577603a2a0babd71dcbe0ed369d61c","t":1797530020853,"x":"IRON_LEGGINGS|Frosthose|{minecraft:mending=1, minecraft:unbreaking=6}","s":"IRON_LEGGINGS|Frosthose|*","p":4641.0,"a":1}
+{"u":"38bfd301feaa22e7c6181ee67abeac1f","t":1797530062931,"x":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|*","p":300000.0,"a":1}
+{"u":"76ce3db6a8153abd58d0261a2a85334f","t":1797530144630,"x":"GOLDEN_HORSE_ARMOR|Ballon der Liebe|{}","s":"GOLDEN_HORSE_ARMOR|Ballon der Liebe|*","p":25000.0,"a":1}
+{"u":"8c1d8ff9fae7d8da32158696e5369a49","t":1797530146865,"x":"GOLDEN_HORSE_ARMOR|Plüsch Warden 5/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Warden 5/5★|*","p":3900000.0,"a":1}
+{"u":"656d611fb33892f2bb3214103c178569","t":1797530147339,"x":"GOLDEN_HORSE_ARMOR|Radiergummi|{}","s":"GOLDEN_HORSE_ARMOR|Radiergummi|*","p":250000.0,"a":1}
+{"u":"49ce3358efd81d96235c76d330ae9e1c","t":1797530185854,"x":"CLOCK|Taschenuhr des Weihnachtsmanns|{}","s":"CLOCK|Taschenuhr des Weihnachtsmanns|*","p":2.0,"a":1}
+{"u":"5f07f2fbcf3635f07b658b1d8e0c26aa","t":1797530230852,"x":"CLOCK|Taschenuhr des Weihnachtsmanns|{}","s":"CLOCK|Taschenuhr des Weihnachtsmanns|*","p":2.0,"a":1}
+{"u":"9cd5875e0c803a5286a9dea7224960ce","t":1797530275853,"x":"GOLDEN_HORSE_ARMOR|Plüsch elasino|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch elasino|*","p":100000.0,"a":1}
+{"u":"e85178d25782916f3fdedd23dc9c7864","t":1797530411845,"x":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|{}","s":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|*","p":1900000.0,"a":1}
