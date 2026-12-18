@@ -197,3 +197,26 @@
 {"u":"dd1fb19020fff35bf651e4f0d6db5956","t":1797580498433,"x":"ELYTRA||{}","s":"ELYTRA||*","p":65000.0}
 {"u":"af716005c2e418e8c5fc43378eca3856","t":1797580498433,"x":"NETHERITE_PICKAXE|Glowstonespitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Glowstonespitzhacke|*","p":400000.0}
 {"u":"91f816115d72205d62903134f4abee60","t":1797581103010,"x":"GOLDEN_HORSE_ARMOR|Plüsch Magmawürfel 4/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Magmawürfel 4/5★|*","p":2500000.0}
+{"u":"ee0d21bc66c47ffbe379b4374e9b90d2","t":1797581709217,"x":"GOLDEN_HORSE_ARMOR|X Will's Helm X|{minecraft:mending=2, minecraft:protection=8, minecraft:thorns=7, minecraft:unbreaking=12}","s":"GOLDEN_HORSE_ARMOR|X Will's Helm X|*","p":600000.0}
+{"u":"53ea0f2597b1d26a9aecacb1e2a70563","t":1797581709217,"x":"NETHERITE_AXE|Mini Pilzaxt|{minecraft:efficiency=6, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=8}","s":"NETHERITE_AXE|Mini Pilzaxt|*","p":350000.0}
+{"u":"e3c1634949ad6a74ca81b3a34751fb7a","t":1797581709217,"x":"NETHERITE_AXE|Nussknackeraxt|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=7}","s":"NETHERITE_AXE|Nussknackeraxt|*","p":1.0E7}
+{"u":"d8c947805df384eb5295db1fc063a048","t":1797581709217,"x":"PAPER|Champions Boosterpack 2/5★|{}","s":"PAPER|Champions Boosterpack 2/5★|*","p":265625.0}
+{"u":"89495bd3b87daabb1d51a69f223789ce","t":1797581709217,"x":"FOX_SPAWN_EGG|Fuchs-Spawn-Egg|{}","s":"FOX_SPAWN_EGG|Fuchs-Spawn-Egg|*","p":250000.0}
+{"u":"c91b1489d0f084e7810a819a0b010e31","t":1797581709217,"x":"NETHERITE_AXE|Pilzaxt|{minecraft:efficiency=6, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=8}","s":"NETHERITE_AXE|Pilzaxt|*","p":1500000.0}
+{"u":"6e5135cad2fdb756289f0d46cc101d12","t":1797581709217,"x":"GOLDEN_HORSE_ARMOR|Königlicher OP Thron|{}","s":"GOLDEN_HORSE_ARMOR|Königlicher OP Thron|*","p":4500000.0}
+{"u":"ec788255651b99e75504524e993d9f69","t":1797581709217,"x":"IRON_BOOTS|Nussknackerschuhe|{minecraft:blast_protection=8, minecraft:feather_falling=6, minecraft:mending=2, minecraft:protection=10, minecraft:unbreaking=10}","s":"IRON_BOOTS|Nussknackerschuhe|*","p":2300000.0}
+{"u":"a161611eee9ef5e0128c8c2aed79a176","t":1797581709217,"x":"SHEARS|Licht-/Luftblock-Schneider|{minecraft:efficiency=5, minecraft:silk_touch=1}","s":"SHEARS|Licht-/Luftblock-Schneider|*","p":450000.0}
+{"u":"5346a9cb328f8b12aa4039683dbf4e22","t":1797582314504,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":730000.0}
+{"u":"8cddb443ed8fdf5cfdef759da61f17dc","t":1797582314504,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":730000.0}
+{"u":"16fe88487e5a6a2c8f8ccdccec53cef7","t":1797582314504,"x":"LIGHT_BLUE_SHULKER_BOX|OPSUCHT Teamler Box|{}","s":"LIGHT_BLUE_SHULKER_BOX|OPSUCHT Teamler Box|*","p":2500000.0}
+{"u":"2f18e6470d7b92c5a9890a5c85fd8207","t":1797582314504,"x":"GOLDEN_HORSE_ARMOR|Geschenk|{}","s":"GOLDEN_HORSE_ARMOR|Geschenk|*","p":1000000.0}
+{"u":"ee6cf481cff16c96901deb3f9d020696","t":1797582314504,"x":"IRON_CHESTPLATE|Skijacke|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=4}","s":"IRON_CHESTPLATE|Skijacke|*","p":1000000.0}
+{"u":"bc93291b88b5dc7604db8ce313a88a8e","t":1797582314504,"x":"GUSTER_BANNER_PATTERN|Businezz Winter Ideenliste|{}","s":"GUSTER_BANNER_PATTERN|Businezz Winter Ideenliste|*","p":200000.0}
+{"u":"98e9a483db9834ca444cbff3e73c80da","t":1797582314504,"x":"IRON_BOOTS|Eiswandererschuhe|{minecraft:feather_falling=5, minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=7}","s":"IRON_BOOTS|Eiswandererschuhe|*","p":450000.0}
+{"u":"4d7ba8ff83510b9766167936e758fb3b","t":1797582314504,"x":"IRON_CHESTPLATE|Eiswandererbrustplatte|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=7}","s":"IRON_CHESTPLATE|Eiswandererbrustplatte|*","p":750000.0}
+{"u":"d5cdf932bfe12b439e8952d5dabc87b9","t":1797582919553,"x":"PAPER|Sommer Boosterpack 2/5★|{}","s":"PAPER|Sommer Boosterpack 2/5★|*","p":200000.0}
+{"u":"6b763ada58e90edb5e68a7047d3d9666","t":1797582919553,"x":"PAPER|Grind and Glory Boosterpack 2/5★|{}","s":"PAPER|Grind and Glory Boosterpack 2/5★|*","p":125000.0}
+{"u":"ec49063f8938759e16b4eb8da9446d97","t":1797582919553,"x":"PAPER|Redstone Boosterpack 2/5★|{}","s":"PAPER|Redstone Boosterpack 2/5★|*","p":50000.0}
+{"u":"c49874a6182ebec34574bba036759606","t":1797582919553,"x":"PAPER|Mounts of Mayhem Boosterpack 2/5★|{}","s":"PAPER|Mounts of Mayhem Boosterpack 2/5★|*","p":150000.0}
+{"u":"57110394df8c8827a08a6ebe6d160da4","t":1797582919553,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":2812.5}
+{"u":"abca487e6fd9f2d6b72b1289360074f2","t":1797582919553,"x":"PAPER|Farming and Hunting Boosterpack 2/5★|{}","s":"PAPER|Farming and Hunting Boosterpack 2/5★|*","p":100000.0}
