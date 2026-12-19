@@ -111,3 +111,36 @@
 {"u":"126c2723c0261d8c8577f6cb530a5116","t":1797669979129,"x":"PLAYER_HEAD|Rudolphs Rentierkopf|{}","s":"PLAYER_HEAD|Rudolphs Rentierkopf|*","p":221.0,"a":1}
 {"u":"e61d28fc4953d03156628421c569db07","t":1797669979136,"x":"IRON_LEGGINGS|Engelshose|{minecraft:fortune=1, minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=5}","s":"IRON_LEGGINGS|Engelshose|*","p":4410.0,"a":1}
 {"u":"ee2f93f6cf4a48c3461aff7a8aa05755","t":1797670185054,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"bccde9cae8974f894b03abbb527036e0","t":1797691097797,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"a68446cef803c20efcd9e1e95e4fa42e","t":1797691171465,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":55000.0,"a":1}
+{"u":"f12bfdec9f479b8557128a355ce47712","t":1797691188355,"x":"ELYTRA|Hasen Elytra|{minecraft:blast_protection=5, minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=10}","s":"ELYTRA|Hasen Elytra|*","p":140000.0,"a":1}
+{"u":"2671bd4ae1d1659d0f4f775f6e5f8573","t":1797691218232,"x":"GOLDEN_HORSE_ARMOR|Plüsch Axolotl 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Axolotl 2/5★|*","p":400000.0,"a":1}
+{"u":"8ea006da820ec47d1b74e74279018f0d","t":1797691220739,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":600000.0,"a":1}
+{"u":"005e2e9028216ca3c4a6b37d12c4e6f5","t":1797691222798,"x":"ELYTRA||{}","s":"ELYTRA||*","p":50000.0,"a":1}
+{"u":"7d3150b4aeeabd59f95556acd7c12c1f","t":1797691240494,"x":"GOLDEN_HORSE_ARMOR|Plüsch Leuchttintenfisch 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Leuchttintenfisch 1/5★|*","p":400000.0,"a":1}
+{"u":"e2361d0acfbb040ec0191425dfb55b9f","t":1797691269374,"x":"DIAMOND_BLOCK||{}","s":"DIAMOND_BLOCK||*","p":781.25,"a":64}
+{"u":"0ce452c18fb1c82ea45151a412d3017f","t":1797691309147,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":200001.0,"a":1}
+{"u":"df821c73c81d016b42263a89fecff5ef","t":1797691384147,"x":"DIAMOND_LEGGINGS|Winterhose|{minecraft:mending=1, minecraft:protection=4, minecraft:unbreaking=3}","s":"DIAMOND_LEGGINGS|Winterhose|*","p":200000.0,"a":1}
+{"u":"1838a38169c516a6551a2c6c2cb72e78","t":1797691417109,"x":"GOLDEN_HORSE_ARMOR|Plüsch Nichtsnutz 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Nichtsnutz 1/5★|*","p":400000.0,"a":1}
+{"u":"57ddfe53aeb9898d2767f0304cc697df","t":1797691481039,"x":"FISHING_ROD|OPBirthANGEL #8|{minecraft:luck_of_the_sea=6, minecraft:lure=8, minecraft:mending=2, minecraft:unbreaking=12}","s":"FISHING_ROD|OPBirthANGEL #8|*","p":2500000.0,"a":1}
+{"u":"7fd9126bdc97281a1cde01596d215c1a","t":1797691489618,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":1562.5,"a":64}
+{"u":"be607797c89d1a6387573c55c2eff7c7","t":1797691564146,"x":"MILK_BUCKET|zenex selbstgemachte Milch|{}","s":"MILK_BUCKET|zenex selbstgemachte Milch|*","p":1001.0,"a":1}
+{"u":"cc090b793edfd1e3a22ffeb8d8e367e3","t":1797691570677,"x":"DIAMOND_HOE|Hummerhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=2, minecraft:unbreaking=5}","s":"DIAMOND_HOE|Hummerhacke|*","p":50000.0,"a":1}
+{"u":"48fc15c7fa4f6c49e0a8e246175852cb","t":1797691638202,"x":"DIAMOND_PICKAXE|OliSchus Modpicke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"DIAMOND_PICKAXE|OliSchus Modpicke|*","p":1500000.0,"a":1}
+{"u":"64293a640fd547b27839e753e1b6e37a","t":1797691669145,"x":"CHICKEN_SPAWN_EGG|Huhn-Spawn-Egg|{}","s":"CHICKEN_SPAWN_EGG|Huhn-Spawn-Egg|*","p":100000.0,"a":1}
+{"u":"47a5cec8b447f3588b53253695d96a85","t":1797691684147,"x":"CHICKEN_SPAWN_EGG|Huhn-Spawn-Egg|{}","s":"CHICKEN_SPAWN_EGG|Huhn-Spawn-Egg|*","p":100000.0,"a":1}
+{"u":"f1a56f8101c60012eca2dfd27b18c0bb","t":1797691684151,"x":"ZOMBIE_SPAWN_EGG||{}","s":"ZOMBIE_SPAWN_EGG||*","p":26250.0,"a":1}
+{"u":"adbaf49c7e30a1224e9cb21390ffe1eb","t":1797691834146,"x":"SHEEP_SPAWN_EGG||{}","s":"SHEEP_SPAWN_EGG||*","p":57882.0,"a":1}
+{"u":"158713b686951236e5ad97a2af70799a","t":1797691845818,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"696d1e5faf01237769329637079ba939","t":1797691908957,"x":"NETHERITE_PICKAXE||{minecraft:efficiency=5, minecraft:mending=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE||*","p":75000.0,"a":1}
+{"u":"25d88ef9af7f71055c24b9c05500cf9c","t":1797692009812,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
+{"u":"dcfeaa7f50b4c3bd605fe779b4fa340b","t":1797692032998,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
+{"u":"99dfc3faca1453fea075978d2980dc98","t":1797692048218,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
+{"u":"9555b89637971bbdb90f4b73f583c9ce","t":1797692057887,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
+{"u":"100df2705c0fd3abc8e1a98f7372baf0","t":1797692492166,"x":"DIAMOND_BLOCK||{}","s":"DIAMOND_BLOCK||*","p":384.62,"a":13}
+{"u":"c258835915fa010d406ff0f5d71f1fe8","t":1797692580645,"x":"AXOLOTL_BUCKET||{}","s":"AXOLOTL_BUCKET||*","p":10000.0,"a":1}
+{"u":"4b11c5c9038cf5308292cca2c45a4ebd","t":1797692644143,"x":"PLAYER_HEAD|Schafskopf|{minecraft:loyalty=1, minecraft:protection=4}","s":"PLAYER_HEAD|Schafskopf|*","p":249001.0,"a":1}
+{"u":"18aa5e103d01f6dcd0eb49f1080d91aa","t":1797692705333,"x":"GOLDEN_HORSE_ARMOR|Unendliches T-BONE STEAK|{}","s":"GOLDEN_HORSE_ARMOR|Unendliches T-BONE STEAK|*","p":1950000.0,"a":1}
+{"u":"17e1b4f3235e27c1567262bd41e1fef2","t":1797692749146,"x":"SKELETON_SPAWN_EGG|Skelett-Spawn-Egg|{}","s":"SKELETON_SPAWN_EGG|Skelett-Spawn-Egg|*","p":110000.0,"a":1}
+{"u":"cbe5230fd6c3691d24dab71d160a6fa3","t":1797692807353,"x":"VEX_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"VEX_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":20000.0,"a":1}
+{"u":"05a8ac287a785600fd66f8a4e584f0e7","t":1797692809143,"x":"GOLDEN_HORSE_ARMOR|Purpurhelm|{}","s":"GOLDEN_HORSE_ARMOR|Purpurhelm|*","p":612000.0,"a":1}
