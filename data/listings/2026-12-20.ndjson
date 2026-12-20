@@ -332,3 +332,15 @@
 {"u":"009ce57685638339d891b94f41cb0f9a","t":1797748223889,"x":"IRON_CHESTPLATE|Frostbrustplatte|{minecraft:mending=1, minecraft:unbreaking=6}","s":"IRON_CHESTPLATE|Frostbrustplatte|*","p":1500000.0}
 {"u":"6407d4ea03a538eb24e8aea145fdd7b4","t":1797748223889,"x":"FIREWORK_ROCKET|Mini Rakete|{}","s":"FIREWORK_ROCKET|Mini Rakete|*","p":110000.0}
 {"u":"4d894f77b61df6c3d69fc7ad130c8427","t":1797748829287,"x":"NETHERITE_AXE|Shard Timber Axt|{minecraft:efficiency=8, minecraft:unbreaking=50}","s":"NETHERITE_AXE|Shard Timber Axt|*","p":500000.0}
+{"u":"b443741cb3fd6bd138815552d032e6f0","t":1797749435090,"x":"NETHERITE_PICKAXE|II OPSUCHT Bannhammer II|{}","s":"NETHERITE_PICKAXE|II OPSUCHT Bannhammer II|*","p":1500000.0}
+{"u":"a80e849b809299699ce646d18ad4fc44","t":1797749435090,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Lebkuchenherz|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Lebkuchenherz|*","p":100000.0}
+{"u":"56276393afa6ec17684682b35e58b5ae","t":1797749435090,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":350000.0}
+{"u":"bf977c9be88af8fd869ff86e8dfcd571","t":1797749435090,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Lebkuchenherz|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Lebkuchenherz|*","p":100000.0}
+{"u":"9e010df8689942a5197a922d5065f44b","t":1797749435090,"x":"GOLDEN_HORSE_ARMOR|Zombifizierter ByteException_|{}","s":"GOLDEN_HORSE_ARMOR|Zombifizierter ByteException_|*","p":1999999.0}
+{"u":"47fde27cbda3cc4cfaf498a948273566","t":1797749435090,"x":"PAPER|OP Werkzeugkoffer|{}","s":"PAPER|OP Werkzeugkoffer|*","p":30000.0}
+{"u":"3b77929808051350076ce99f9d2071fa","t":1797749435090,"x":"BOOK|Buch des Fischers|{}","s":"BOOK|Buch des Fischers|*","p":2500.0}
+{"u":"af3af7129e2376654934957719281533","t":1797749435090,"x":"CROSSBOW|Jägerarmbrust|{minecraft:mending=1, minecraft:multishot=1, minecraft:piercing=5, minecraft:quick_charge=4, minecraft:unbreaking=6}","s":"CROSSBOW|Jägerarmbrust|*","p":100000.0}
+{"u":"4491d213001c6d55d748e1a96c2fb747","t":1797749435090,"x":"BROWN_CANDLE|Flinks Adventskerze|{}","s":"BROWN_CANDLE|Flinks Adventskerze|*","p":500000.0}
+{"u":"47a5e7ad6a978c07d58301ea79b472c5","t":1797750645165,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":64.52}
+{"u":"a24549dfcea8facac512bbdd3b958eb0","t":1797750645165,"x":"NETHERITE_SWORD|Santas Lebkuchenschwert|{minecraft:looting=5, minecraft:mending=2, minecraft:sharpness=7, minecraft:sweeping_edge=4, minecraft:unbreaking=7}","s":"NETHERITE_SWORD|Santas Lebkuchenschwert|*","p":3000000.0}
+{"u":"be4af0961c19bdfac41622eaf2c1f0f5","t":1797750645165,"x":"DIAMOND_PICKAXE||{}","s":"DIAMOND_PICKAXE||*","p":10000.0}
