@@ -859,3 +859,48 @@
 {"u":"e5f56a092bfde0e8826beb66ff5b25f4","t":1797779408919,"x":"PLAYER_HEAD|SkyGuyTV|{}","s":"PLAYER_HEAD|SkyGuyTV|*","p":15000.0}
 {"u":"18f338888713217e20ebb84ee0f16c4d","t":1797779408919,"x":"COPPER_SPEAR||{}","s":"COPPER_SPEAR||*","p":100.0}
 {"u":"e8af6057f810067a05febd936623dbb6","t":1797779408919,"x":"SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":25000.0}
+{"u":"2c8d531b1b379414fa065c19f87673a1","t":1797780014837,"x":"DIAMOND_BOOTS|OPBirthSCHUHE #8|{minecraft:feather_falling=8, minecraft:mending=2, minecraft:protection=18, minecraft:unbreaking=12}","s":"DIAMOND_BOOTS|OPBirthSCHUHE #8|*","p":3000000.0}
+{"u":"604384c3f77a1720e5c6fb20d5efea62","t":1797780014837,"x":"ELYTRA|Party-Elytra|{minecraft:blast_protection=8, minecraft:fire_protection=8, minecraft:projectile_protection=8, minecraft:protection=8}","s":"ELYTRA|Party-Elytra|*","p":9.0E7}
+{"u":"9f4afe67fa6cba1e12e324b0d2a0ed7a","t":1797780014837,"x":"IRON_LEGGINGS|Eiskriegerhose|{minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=9}","s":"IRON_LEGGINGS|Eiskriegerhose|*","p":500000.0}
+{"u":"1b8a313ec718343a8e11c5dbf0d7b962","t":1797780014837,"x":"IRON_CHESTPLATE|Eiskriegerbrustplatte|{minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=9}","s":"IRON_CHESTPLATE|Eiskriegerbrustplatte|*","p":650000.0}
+{"u":"0a69b77d87a7808483ab87e790e07c4a","t":1797780014837,"x":"GOLDEN_HORSE_ARMOR|Höllenhelm|{minecraft:blast_protection=7, minecraft:fire_protection=12, minecraft:mending=2, minecraft:protection=7, minecraft:unbreaking=7}","s":"GOLDEN_HORSE_ARMOR|Höllenhelm|*","p":2000000.0}
+{"u":"ff16a12b0adef6ad849f0089421d3499","t":1797780014837,"x":"DIAMOND_HELMET|Winterhelm|{minecraft:mending=1, minecraft:protection=4, minecraft:respiration=3, minecraft:unbreaking=3}","s":"DIAMOND_HELMET|Winterhelm|*","p":1000000.0}
+{"u":"7df2aed2760ddbaa2d714bda3a209f47","t":1797780014837,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":450000.0}
+{"u":"a205e7adc26d9ea3440f0508cae01d01","t":1797780014837,"x":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|*","p":300000.0}
+{"u":"c267e7182a2d61b65e793b86667749fa","t":1797780014837,"x":"CLOCK|Taschenuhr des Weihnachtsmanns|{}","s":"CLOCK|Taschenuhr des Weihnachtsmanns|*","p":150000.0}
+{"u":"79f1a7a72d608b26b66c534123c35dbd","t":1797780014837,"x":"GOLDEN_HORSE_ARMOR|Plüsch Kuh 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Kuh 2/5★|*","p":400000.0}
+{"u":"7462f42302cf79468070463281791c93","t":1797780014837,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":50000.0}
+{"u":"b8d84c1608d3395b57d09ce0b6612cbb","t":1797780014837,"x":"ELYTRA||{}","s":"ELYTRA||*","p":45000.0}
+{"u":"8d6a8471d2db08556517fc4bb716633b","t":1797780014837,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":1500000.0}
+{"u":"379cf570ec7300c95b9c4eea54904233","t":1797780014837,"x":"BREEZE_ROD||{}","s":"BREEZE_ROD||*","p":625.0}
+{"u":"44c2d9078161cf79bca91650cc96f0ef","t":1797780014837,"x":"APPLE|Zwergenpilz|{}","s":"APPLE|Zwergenpilz|*","p":50000.0}
+{"u":"ec5309ad902f917bbda762c2e51b2167","t":1797780014837,"x":"DIAMOND_SPEAR|Erntemeisterspeer|{minecraft:lunge=3, minecraft:mending=1, minecraft:sharpness=5, minecraft:smite=5, minecraft:unbreaking=4}","s":"DIAMOND_SPEAR|Erntemeisterspeer|*","p":325000.0}
+{"u":"e6f3e42f02b881bef2543790166c7983","t":1797780014837,"x":"IRON_LEGGINGS|Eiswandererhose|{minecraft:mending=1, minecraft:protection=6, minecraft:swift_sneak=3, minecraft:unbreaking=7}","s":"IRON_LEGGINGS|Eiswandererhose|*","p":200000.0}
+{"u":"f48fff5fd72518e08a5370467156565a","t":1797780620146,"x":"DIAMOND_CHESTPLATE|Winterbrustplatte|{minecraft:mending=1, minecraft:protection=4, minecraft:unbreaking=3}","s":"DIAMOND_CHESTPLATE|Winterbrustplatte|*","p":150000.0}
+{"u":"8033f51189f351a06d8af33ff895421e","t":1797780620146,"x":"PAPER|Wichtel Emmy 4/5★|{}","s":"PAPER|Wichtel Emmy 4/5★|*","p":75000.0}
+{"u":"a45112ca5f49aa557de02b3e39b45178","t":1797780620146,"x":"GOLDEN_HORSE_ARMOR|Weihnachts Emmy|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachts Emmy|*","p":410000.0}
+{"u":"2dc0f3d2f395518e82d4afe4aa64dd65","t":1797780620146,"x":"DIAMOND_HELMET|Winterhelm|{minecraft:mending=1, minecraft:protection=4, minecraft:respiration=3, minecraft:unbreaking=3}","s":"DIAMOND_HELMET|Winterhelm|*","p":180000.0}
+{"u":"b623a1c9efde92f9314b8f7fe26bcc3e","t":1797780620146,"x":"GOLDEN_HORSE_ARMOR|Nikolaushut|{}","s":"GOLDEN_HORSE_ARMOR|Nikolaushut|*","p":100000.0}
+{"u":"bfbad006e7a51ecc7eeaf8173dd2efa2","t":1797780620146,"x":"NETHERITE_SWORD|Wasserwaage|{minecraft:knockback=3, minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Wasserwaage|*","p":200000.0}
+{"u":"2238fcf4ed3629f85013e35e4d0bb9bf","t":1797780620146,"x":"GOLDEN_HORSE_ARMOR|Item Sockelplatte|{}","s":"GOLDEN_HORSE_ARMOR|Item Sockelplatte|*","p":500000.0}
+{"u":"577db979f3f7d6893a52ca870dd0dba5","t":1797780620146,"x":"YELLOW_SHULKER_BOX|Besonderes Kopf Paket|{}","s":"YELLOW_SHULKER_BOX|Besonderes Kopf Paket|*","p":350000.0}
+{"u":"56bb1803946363bcf4bafd044af8daa0","t":1797780620146,"x":"GOLDEN_HORSE_ARMOR|Kleines Weihnachtsgeschenk|{}","s":"GOLDEN_HORSE_ARMOR|Kleines Weihnachtsgeschenk|*","p":80000.0}
+{"u":"8cd2aed6a542f9bc78ddb6e8a339348c","t":1797780620146,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":425000.0}
+{"u":"b17509dc58dc9e3029efa34f402846ec","t":1797780620146,"x":"MAGENTA_SHULKER_BOX|Blumen Paket|{}","s":"MAGENTA_SHULKER_BOX|Blumen Paket|*","p":300000.0}
+{"u":"c9447247466d677dd1dd39a6599dedfe","t":1797780620146,"x":"LIGHT_BLUE_SHULKER_BOX|OPSUCHT Rucksack|{}","s":"LIGHT_BLUE_SHULKER_BOX|OPSUCHT Rucksack|*","p":190000.0}
+{"u":"6e58d0fd1f451424bc34d7388f795fa6","t":1797780620146,"x":"NETHERITE_SWORD|Wasserwaage|{minecraft:knockback=3, minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Wasserwaage|*","p":200000.0}
+{"u":"914a813d553eb28f26f6c55673381d04","t":1797780620146,"x":"DIAMOND_SPEAR|Erntemeisterspeer|{minecraft:lunge=3, minecraft:mending=1, minecraft:sharpness=5, minecraft:smite=5, minecraft:unbreaking=4}","s":"DIAMOND_SPEAR|Erntemeisterspeer|*","p":400000.0}
+{"u":"6d7a65eb72e3676840bcf69417de8cff","t":1797780620146,"x":"IRON_HELMET||{minecraft:aqua_affinity=1, minecraft:respiration=3, minecraft:unbreaking=3}","s":"IRON_HELMET||*","p":500000.0}
+{"u":"beaac8b728e9ef1e0af90ec1d539c71c","t":1797780620146,"x":"GOLDEN_HORSE_ARMOR|Plüsch Nautilus 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Nautilus 1/5★|*","p":150000.0}
+{"u":"ae04f8b9ee12887790b022d189f07089","t":1797780620146,"x":"NETHERITE_PICKAXE|Steampunk Spitzhacke|{minecraft:efficiency=10, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=8}","s":"NETHERITE_PICKAXE|Steampunk Spitzhacke|*","p":5.9999E7}
+{"u":"407e8b3282219ce61efa7da7f21e73eb","t":1797781224841,"x":"BROWN_CANDLE|Flinks Adventskerze|{}","s":"BROWN_CANDLE|Flinks Adventskerze|*","p":5000.0}
+{"u":"bc9638654227675ffd4e9bf70678b25f","t":1797781224841,"x":"CLOCK|Taschenuhr des Weihnachtsmanns|{}","s":"CLOCK|Taschenuhr des Weihnachtsmanns|*","p":5000.0}
+{"u":"0dbf685300c8cb7f073f52daafbdbde9","t":1797781224841,"x":"GOLDEN_HORSE_ARMOR|Plüsch Biene 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Biene 1/5★|*","p":150000.0}
+{"u":"e62aac8b4d31f43a26b8dc917c4555bc","t":1797781224841,"x":"GOLDEN_HORSE_ARMOR|Plüsch Eisbär 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Eisbär 2/5★|*","p":350000.0}
+{"u":"34e5f2652cbb5410fd03ce6c411a4c8b","t":1797781224841,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":500000.0}
+{"u":"28db1c576883ea4b4324bca4924ba9d5","t":1797781224841,"x":"PAPER|Angler Phil 5/5★|{}","s":"PAPER|Angler Phil 5/5★|*","p":7000000.0}
+{"u":"b7faa3c6b8518c1d8647d9e547725647","t":1797781224841,"x":"NETHERITE_CHESTPLATE|Normale ★ Brust|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_CHESTPLATE|Normale ★ Brust|*","p":66000.0}
+{"u":"6dce2856f14cd029d70d86d885e66409","t":1797781224841,"x":"GOLDEN_HORSE_ARMOR|Plüsch Kabeljau 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Kabeljau 1/5★|*","p":150000.0}
+{"u":"c13eb951b8b36eb4dd75e19d61c32d5e","t":1797781224841,"x":"GUSTER_BANNER_PATTERN|Businezz Winter Ideenliste|{}","s":"GUSTER_BANNER_PATTERN|Businezz Winter Ideenliste|*","p":5000.0}
+{"u":"35e2d629251a21ba73e4744baba67698","t":1797781224841,"x":"NETHERITE_CHESTPLATE|Normale ★ Brust|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_CHESTPLATE|Normale ★ Brust|*","p":10000.0}
+{"u":"ba4b1612758188c286d8184d6a144d10","t":1797781224841,"x":"GRAY_BUNDLE|Boosterpack Bundle|{}","s":"GRAY_BUNDLE|Boosterpack Bundle|*","p":5600000.0}
