@@ -183,3 +183,26 @@
 {"u":"df9154f1d7b681f2147aeaed861a0bd6","t":1797864180888,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":5250.0,"a":1}
 {"u":"af0f4334c5e7264abd38b42ad7f12423","t":1797864185474,"x":"NETHERITE_PICKAXE|Glowstonespitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Glowstonespitzhacke|*","p":300000.0,"a":1}
 {"u":"29d3110b0cbe27cdcb393aeee157718b","t":1797864193758,"x":"POTION|Trank der Feuerresistenz|{}","s":"POTION|Trank der Feuerresistenz|*","p":20000.0,"a":1}
+{"u":"07892014fa3519668e0fadac83d198a6","t":1797864213078,"x":"SHULKER_BOX||{}","s":"SHULKER_BOX||*","p":150000.0,"a":1}
+{"u":"851f53bafa74282dfe05668bb823fa6a","t":1797864281146,"x":"PAPER|OPPASS Wichtel 2/5★|{}","s":"PAPER|OPPASS Wichtel 2/5★|*","p":10500.0,"a":1}
+{"u":"b54fb05bce3b6adabc53052fd39a0ce6","t":1797864335638,"x":"LEATHER_HELMET|Engelshelm|{minecraft:fortune=1, minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=5}","s":"LEATHER_HELMET|Engelshelm|*","p":145000.0,"a":1}
+{"u":"9d434ba6f337a6f24877a28bd8de1900","t":1797864510884,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":6300.0,"a":1}
+{"u":"02b04680c1cdefea164b2b51fdcf4a17","t":1797864689619,"x":"HOPPER|Filtertrichter|{}","s":"HOPPER|Filtertrichter|*","p":1300000.0,"a":1}
+{"u":"260554ee85d2fdad1aab96d897715d4d","t":1797864750042,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE||*","p":120000.0,"a":1}
+{"u":"f03e40f19bb76032c6ff642354a5ddcb","t":1797864884437,"x":"BROWN_CANDLE|Flinks Adventskerze|{}","s":"BROWN_CANDLE|Flinks Adventskerze|*","p":10000.0,"a":1}
+{"u":"1494f2cb7b4bb35e7617b68647aca062","t":1797865170886,"x":"NETHERITE_AXE|Frostaxt|{minecraft:efficiency=5, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=6}","s":"NETHERITE_AXE|Frostaxt|*","p":220001.0,"a":1}
+{"u":"574ffa7c840c1d05511ffc7e133d92f0","t":1797865260885,"x":"GOLDEN_HORSE_ARMOR|Plüsch Schildkröte 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Schildkröte 2/5★|*","p":250000.0,"a":1}
+{"u":"43337bb20bf4330a38f5b43aa3b9b59d","t":1797865324181,"x":"GOLDEN_HORSE_ARMOR|Spawnegg | Pinguin|{}","s":"GOLDEN_HORSE_ARMOR|Spawnegg | Pinguin|*","p":25000.0,"a":1}
+{"u":"bb88534cd1a0cdb5836e336cc2667f24","t":1797865411830,"x":"DIAMOND_AXE|Minion-Axt|{minecraft:efficiency=5, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"DIAMOND_AXE|Minion-Axt|*","p":375000.0,"a":1}
+{"u":"56aa981c4fa2bf7d44ed6ad3416e4746","t":1797865462619,"x":"NETHERITE_SWORD|Kirschblütenfächer|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"NETHERITE_SWORD|Kirschblütenfächer|*","p":550000.0,"a":1}
+{"u":"10b753cdff3167efa266625c604ea9a1","t":1797865485885,"x":"ELYTRA|Shard Elytra|{minecraft:infinity=1, minecraft:mending=1, minecraft:protection=4, minecraft:unbreaking=5}","s":"ELYTRA|Shard Elytra|*","p":27565.0,"a":1}
+{"u":"b2981b5e7da9e94adb3538b6d11899c5","t":1797865500885,"x":"GOLDEN_HORSE_ARMOR|Grünes Geschenk|{}","s":"GOLDEN_HORSE_ARMOR|Grünes Geschenk|*","p":50000.0,"a":1}
+{"u":"8258f91bf185389d3d2ae3a4037f856f","t":1797865530885,"x":"GOLDEN_HORSE_ARMOR|Grünes Geschenk|{}","s":"GOLDEN_HORSE_ARMOR|Grünes Geschenk|*","p":50000.0,"a":1}
+{"u":"b3b08f08603f0b358663ecc19c6bfe34","t":1797865559316,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":320000.0,"a":1}
+{"u":"f0685271a22b06ff43ec84713f21463f","t":1797865571747,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":24999.0,"a":1}
+{"u":"0cc0f341dc8e1d4eb4d02852ce66a797","t":1797865572195,"x":"GOLDEN_HORSE_ARMOR|Eiswandererhelm|{minecraft:mending=1, minecraft:protection=6, minecraft:respiration=4, minecraft:unbreaking=7}","s":"GOLDEN_HORSE_ARMOR|Eiswandererhelm|*","p":150000.0,"a":1}
+{"u":"bf166964de1f6acc7cb44b4989bbfe07","t":1797865579149,"x":"APPLE|Zwergenpilz|{}","s":"APPLE|Zwergenpilz|*","p":24999.0,"a":1}
+{"u":"39a9e21330b9912caf47e8b7639355f4","t":1797865734981,"x":"NETHERITE_SHOVEL|Schneeschieber|{minecraft:efficiency=5, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_SHOVEL|Schneeschieber|*","p":500000.0,"a":1}
+{"u":"62b205cc6802a2c69042530f37e85b75","t":1797865847570,"x":"GOLDEN_HORSE_ARMOR|Zombifizierte EinfachEmmy|{}","s":"GOLDEN_HORSE_ARMOR|Zombifizierte EinfachEmmy|*","p":2000000.0,"a":1}
+{"u":"f53444fda1f06679a0f0ad29c845b8ea","t":1797865893515,"x":"GOLDEN_HORSE_ARMOR|Gießkanne|{}","s":"GOLDEN_HORSE_ARMOR|Gießkanne|*","p":300000.0,"a":1}
+{"u":"b45c057642b605aabda0ee7914860e93","t":1797865926402,"x":"PAPER|OPSUCHT Kinderpunsch|{}","s":"PAPER|OPSUCHT Kinderpunsch|*","p":82000.2,"a":5}
