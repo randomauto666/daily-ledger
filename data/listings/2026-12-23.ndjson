@@ -283,3 +283,28 @@
 {"u":"71c83a5bdb663df0c7d63a2bba85db2c","t":1798008889692,"x":"DIAMOND_HELMET|.. Flinks Admin-Helm ..|{minecraft:aqua_affinity=6, minecraft:mending=1, minecraft:protection=10, minecraft:respiration=8, minecraft:unbreaking=10}","s":"DIAMOND_HELMET|.. Flinks Admin-Helm ..|*","p":600000.0}
 {"u":"54afe86cdbfb7228df14a24b21e46dbb","t":1798009496511,"x":"NETHERITE_SWORD|Santas Lebkuchenschwert|{minecraft:looting=5, minecraft:mending=2, minecraft:sharpness=7, minecraft:sweeping_edge=4, minecraft:unbreaking=7}","s":"NETHERITE_SWORD|Santas Lebkuchenschwert|*","p":2400000.0}
 {"u":"7418e4046f560d82cac18e296d6383ec","t":1798010707031,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":1000000.0}
+{"u":"6844c6f944aedac04bf086fccd791e78","t":1798011313688,"x":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|*","p":550000.0}
+{"u":"c6d0abe42b7e3381d83a5fc42b20b097","t":1798011313688,"x":"NETHERITE_SHOVEL|Tonschaufler|{minecraft:efficiency=6, minecraft:mending=2, minecraft:silk_touch=1, minecraft:unbreaking=7}","s":"NETHERITE_SHOVEL|Tonschaufler|*","p":700000.0}
+{"u":"c38a03d7513f4f4af51ac648095e1fef","t":1798011313688,"x":"NETHERITE_SWORD|Frostzahndolch|{minecraft:mending=1, minecraft:sharpness=5, minecraft:sweeping_edge=5, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Frostzahndolch|*","p":550000.0}
+{"u":"20a58510c30cdab62135a02480e54d33","t":1798011313688,"x":"SHEEP_SPAWN_EGG||{}","s":"SHEEP_SPAWN_EGG||*","p":110000.0}
+{"u":"5f0c3443dddfb8f8d83ed4e41c58f029","t":1798011313688,"x":"NETHERITE_SHOVEL|Erdspalter-Schaufel|{minecraft:efficiency=5, minecraft:mending=1, minecraft:unbreaking=4}","s":"NETHERITE_SHOVEL|Erdspalter-Schaufel|*","p":1100000.0}
+{"u":"b0eafa5a22645abc50fd85773ad13a63","t":1798011313688,"x":"DIAMOND_PICKAXE|OliSchus Modpicke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"DIAMOND_PICKAXE|OliSchus Modpicke|*","p":1800000.0}
+{"u":"135c42d5f2be28d4eb087d354adde945","t":1798011313688,"x":"GOLDEN_HORSE_ARMOR|Weihnachts Philip|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachts Philip|*","p":850000.0}
+{"u":"dc80148221651a1a64322c0842ae55aa","t":1798011313688,"x":"NETHERITE_AXE|Runenbrecher|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Runenbrecher|*","p":6300000.0}
+{"u":"45a61eff1418193153a24d0158aa119f","t":1798011313688,"x":"ENDER_PEARL|Herobrines Enderperle|{minecraft:infinity=1}","s":"ENDER_PEARL|Herobrines Enderperle|*","p":51000.0}
+{"u":"76f9587c37ee0f8dda9add03e2dc4fbb","t":1798011313688,"x":"GOLDEN_HORSE_ARMOR|Tragbare Steinsäge|{}","s":"GOLDEN_HORSE_ARMOR|Tragbare Steinsäge|*","p":550000.0}
+{"u":"64fed8e71cbba44a663261d1a965e558","t":1798011313688,"x":"FISHING_ROD|Poseidons Angel|{minecraft:luck_of_the_sea=9, minecraft:lure=8, minecraft:mending=2, minecraft:unbreaking=10}","s":"FISHING_ROD|Poseidons Angel|*","p":6.3E7}
+{"u":"16ecff24df2608335b84d1c3e9b49d1b","t":1798011918974,"x":"ENDER_PEARL||{}","s":"ENDER_PEARL||*","p":312.5}
+{"u":"b1222e8a600d257bf4cd2d12f0e9f3bf","t":1798011918974,"x":"GOLDEN_HORSE_ARMOR|Moosstab|{}","s":"GOLDEN_HORSE_ARMOR|Moosstab|*","p":200000.0}
+{"u":"2ad153267c73e0da44db6c35d6182148","t":1798011918974,"x":"GOLDEN_HORSE_ARMOR|Eiskriegerhelm|{minecraft:mending=1, minecraft:protection=8, minecraft:respiration=4, minecraft:unbreaking=9}","s":"GOLDEN_HORSE_ARMOR|Eiskriegerhelm|*","p":800000.0}
+{"u":"d2bbe30b7f51d436e2c9e374bb691e8e","t":1798011918974,"x":"NETHERITE_SWORD||{minecraft:fire_aspect=2, minecraft:knockback=2, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"NETHERITE_SWORD||*","p":300000.0}
+{"u":"cc3adeff13814ea5a3fddf6db4d252e0","t":1798011918974,"x":"MILK_BUCKET|Santas Milch|{}","s":"MILK_BUCKET|Santas Milch|*","p":20000.0}
+{"u":"f4a2d5b1fa0f84c7402ec6b110f107ae","t":1798012524282,"x":"SHULKER_SHELL||{}","s":"SHULKER_SHELL||*","p":300000.0}
+{"u":"43b2f2b75a05056d0e4fcb1d3b86a3ea","t":1798012524282,"x":"PAPER|OP Itemfabrik 3/5★|{}","s":"PAPER|OP Itemfabrik 3/5★|*","p":1000000.0}
+{"u":"ca6c966d61670f219ecd84b7a099a2d5","t":1798012524282,"x":"DIAMOND_SWORD|Winterelfenschwert|{minecraft:fire_aspect=2, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=6}","s":"DIAMOND_SWORD|Winterelfenschwert|*","p":99999.0}
+{"u":"c3ad9fba3fb9b7011261d953c27a5e86","t":1798012524282,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2812.5}
+{"u":"c94ce08938370a94e9640be13d4689af","t":1798012524282,"x":"BOW|Eisbogen|{minecraft:infinity=1, minecraft:mending=1, minecraft:power=10, minecraft:punch=4, minecraft:unbreaking=10}","s":"BOW|Eisbogen|*","p":1.15E7}
+{"u":"104e3f1f136c044a3788e4ab35e23557","t":1798012524282,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Weihnachtsstiefel|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Weihnachtsstiefel|*","p":500000.0}
+{"u":"f42eeac5dd37a3f71a2816afb5135f31","t":1798012524282,"x":"SHULKER_SHELL||{}","s":"SHULKER_SHELL||*","p":300000.0}
+{"u":"66ec28d709f6b232ce0c2e74ef504f90","t":1798012524282,"x":"SHULKER_SHELL||{}","s":"SHULKER_SHELL||*","p":300000.0}
+{"u":"78e1de6c5d85756611fd0d658f4e0cee","t":1798012524282,"x":"DIAMOND_SHOVEL|Winterelfenschaufel|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"DIAMOND_SHOVEL|Winterelfenschaufel|*","p":99999.0}
