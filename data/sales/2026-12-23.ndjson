@@ -275,3 +275,25 @@
 {"u":"7518e00773c040477d3da45a410ea135","t":1798028702075,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
 {"u":"375da095eca9f7e18bdaa3b27ffed87c","t":1798028714647,"x":"ITEM_FRAME|Rahmen (unsichtbar)|{}","s":"ITEM_FRAME|Rahmen (unsichtbar)|*","p":4500.0,"a":4}
 {"u":"6dabacf9b5f10b0802713ca3e5a2b60a","t":1798028748452,"x":"TURTLE_EGG||{}","s":"TURTLE_EGG||*","p":12.56,"a":16}
+{"u":"07532155ec2034fc256c3b9e3aecc105","t":1798028856533,"x":"GOLDEN_HORSE_ARMOR|Redstone Jetpack|{}","s":"GOLDEN_HORSE_ARMOR|Redstone Jetpack|*","p":7990000.0,"a":1}
+{"u":"6243a6cd09d0f27202737dd2c5f1fb02","t":1798028911585,"x":"PLAYER_HEAD|Rote Weihnachtskugel|{}","s":"PLAYER_HEAD|Rote Weihnachtskugel|*","p":10000.0,"a":1}
+{"u":"e5790e464bee9d0ca1208914ce6b890a","t":1798028971655,"x":"NETHERITE_BOOTS|Normale ★ Schuhe|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_BOOTS|Normale ★ Schuhe|*","p":45000.0,"a":1}
+{"u":"dfefb9ed21142697b5645b989e8ffaf4","t":1798028986238,"x":"GOLDEN_HORSE_ARMOR|Eis Zepter|{minecraft:infinity=1}","s":"GOLDEN_HORSE_ARMOR|Eis Zepter|*","p":800000.0,"a":1}
+{"u":"414cdfcc19e48059a0631d8cfc64aeb4","t":1798029002853,"x":"NETHERITE_HOE|Frosthacke|{minecraft:efficiency=5, minecraft:fortune=4, minecraft:mending=1, minecraft:unbreaking=6}","s":"NETHERITE_HOE|Frosthacke|*","p":160000.0,"a":1}
+{"u":"b50d6537c4d55583745f2b1e87f7f7f6","t":1798029033453,"x":"DIAMOND_BOOTS|Winterschuhe|{minecraft:feather_falling=3, minecraft:mending=1, minecraft:protection=4, minecraft:unbreaking=3}","s":"DIAMOND_BOOTS|Winterschuhe|*","p":7106.0,"a":1}
+{"u":"1bf47f3af39ac42702a414367aa93a1d","t":1798029267784,"x":"NETHERITE_SWORD|Koboldklinge|{minecraft:fire_aspect=1, minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Koboldklinge|*","p":750000.0,"a":1}
+{"u":"6182f46aa067925dbf331ce4363f3de3","t":1798029306520,"x":"DIAMOND_BOOTS|Winterschuhe|{minecraft:feather_falling=3, minecraft:mending=1, minecraft:protection=4, minecraft:unbreaking=3}","s":"DIAMOND_BOOTS|Winterschuhe|*","p":10000.0,"a":1}
+{"u":"c0716664b891c7e4125b6318ae2797a9","t":1798029830482,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Weihnachtsbaum|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Weihnachtsbaum|*","p":1000000.0,"a":1}
+{"u":"d541d1461dfa4363d9055260ee1569bd","t":1798030241813,"x":"TOTEM_OF_UNDYING|OP Aktenkoffer|{}","s":"TOTEM_OF_UNDYING|OP Aktenkoffer|*","p":250000.0,"a":1}
+{"u":"3b84ff953c607c0efd478ea78a2f7cac","t":1798030254816,"x":"TOTEM_OF_UNDYING|OP Aktenkoffer|{}","s":"TOTEM_OF_UNDYING|OP Aktenkoffer|*","p":250000.0,"a":1}
+{"u":"2a74a6f9ff2b2a6c091d8ed30aa21656","t":1798030314484,"x":"GOLDEN_HORSE_ARMOR|Megaperle|{}","s":"GOLDEN_HORSE_ARMOR|Megaperle|*","p":330000.0,"a":1}
+{"u":"26f80285fc8484335af9690690541433","t":1798030325537,"x":"TOTEM_OF_UNDYING|Flammentalisman|{}","s":"TOTEM_OF_UNDYING|Flammentalisman|*","p":300000.0,"a":1}
+{"u":"fdbe7581860778fa73e3081775138432","t":1798030337197,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":1750000.0,"a":1}
+{"u":"1f4c7e5776e70abf5863cf0df569d9e0","t":1798030344927,"x":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|*","p":200000.0,"a":1}
+{"u":"1667a681f5722a255d953e1dfdf27754","t":1798030501708,"x":"GOLDEN_HORSE_ARMOR|Skihelm|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=4}","s":"GOLDEN_HORSE_ARMOR|Skihelm|*","p":300000.0,"a":1}
+{"u":"c85ee291a177eec8deb5935d782f6565","t":1798030527326,"x":"GOLDEN_HORSE_ARMOR|Tragbare Steinsäge|{}","s":"GOLDEN_HORSE_ARMOR|Tragbare Steinsäge|*","p":300000.0,"a":1}
+{"u":"d6ef9f8e0f16e0ec4e5479fc34ddb515","t":1798030554827,"x":"GOLDEN_HORSE_ARMOR|Skihelm|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=4}","s":"GOLDEN_HORSE_ARMOR|Skihelm|*","p":400000.0,"a":1}
+{"u":"756a9c906f5eeb6069d770f2b5f82969","t":1798030591368,"x":"NETHERITE_SWORD|Erfahrungsklinge|{minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Erfahrungsklinge|*","p":400000.0,"a":1}
+{"u":"0d1029b4861f77ca33b80a86af34bb8a","t":1798030608453,"x":"NETHERITE_BOOTS|Normale ★ Schuhe|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_BOOTS|Normale ★ Schuhe|*","p":2100.0,"a":1}
+{"u":"c498c5df00c07c3837221233c5e47e7b","t":1798030617705,"x":"BOW|Jägerbogen|{minecraft:flame=2, minecraft:infinity=1, minecraft:mending=1, minecraft:power=6, minecraft:unbreaking=6}","s":"BOW|Jägerbogen|*","p":400000.0,"a":1}
+{"u":"ccda48d9b2f1228be50bb1890058d237","t":1798030623452,"x":"NETHERITE_BOOTS|Normale ★ Schuhe|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_BOOTS|Normale ★ Schuhe|*","p":2100.0,"a":1}
