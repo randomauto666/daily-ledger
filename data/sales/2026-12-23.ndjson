@@ -84,3 +84,17 @@
 {"u":"cb19b4445e9cf364a9a8e501d16b00f6","t":1798012269712,"x":"NETHERITE_SHOVEL|Fischerschaufel|{minecraft:efficiency=6, minecraft:fortune=4, minecraft:mending=1, minecraft:unbreaking=7}","s":"NETHERITE_SHOVEL|Fischerschaufel|*","p":300000.0,"a":1}
 {"u":"9782db57c853ff9a1cebd8d4f6208869","t":1798012316185,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":3550.0,"a":20}
 {"u":"69f647508bb1b8d78b77b1e97c83cd31","t":1798012522955,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":480000.0,"a":1}
+{"u":"f7965ca725e29f09034addb8180206b0","t":1798012670335,"x":"GOLDEN_HORSE_ARMOR|Magischer Kuchen|{}","s":"GOLDEN_HORSE_ARMOR|Magischer Kuchen|*","p":450000.0,"a":1}
+{"u":"9195bbfcbd611b1b7e15cf3f8d2d7714","t":1798012742220,"x":"GOLDEN_HORSE_ARMOR|Thron des Weihnachtsmanns|{}","s":"GOLDEN_HORSE_ARMOR|Thron des Weihnachtsmanns|*","p":855000.0,"a":1}
+{"u":"b84f4ec851d83138b4fd55d7b3c3fd9a","t":1798012817463,"x":"GOLDEN_HORSE_ARMOR|Magischer Kuchen|{}","s":"GOLDEN_HORSE_ARMOR|Magischer Kuchen|*","p":650000.0,"a":1}
+{"u":"8648ad53e1b3cdfeef37032222699cb9","t":1798012890376,"x":"GOLDEN_HORSE_ARMOR|Magischer Kuchen|{}","s":"GOLDEN_HORSE_ARMOR|Magischer Kuchen|*","p":875000.0,"a":1}
+{"u":"91ad2d984d9b28c7e8ed6610483267c4","t":1798013049186,"x":"NETHERITE_AXE|Shard Timber Axt|{minecraft:efficiency=8, minecraft:unbreaking=50}","s":"NETHERITE_AXE|Shard Timber Axt|*","p":2050000.0,"a":1}
+{"u":"2dbec775bc403ffb1234b9476e607b4f","t":1798013174555,"x":"NETHERITE_SWORD|Aquaspeer|{minecraft:mending=1, minecraft:sharpness=6, minecraft:sweeping_edge=4, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Aquaspeer|*","p":1500000.0,"a":1}
+{"u":"f0510b3a0ffb4f3958d64891b3617029","t":1798013433776,"x":"POTION||{}","s":"POTION||*","p":1.0,"a":1}
+{"u":"093a2425e20b49b8cd6161a182c753e4","t":1798013605710,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
+{"u":"7cf70f7309f11fa5f1b83bbfe2374a2b","t":1798013679813,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
+{"u":"a55b40fb1fca37eaf53b09e323cb4a0f","t":1798013831393,"x":"GOLDEN_HORSE_ARMOR|Zuckerstangenlaterne|{}","s":"GOLDEN_HORSE_ARMOR|Zuckerstangenlaterne|*","p":199999.0,"a":1}
+{"u":"c108880a442ef7801c79282e186f2222","t":1798013872240,"x":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|{minecraft:aqua_affinity=1, minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=8, minecraft:respiration=5, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|*","p":1259990.0,"a":1}
+{"u":"c3ad9fba3fb9b7011261d953c27a5e86","t":1798013941993,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2812.5,"a":64}
+{"u":"14970b14567129ead001dfc4058e648f","t":1798014138977,"x":"GOLDEN_HORSE_ARMOR|Helm des Olymp|{minecraft:fire_protection=6, minecraft:mending=2, minecraft:projectile_protection=9, minecraft:protection=7, minecraft:unbreaking=8}","s":"GOLDEN_HORSE_ARMOR|Helm des Olymp|*","p":1199999.0,"a":1}
+{"u":"dfca7475f78ba01a2775c00038923479","t":1798014244247,"x":"NETHERITE_HELMET|Normaler ★ Helm|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_HELMET|Normaler ★ Helm|*","p":55000.0,"a":1}
