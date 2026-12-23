@@ -702,3 +702,31 @@
 {"u":"efba76ced93af7cbda6924a8a7e1b062","t":1798034300341,"x":"NETHERITE_AXE|Shard Timber Axt|{minecraft:efficiency=8, minecraft:unbreaking=50}","s":"NETHERITE_AXE|Shard Timber Axt|*","p":500000.0}
 {"u":"7f97edad3524596e170ed309ad2b26a4","t":1798034300341,"x":"NETHERITE_SHOVEL|Abenteurerschaufel|{minecraft:efficiency=5, minecraft:fortune=4, minecraft:mending=1, minecraft:unbreaking=6}","s":"NETHERITE_SHOVEL|Abenteurerschaufel|*","p":349999.0}
 {"u":"912d8de21ebce0553e6334f27c2c1fa5","t":1798034300341,"x":"NETHERITE_PICKAXE|Macher Picke|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE|Macher Picke|*","p":70000.0}
+{"u":"08dcc49d88ae26c48d890d47df1a429c","t":1798034906834,"x":"GOLDEN_HORSE_ARMOR|Blockwandlerkanone|{}","s":"GOLDEN_HORSE_ARMOR|Blockwandlerkanone|*","p":2.5E7}
+{"u":"81f81462c04600bae0564b69d3f60ead","t":1798034906834,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":350000.0}
+{"u":"c7134736fd703f4c5ad97fe88940d662","t":1798034906834,"x":"ELYTRA|Party-Elytra|{minecraft:blast_protection=8, minecraft:fire_protection=8, minecraft:projectile_protection=8, minecraft:protection=8}","s":"ELYTRA|Party-Elytra|*","p":7.5E7}
+{"u":"01eb27c5f4ccccbacbd16ba615787514","t":1798034906834,"x":"ELYTRA||{}","s":"ELYTRA||*","p":65000.0}
+{"u":"e83e7c75c3358cfb81f630a84ca3f59e","t":1798034906834,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":10000.0}
+{"u":"449b6183d1870bb9677c2bd984c0ba58","t":1798034906834,"x":"PAPER|Klarabella Collectible 1/5★|{}","s":"PAPER|Klarabella Collectible 1/5★|*","p":45000.0}
+{"u":"64c6609b36a916c8fea9eee2eee37369","t":1798035511854,"x":"PLAYER_HEAD|EinfachEmmy|{}","s":"PLAYER_HEAD|EinfachEmmy|*","p":800000.0}
+{"u":"85f2301f05d34eab2b9d7a17bc7b0bc3","t":1798035511854,"x":"GOLDEN_HORSE_ARMOR|EinfachEmmy Statue|{}","s":"GOLDEN_HORSE_ARMOR|EinfachEmmy Statue|*","p":150000.0}
+{"u":"870961f60d93a4ef16cac6b7500111b7","t":1798035511854,"x":"ENCHANTED_BOOK|Buch des Grinders|{}","s":"ENCHANTED_BOOK|Buch des Grinders|*","p":100000.0}
+{"u":"216ddb83dccd743a77cce1a3cfc95230","t":1798035511854,"x":"FISHING_ROD|Black Angel|{minecraft:luck_of_the_sea=5, minecraft:lure=5, minecraft:mending=1, minecraft:unbreaking=3}","s":"FISHING_ROD|Black Angel|*","p":1000000.0}
+{"u":"3eda0ed7f5c8e813e410e9b02dafc91f","t":1798035511854,"x":"SHIELD|Kälteschild|{minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=5}","s":"SHIELD|Kälteschild|*","p":100000.0}
+{"u":"c7dacaba6d60df92169c44f29f79ca05","t":1798035511854,"x":"NETHERITE_PICKAXE|Glowstonespitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Glowstonespitzhacke|*","p":300000.0}
+{"u":"346b10dcd54a3c0e3ec573431d502021","t":1798035511854,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":400000.0}
+{"u":"dc09aff9297758b05573f96de260ba90","t":1798035511854,"x":"FISHING_ROD|Yetiangel|{minecraft:luck_of_the_sea=5, minecraft:lure=5, minecraft:mending=1, minecraft:unbreaking=6}","s":"FISHING_ROD|Yetiangel|*","p":1000000.0}
+{"u":"5463b31be0ccd8be4951b4fd56d0b863","t":1798035511854,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":120000.0}
+{"u":"6ec4867957920b2c12acd63283559873","t":1798035511854,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":1750000.0}
+{"u":"e2db84d09f44116e18f310070fbb71fa","t":1798035511854,"x":"FISHING_ROD|Profi Angel|{minecraft:luck_of_the_sea=5, minecraft:lure=5, minecraft:mending=2, minecraft:unbreaking=10}","s":"FISHING_ROD|Profi Angel|*","p":1000000.0}
+{"u":"231c2095f37833fa232dd09acdee64be","t":1798035511854,"x":"GOLDEN_HORSE_ARMOR|Shard Magnet|{}","s":"GOLDEN_HORSE_ARMOR|Shard Magnet|*","p":1.45E7}
+{"u":"307ed1af5c07b3e16d43a7e9ed80da85","t":1798036117089,"x":"NETHERITE_CHESTPLATE|Normale ★ Brust|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_CHESTPLATE|Normale ★ Brust|*","p":1000000.0}
+{"u":"da881035de6488e97c113d1838fb8e09","t":1798036117089,"x":"NETHERITE_PICKAXE|Glowstonespitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Glowstonespitzhacke|*","p":750000.0}
+{"u":"b8b9708a9c367059e842036137e5b946","t":1798036117089,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":135000.0}
+{"u":"372e8fbaf83291b63e11e4fb6c6afef9","t":1798036117089,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Weihnachtsstiefel|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Weihnachtsstiefel|*","p":90000.0}
+{"u":"9928c0c3db48c584a630a96cddf1cc25","t":1798036117089,"x":"GOLDEN_HORSE_ARMOR|Geburtstagstorte|{}","s":"GOLDEN_HORSE_ARMOR|Geburtstagstorte|*","p":100000.0}
+{"u":"800ead7f7c55d73e4d81f953ba9a2aa0","t":1798036117089,"x":"TOTEM_OF_UNDYING|Flammentalisman|{}","s":"TOTEM_OF_UNDYING|Flammentalisman|*","p":1000000.0}
+{"u":"2d0c4e72a4d74313b2ff8da80fa7ca11","t":1798036117089,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Weihnachtsstiefel|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Weihnachtsstiefel|*","p":190000.0}
+{"u":"ce14ff8eed18a896225fb9dc6efd2061","t":1798036117089,"x":"GOLDEN_HORSE_ARMOR|AUKTIONSHAUS NPC|{}","s":"GOLDEN_HORSE_ARMOR|AUKTIONSHAUS NPC|*","p":2000000.0}
+{"u":"740b25959bbd9e588f3c97ec5a8d3e18","t":1798036117089,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":950000.0}
+{"u":"9dd77fbb80564fe1bb169a427d1958e8","t":1798036117089,"x":"GOLDEN_HORSE_ARMOR|Spawnegg | Pinguin|{}","s":"GOLDEN_HORSE_ARMOR|Spawnegg | Pinguin|*","p":2000000.0}
