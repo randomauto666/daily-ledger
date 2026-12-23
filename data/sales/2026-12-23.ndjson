@@ -235,3 +235,43 @@
 {"u":"c4646eac409fddbad84ce631edd7018b","t":1798026574247,"x":"TOTEM_OF_UNDYING|OP Aktenkoffer|{}","s":"TOTEM_OF_UNDYING|OP Aktenkoffer|*","p":400000.0,"a":1}
 {"u":"b92f30462d384fd8beb180fff72a7a9a","t":1798026583857,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":100000.0,"a":1}
 {"u":"6520e171138a416bf9480f835807e58f","t":1798027025530,"x":"STRUCTURE_VOID||{}","s":"STRUCTURE_VOID||*","p":3999.8,"a":5}
+{"u":"eb843f7175693a5c3d352b8743cffeb6","t":1798027038453,"x":"DIAMOND_BOOTS|Winterschuhe|{minecraft:feather_falling=3, minecraft:mending=1, minecraft:protection=4, minecraft:unbreaking=3}","s":"DIAMOND_BOOTS|Winterschuhe|*","p":36750.0,"a":1}
+{"u":"f3582425967535af28b835c746e9f908","t":1798027050643,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"55cacf6fb70cd9ac7823dc264e6892ff","t":1798027076597,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"3700e063d626cebc8b7e073896971797","t":1798027090941,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"db5af823ed72336f0dba7d7ac081bbc2","t":1798027109586,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"71e826bb7f2162f25f76498dc208e22c","t":1798027137278,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"d4613f029ab9a272b31b67707b609b42","t":1798027138660,"x":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|{minecraft:aqua_affinity=1, minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=8, minecraft:respiration=5, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|*","p":1300000.0,"a":1}
+{"u":"1baad3538fd4163f87b6155a46aa65d2","t":1798027143453,"x":"DIAMOND_CHESTPLATE|Brustplatte des Eroberers|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=6}","s":"DIAMOND_CHESTPLATE|Brustplatte des Eroberers|*","p":5001.0,"a":1}
+{"u":"bc6013a3a8685883df2fef73b9ca5243","t":1798027154963,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"e92745e0b6c2bd9dd74118ddc7b0f7c1","t":1798027171253,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"527aa815aa772d106edfba89ba86040e","t":1798027187442,"x":"BOW|Winterelfenbogen|{minecraft:flame=1, minecraft:mending=1, minecraft:power=5, minecraft:unbreaking=6}","s":"BOW|Winterelfenbogen|*","p":50000.0,"a":1}
+{"u":"cf5f2b078c81daad616d52568ced753d","t":1798027231154,"x":"ELYTRA|Waldflügel|{minecraft:mending=2, minecraft:unbreaking=5}","s":"ELYTRA|Waldflügel|*","p":130000.0,"a":1}
+{"u":"1b7c31163bf1906a060bd66333b11c6c","t":1798027339579,"x":"IRON_HELMET|Marcels Adminhelm|{minecraft:aqua_affinity=1, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=12, minecraft:respiration=3, minecraft:unbreaking=8}","s":"IRON_HELMET|Marcels Adminhelm|*","p":1300000.0,"a":1}
+{"u":"e3913213f8f96077e54d66849ca41b5f","t":1798027529454,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"a7a5517c5ca955dff1d870ec1b5c07a1","t":1798027533452,"x":"PLAYER_HEAD|OPPhil|{}","s":"PLAYER_HEAD|OPPhil|*","p":2536.0,"a":1}
+{"u":"b9cabc79d2a805e98c9e042ee6312bda","t":1798027548452,"x":"PLAYER_HEAD|Flink040|{}","s":"PLAYER_HEAD|Flink040|*","p":5000.0,"a":1}
+{"u":"6aa638846794a2c5350180962b9978b6","t":1798027551935,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"1d000bc5b7646db6eb19df78aa8a32c4","t":1798027569016,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"5dcbd4913363c367e97aae5b0eb6519a","t":1798027576568,"x":"GOLDEN_HORSE_ARMOR|Withertalisman|{}","s":"GOLDEN_HORSE_ARMOR|Withertalisman|*","p":975000.0,"a":1}
+{"u":"445f8e80611f063f8e5b1a8696616194","t":1798027781810,"x":"IRON_CHESTPLATE|Marcels Adminharnisch|{minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=12, minecraft:unbreaking=8}","s":"IRON_CHESTPLATE|Marcels Adminharnisch|*","p":3500000.0,"a":1}
+{"u":"0e4a3267387e23e2ecffa037d7d9ce3e","t":1798027821806,"x":"IRON_CHESTPLATE|Marcels Adminharnisch|{minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=12, minecraft:unbreaking=8}","s":"IRON_CHESTPLATE|Marcels Adminharnisch|*","p":4000000.0,"a":1}
+{"u":"481063678044c7221103e315f4274c53","t":1798027859164,"x":"DIAMOND_PICKAXE|Streak Spitzhacke|{minecraft:efficiency=6, minecraft:mending=1, minecraft:unbreaking=4}","s":"DIAMOND_PICKAXE|Streak Spitzhacke|*","p":1800000.0,"a":1}
+{"u":"f5e94389918174bd1e5b5fe1b92abbc5","t":1798027950799,"x":"NETHERITE_SWORD|Kirschblütenfächer|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"NETHERITE_SWORD|Kirschblütenfächer|*","p":450000.0,"a":1}
+{"u":"8d5934458abde3dd4a1440f8f4ffdd15","t":1798028028451,"x":"GOLDEN_HORSE_ARMOR|Witherhelm|{minecraft:mending=2, minecraft:protection=5, minecraft:respiration=4, minecraft:thorns=5, minecraft:unbreaking=4}","s":"GOLDEN_HORSE_ARMOR|Witherhelm|*","p":150001.0,"a":1}
+{"u":"10be34aeb4950d2a55ab8c669a034618","t":1798028047656,"x":"GOLDEN_HORSE_ARMOR|Große Builder Box|{}","s":"GOLDEN_HORSE_ARMOR|Große Builder Box|*","p":3.8E7,"a":1}
+{"u":"e00e638a38bfd151011e201f8e1d97a5","t":1798028058452,"x":"GOLDEN_HORSE_ARMOR|Megaperle|{}","s":"GOLDEN_HORSE_ARMOR|Megaperle|*","p":50001.0,"a":1}
+{"u":"e06ff24fcc61385925a8c8e0a992e0af","t":1798028223465,"x":"PAPER|Farming and Hunting Boosterpack 2/5★|{}","s":"PAPER|Farming and Hunting Boosterpack 2/5★|*","p":132812.52,"a":64}
+{"u":"92f9d4f3856df5db9bd7a61117514972","t":1798028346767,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":25000.0,"a":1}
+{"u":"61ece881c2952ce2ecbd823c68524d69","t":1798028355973,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":20000.0,"a":1}
+{"u":"ac9904b861b3c09da463065cc9d8e327","t":1798028375200,"x":"SHEARS|Heckenschere|{minecraft:mending=1, minecraft:unbreaking=8}","s":"SHEARS|Heckenschere|*","p":175000.0,"a":1}
+{"u":"d7e82ae414cd0a3e2b945d4e83ec6eae","t":1798028562475,"x":"POTION|Eile 2 Trank|{}","s":"POTION|Eile 2 Trank|*","p":77777.0,"a":1}
+{"u":"1077fea430422b3dda2f6247b88cc098","t":1798028665902,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"0ddbbb7f695ad765ed80d32ff1697735","t":1798028672937,"x":"BARRIER||{}","s":"BARRIER||*","p":56250.0,"a":4}
+{"u":"42a75594a6255960c8d9908e7fdde910","t":1798028678559,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"2720ba81709105073968775e819a5d35","t":1798028679331,"x":"BARRIER||{}","s":"BARRIER||*","p":87500.0,"a":2}
+{"u":"430a6524c97b43eb3fad579c42e6b672","t":1798028683152,"x":"PLAYER_HEAD|EinfachEmmy|{}","s":"PLAYER_HEAD|EinfachEmmy|*","p":10000.0,"a":1}
+{"u":"9446e544d6a338b063969d0a87bf738a","t":1798028691017,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"7518e00773c040477d3da45a410ea135","t":1798028702075,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"375da095eca9f7e18bdaa3b27ffed87c","t":1798028714647,"x":"ITEM_FRAME|Rahmen (unsichtbar)|{}","s":"ITEM_FRAME|Rahmen (unsichtbar)|*","p":4500.0,"a":4}
+{"u":"6dabacf9b5f10b0802713ca3e5a2b60a","t":1798028748452,"x":"TURTLE_EGG||{}","s":"TURTLE_EGG||*","p":12.56,"a":16}
