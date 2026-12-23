@@ -186,3 +186,30 @@
 {"u":"bb0df39f61e9b4486082f34d20767e70","t":1798023318452,"x":"GOLDEN_HORSE_ARMOR|Fischerhut|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=7}","s":"GOLDEN_HORSE_ARMOR|Fischerhut|*","p":11025.0,"a":1}
 {"u":"1c4a4cf5d1ea0ec5923e6c3a5bc856d8","t":1798023363453,"x":"NETHERITE_HOE|Jägerhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=2, minecraft:unbreaking=6}","s":"NETHERITE_HOE|Jägerhacke|*","p":23153.0,"a":1}
 {"u":"337db4fb377830aa8f8154ab533a1c0e","t":1798023399614,"x":"GOLDEN_HORSE_ARMOR|+20% Speed Upgrade Modul 3/3★|{}","s":"GOLDEN_HORSE_ARMOR|+20% Speed Upgrade Modul 3/3★|*","p":6000000.0,"a":1}
+{"u":"fc2cd3ec6c7814517477e0be4d83c408","t":1798023407762,"x":"GOLDEN_HORSE_ARMOR|+10% Speed Upgrade Modul 3/3★|{}","s":"GOLDEN_HORSE_ARMOR|+10% Speed Upgrade Modul 3/3★|*","p":2000000.0,"a":1}
+{"u":"d2bbe30b7f51d436e2c9e374bb691e8e","t":1798023682416,"x":"NETHERITE_SWORD||{minecraft:fire_aspect=2, minecraft:knockback=2, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"NETHERITE_SWORD||*","p":300000.0,"a":1}
+{"u":"923881b1697f77d7bdbe2bef7842cfef","t":1798023711402,"x":"FISHING_ROD|Poseidons Angel|{minecraft:luck_of_the_sea=9, minecraft:lure=8, minecraft:mending=2, minecraft:unbreaking=10}","s":"FISHING_ROD|Poseidons Angel|*","p":5.5E7,"a":1}
+{"u":"721095ff383e675f8a9002a5893ad515","t":1798023768453,"x":"NETHERITE_SWORD|Zombieklinge|{minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Zombieklinge|*","p":149001.0,"a":1}
+{"u":"16ecff24df2608335b84d1c3e9b49d1b","t":1798023790086,"x":"ENDER_PEARL||{}","s":"ENDER_PEARL||*","p":312.5,"a":16}
+{"u":"5f19c1cc641224cb18f8d2989de0d93f","t":1798023843450,"x":"APPLE|Zwergenpilz|{}","s":"APPLE|Zwergenpilz|*","p":1001.0,"a":1}
+{"u":"2c33899dd4eda68642f712445fd5d072","t":1798023873452,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":1001.0,"a":1}
+{"u":"0ae4e1a79b88d8234c7f2ccf08ab67e5","t":1798023934738,"x":"IRON_LEGGINGS|Nussknackerhose|{minecraft:blast_protection=8, minecraft:mending=2, minecraft:protection=10, minecraft:unbreaking=10}","s":"IRON_LEGGINGS|Nussknackerhose|*","p":3000000.0,"a":1}
+{"u":"4dde5bd211112c6b1d3cde2ddedede7e","t":1798023978580,"x":"PAPER|Weihnachtlicher Marcel 5/5★|{}","s":"PAPER|Weihnachtlicher Marcel 5/5★|*","p":8000000.0,"a":1}
+{"u":"38aef2a7394284618dcde04b31d04e84","t":1798024031409,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":50000.0,"a":1}
+{"u":"f42eeac5dd37a3f71a2816afb5135f31","t":1798024037519,"x":"SHULKER_SHELL||{}","s":"SHULKER_SHELL||*","p":300000.0,"a":2}
+{"u":"197d1349fc0be8058b6794a0553021fc","t":1798024098454,"x":"MILK_BUCKET|Santas Milch|{}","s":"MILK_BUCKET|Santas Milch|*","p":10502.0,"a":1}
+{"u":"c684a81f804bc207266363d4aa3a8f3e","t":1798024282293,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":325000.0,"a":1}
+{"u":"5876cab02af58c874fc35c142ac629b7","t":1798024293452,"x":"BOW|Eiswandererbogen|{minecraft:infinity=1, minecraft:mending=2, minecraft:power=6, minecraft:unbreaking=6}","s":"BOW|Eiswandererbogen|*","p":400001.0,"a":1}
+{"u":"98e5a68a1f97c5cfe2ed9dc31f7c1dd1","t":1798024473455,"x":"BOOK|Buch der Weihnachtsgeschichten|{}","s":"BOOK|Buch der Weihnachtsgeschichten|*","p":52500.0,"a":1}
+{"u":"74ae02781bce73b1ae302b79f86273b2","t":1798024481082,"x":"ELYTRA||{}","s":"ELYTRA||*","p":55000.0,"a":1}
+{"u":"5af802bc47c1cd6b6dc9b4697ae7c162","t":1798024503451,"x":"TURTLE_EGG||{}","s":"TURTLE_EGG||*","p":10.63,"a":16}
+{"u":"19d65976dbaf93df4f924e9ec149f793","t":1798024520990,"x":"IRON_LEGGINGS|Marcels Adminbeinschutz|{minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=12, minecraft:unbreaking=8}","s":"IRON_LEGGINGS|Marcels Adminbeinschutz|*","p":4500000.0,"a":1}
+{"u":"1a35433e4eba8bcdcc92cd17b2954a8a","t":1798024652491,"x":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|{}","s":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|*","p":1600000.0,"a":1}
+{"u":"d5472dbfa8d7b6b7b36dd7bb1211be37","t":1798024728452,"x":"ITEM_FRAME|Rahmen (unsichtbar)|{}","s":"ITEM_FRAME|Rahmen (unsichtbar)|*","p":947.0,"a":1}
+{"u":"16b6a203273685bfc1f22fc67009ad18","t":1798024744131,"x":"NETHERITE_PICKAXE|II OPSUCHT Bannhammer II|{}","s":"NETHERITE_PICKAXE|II OPSUCHT Bannhammer II|*","p":200000.0,"a":1}
+{"u":"2b063aa470e90a4e205fd8183dcf122d","t":1798024755925,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"97f7847d8ee31a515bc1fdcb8c33b312","t":1798024884459,"x":"NETHERITE_BOOTS|Schleimschuhe|{minecraft:feather_falling=2, minecraft:protection=9, minecraft:unbreaking=9}","s":"NETHERITE_BOOTS|Schleimschuhe|*","p":450000.0,"a":1}
+{"u":"9a38a200378c4fdb6da344e5dbba892c","t":1798025043458,"x":"SHIELD|OPSUCHT Jäger Schild|{minecraft:mending=1, minecraft:unbreaking=3}","s":"SHIELD|OPSUCHT Jäger Schild|*","p":101.0,"a":1}
+{"u":"861b7cc43715aaf292667c0b37c825cf","t":1798025058444,"x":"GOLDEN_HORSE_ARMOR|Emmys Videokamera|{}","s":"GOLDEN_HORSE_ARMOR|Emmys Videokamera|*","p":150000.0,"a":1}
+{"u":"a4e7cc636ed9e406c078bff44f56ca66","t":1798025200101,"x":"GOLDEN_HORSE_ARMOR|Shard Magnet|{}","s":"GOLDEN_HORSE_ARMOR|Shard Magnet|*","p":1.4E7,"a":1}
+{"u":"a4c2cb5cb0f0c3d5d5f96e90d25afd7c","t":1798025218866,"x":"GOLDEN_HORSE_ARMOR|Propellerhut|{minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=3}","s":"GOLDEN_HORSE_ARMOR|Propellerhut|*","p":75000.0,"a":1}
