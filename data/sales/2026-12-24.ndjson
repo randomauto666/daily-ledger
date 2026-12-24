@@ -556,3 +556,9 @@
 {"u":"0789593aedcc09a415e2f0b8c14a2577","t":1798154046175,"x":"SHEARS|Heckenschere|{minecraft:mending=1, minecraft:unbreaking=8}","s":"SHEARS|Heckenschere|*","p":415000.0,"a":1}
 {"u":"9ae262f51f82b8910a2ffe54891d6004","t":1798154075221,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
 {"u":"e53263f2bf87851db041bae80105e858","t":1798154090885,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":500000.0,"a":1}
+{"u":"a09000d2838561daf0a1f3f7209a215e","t":1798154249422,"x":"GOLDEN_HORSE_ARMOR|Elytra Starter|{minecraft:infinity=1}","s":"GOLDEN_HORSE_ARMOR|Elytra Starter|*","p":200000.0,"a":1}
+{"u":"cbb73160741096e3c621ad37595cb7a4","t":1798154453908,"x":"IRON_CHESTPLATE|Eiskriegerbrustplatte|{minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=9}","s":"IRON_CHESTPLATE|Eiskriegerbrustplatte|*","p":425000.0,"a":1}
+{"u":"7a9185fbb1e47175189a3d1d50a8d97c","t":1798154575507,"x":"NETHERITE_SWORD||{minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=5, minecraft:sweeping_edge=3, minecraft:unbreaking=3}","s":"NETHERITE_SWORD||*","p":150000.0,"a":1}
+{"u":"562fbddfe0e68018ccec478ae0bab9c8","t":1798154605995,"x":"SHEARS|Korallenbuschschneider|{minecraft:mending=1, minecraft:silk_touch=1}","s":"SHEARS|Korallenbuschschneider|*","p":600000.0,"a":1}
+{"u":"82f0d8b57985c445984ca539c0a7574d","t":1798154707810,"x":"SHEARS|Korallenbuschschneider|{minecraft:mending=1, minecraft:silk_touch=1}","s":"SHEARS|Korallenbuschschneider|*","p":600000.0,"a":1}
+{"u":"a713643e35ca11bc5b58504b7bb6755e","t":1798154838176,"x":"IRON_CHESTPLATE|Emmys Adminpanzer V2|{minecraft:mending=2, minecraft:protection=10, minecraft:unbreaking=12}","s":"IRON_CHESTPLATE|Emmys Adminpanzer V2|*","p":2600000.0,"a":1}
