@@ -13,3 +13,11 @@
 {"u":"45a82be1dd70502837c6829d2f8ef5bc","t":1798091045866,"x":"FILLED_MAP||{}","s":"FILLED_MAP||*","p":1000.0,"a":1}
 {"u":"da91e8fc185adb696293ebe0c0c223ef","t":1798091045882,"x":"FILLED_MAP||{}","s":"FILLED_MAP||*","p":1000.0,"a":1}
 {"u":"f458f1b4d9d331234cf74e0d438962e6","t":1798091060867,"x":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|*","p":200000.0,"a":1}
+{"u":"b060cd5cc3e69444b07a2cb82efdd182","t":1798091198596,"x":"NETHERITE_SWORD|Santas Lebkuchenschwert|{minecraft:looting=5, minecraft:mending=2, minecraft:sharpness=7, minecraft:sweeping_edge=4, minecraft:unbreaking=7}","s":"NETHERITE_SWORD|Santas Lebkuchenschwert|*","p":2000000.0,"a":1}
+{"u":"72f169bc2052b84e8569d2533aaa2c1d","t":1798091525440,"x":"NETHERITE_SWORD|Krabbenschwert|{minecraft:fire_aspect=2, minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=7, minecraft:sweeping_edge=3, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Krabbenschwert|*","p":1200000.0,"a":1}
+{"u":"67bc09495a019d859152df2efe452d74","t":1798091900868,"x":"DIAMOND_HORSE_ARMOR|Kürbisspitzhacke|{}","s":"DIAMOND_HORSE_ARMOR|Kürbisspitzhacke|*","p":10001.0,"a":1}
+{"u":"26aebd729e3f19d6b0e7732a3782a39a","t":1798092350866,"x":"NETHERITE_HELMET|Normaler ★ Helm|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_HELMET|Normaler ★ Helm|*","p":7035.0,"a":1}
+{"u":"67deed4f46766fe1aaa142fd2af8a447","t":1798092410866,"x":"GOLDEN_HORSE_ARMOR|Gruseliger Baumstamm|{}","s":"GOLDEN_HORSE_ARMOR|Gruseliger Baumstamm|*","p":1000.0,"a":1}
+{"u":"201f919ff900af7859306af6d17ba50f","t":1798092425866,"x":"TOTEM_OF_UNDYING|OPSUCHT Farmer Totem|{}","s":"TOTEM_OF_UNDYING|OPSUCHT Farmer Totem|*","p":1050.0,"a":1}
+{"u":"645cf4e35f471a7668f621e0ba3102bc","t":1798092665869,"x":"PRISMARINE_CRYSTALS|Kristall der Gezeiten|{minecraft:unbreaking=1}","s":"PRISMARINE_CRYSTALS|Kristall der Gezeiten|*","p":2.0,"a":1}
+{"u":"e8ed1723b628bf04c90b692fc7ba2d6e","t":1798092680867,"x":"BONE|Knochenring|{}","s":"BONE|Knochenring|*","p":2.0,"a":1}
