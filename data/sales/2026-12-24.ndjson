@@ -77,3 +77,24 @@
 {"u":"a6a6cd89e525f054c2ec348b55822f94","t":1798103172212,"x":"GOLDEN_HORSE_ARMOR|Lebkuchenherz|{}","s":"GOLDEN_HORSE_ARMOR|Lebkuchenherz|*","p":700000.0,"a":1}
 {"u":"ff8088098e43488cba801f0585618786","t":1798103742508,"x":"GOLDEN_HORSE_ARMOR|Tragbare Steinsäge|{}","s":"GOLDEN_HORSE_ARMOR|Tragbare Steinsäge|*","p":500000.0,"a":1}
 {"u":"3db669f708aaa63a1de34849b7c3a076","t":1798103802324,"x":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|*","p":156000.0,"a":1}
+{"u":"dcd2dbeb5077a6883677e5cd7c30ad04","t":1798104313444,"x":"GOLDEN_HORSE_ARMOR|Spawnegg | Pinguin|{}","s":"GOLDEN_HORSE_ARMOR|Spawnegg | Pinguin|*","p":60000.0,"a":1}
+{"u":"22d5583fc79a8d4585e9559d744d060b","t":1798104629414,"x":"GOLDEN_HORSE_ARMOR|Propellerhut|{minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=3}","s":"GOLDEN_HORSE_ARMOR|Propellerhut|*","p":100000.0,"a":1}
+{"u":"0141dc2c15665b9d8758161b55d5371e","t":1798104647272,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":3550.0,"a":20}
+{"u":"9773660eab4775dd3877b0fa6a545e98","t":1798104667406,"x":"NETHERITE_SHOVEL|Nussknackerschaufel|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=7}","s":"NETHERITE_SHOVEL|Nussknackerschaufel|*","p":750000.0,"a":1}
+{"u":"5ea5f98258a2a3d6a79edf3cbca93976","t":1798104823630,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
+{"u":"7dd9fa40128322f25069584688cf5307","t":1798104935867,"x":"DIAMOND_HORSE_ARMOR|Kürbisaxt|{}","s":"DIAMOND_HORSE_ARMOR|Kürbisaxt|*","p":10500.0,"a":1}
+{"u":"dc8c6183308d1913fb6161e0f31d5bf1","t":1798104950868,"x":"RED_CANDLE|Weihnachtskerze|{minecraft:loyalty=1}","s":"RED_CANDLE|Weihnachtskerze|*","p":2.0,"a":1}
+{"u":"bf2ba2cae9aa2893ff2de0fc99ba6c61","t":1798104965865,"x":"COOKIE|Weihnachtsplätzchen|{minecraft:loyalty=1}","s":"COOKIE|Weihnachtsplätzchen|*","p":221.0,"a":1}
+{"u":"af6b9dd200f14cc86c5335e82f8c1a8c","t":1798104980867,"x":"PLAYER_HEAD|Kuscheliger Pinguin|{}","s":"PLAYER_HEAD|Kuscheliger Pinguin|*","p":105.0,"a":1}
+{"u":"868025b917fb8818291f98447d266d2f","t":1798105394455,"x":"DIAMOND_PICKAXE|OPSUCHT XMAS Spitzhacke|{minecraft:efficiency=4, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|OPSUCHT XMAS Spitzhacke|*","p":50000.0,"a":1}
+{"u":"c3733c27e29d8b7535ee8905a9a15bcf","t":1798105400398,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{minecraft:mending=1}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":55000.0,"a":1}
+{"u":"1015ecca7ff2b1b337673f19e49a3eb1","t":1798105504632,"x":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|*","p":500000.0,"a":1}
+{"u":"f8d4a081f94b98ad9fe09a3a78a26968","t":1798105551121,"x":"DIAMOND_SHOVEL|OPSUCHT XMAS Schaufel|{minecraft:efficiency=4, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_SHOVEL|OPSUCHT XMAS Schaufel|*","p":6439.0,"a":1}
+{"u":"a51328b75d8c0915cfe00d23073320df","t":1798105553326,"x":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|*","p":200000.0,"a":1}
+{"u":"5d9839149ed334b492c901bf23407df6","t":1798105567498,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{minecraft:mending=1}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":40000.0,"a":1}
+{"u":"adba47b401359c806699750ce0f6422a","t":1798105580867,"x":"PAPER|Entity-Cap Erweiterung|{}","s":"PAPER|Entity-Cap Erweiterung|*","p":6000000.0,"a":1}
+{"u":"92be07982bb6d46606a6f0ca27ebedf1","t":1798105610867,"x":"NETHER_STAR|OP-Weihnachtsstern|{}","s":"NETHER_STAR|OP-Weihnachtsstern|*","p":33075.0,"a":1}
+{"u":"2daeb2807386de9a1e63ee1bd26bce60","t":1798105610878,"x":"POTION|OPSUCHT Frosttrank|{}","s":"POTION|OPSUCHT Frosttrank|*","p":10000.0,"a":1}
+{"u":"a14f511303d95778e24aecb3456816ad","t":1798105610889,"x":"NETHERITE_PICKAXE|Glowstonespitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Glowstonespitzhacke|*","p":165614.0,"a":1}
+{"u":"9d70aab3d99026ea79490766e6122173","t":1798105640868,"x":"IRON_BOOTS|Gezeitenstiefel|{minecraft:depth_strider=3, minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=6}","s":"IRON_BOOTS|Gezeitenstiefel|*","p":16336.0,"a":1}
+{"u":"1196490be6356e871810fe08bb3ace66","t":1798105655867,"x":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|*","p":212242.0,"a":1}
