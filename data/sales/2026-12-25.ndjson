@@ -83,3 +83,30 @@
 {"u":"76cd1a6a2a13a96daefbd0025c7f4098","t":1798190107935,"x":"MACE|OPShardhammer|{minecraft:density=5, minecraft:mending=1, minecraft:unbreaking=8, minecraft:wind_burst=3}","s":"MACE|OPShardhammer|*","p":137958.0,"a":1}
 {"u":"2f4f9f524588084477a540b599fe4534","t":1798190118491,"x":"ELYTRA||{}","s":"ELYTRA||*","p":50000.0,"a":1}
 {"u":"cfff0a420adb79ee523f951ea6d2bbaf","t":1798190168588,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":220000.0,"a":1}
+{"u":"6206e556192e929087a159b9d8fa9f33","t":1798190224080,"x":"SHEARS|Korallenbuschschneider|{minecraft:mending=1, minecraft:silk_touch=1}","s":"SHEARS|Korallenbuschschneider|*","p":680000.0,"a":1}
+{"u":"436c8aecf036c9238bc0fffb401173b2","t":1798190336803,"x":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|*","p":1000000.0,"a":1}
+{"u":"f55f50251677d4d0524dbd816756ee2c","t":1798190374821,"x":"SHEARS|Korallenbuschschneider|{minecraft:mending=1, minecraft:silk_touch=1}","s":"SHEARS|Korallenbuschschneider|*","p":580000.0,"a":1}
+{"u":"c891e844304fbdd1993185041f5b88a3","t":1798190430282,"x":"GOLDEN_HORSE_ARMOR|Superball|{}","s":"GOLDEN_HORSE_ARMOR|Superball|*","p":1580000.0,"a":1}
+{"u":"7b03df2b3bec69e7231801fe34224cf2","t":1798190462570,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":15000.0,"a":1}
+{"u":"11c774a69a68d640b6938cd9e9d350be","t":1798190470463,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":15000.0,"a":1}
+{"u":"47e22b37ed391f6ec7054d79cd95e96e","t":1798190475580,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":15000.0,"a":1}
+{"u":"9fd59071010a1dad9ab68c510316f66e","t":1798190481064,"x":"CRAFTER|Automatische Werkbank V2|{}","s":"CRAFTER|Automatische Werkbank V2|*","p":1.2E7,"a":1}
+{"u":"606eae324309888c834546c6e051de64","t":1798190539032,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":65000.0,"a":1}
+{"u":"aaa7ea70a97081c32738333373be9b3a","t":1798190656119,"x":"TRIDENT|1 OPSUCHT Dreizack 1|{minecraft:impaling=5, minecraft:knockback=2, minecraft:mending=1, minecraft:riptide=3, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"TRIDENT|1 OPSUCHT Dreizack 1|*","p":100000.0,"a":1}
+{"u":"134014e80d554a9ebfbfe8712f99e39e","t":1798190683088,"x":"PAPER|OPPASS Wichtel 2/5★|{}","s":"PAPER|OPPASS Wichtel 2/5★|*","p":50000.0,"a":1}
+{"u":"b594740dcf3c8fca0f742f074f7dbb0e","t":1798190765833,"x":"PAPER|Wichtel Flink 4/5★|{}","s":"PAPER|Wichtel Flink 4/5★|*","p":350000.0,"a":1}
+{"u":"c528d8b6a314f9ba6c8eb89236bfc0cb","t":1798191004473,"x":"NETHERITE_AXE|Eiswandereraxt|{minecraft:efficiency=8, minecraft:mending=2, minecraft:sharpness=8, minecraft:unbreaking=6}","s":"NETHERITE_AXE|Eiswandereraxt|*","p":3500000.0,"a":1}
+{"u":"b4061cd6c70db8a9a5c26c67438167ef","t":1798191040808,"x":"SHEARS|Duoschere|{minecraft:efficiency=5, minecraft:silk_touch=1}","s":"SHEARS|Duoschere|*","p":625000.0,"a":1}
+{"u":"26a61af026f184c33953346278e6bbc4","t":1798191107133,"x":"GOLDEN_HORSE_ARMOR|Relikt der Bastionen|{}","s":"GOLDEN_HORSE_ARMOR|Relikt der Bastionen|*","p":75000.0,"a":1}
+{"u":"1746d2184be6f67f5a8fb43ab8a5d968","t":1798191269038,"x":"WITCH_SPAWN_EGG|Hexen-Spawn-Egg|{}","s":"WITCH_SPAWN_EGG|Hexen-Spawn-Egg|*","p":1950000.0,"a":1}
+{"u":"4e5e9e2c54576b9b1bcd992b5f0afc69","t":1798191291025,"x":"WITCH_SPAWN_EGG|Hexen-Spawn-Egg|{}","s":"WITCH_SPAWN_EGG|Hexen-Spawn-Egg|*","p":3000000.0,"a":1}
+{"u":"eced72cbf6a7d5abca4e86abb114ef7d","t":1798191378713,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE||*","p":60000.0,"a":1}
+{"u":"7ddb3934d034704c99b11d1aad9eba6d","t":1798191453426,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE||*","p":60000.0,"a":1}
+{"u":"63cf60a1d6ca1dba5600b1a18659acc5","t":1798191797962,"x":"NETHERITE_SHOVEL|Erdspalter-Schaufel|{minecraft:efficiency=5, minecraft:mending=1, minecraft:unbreaking=4}","s":"NETHERITE_SHOVEL|Erdspalter-Schaufel|*","p":1150000.0,"a":1}
+{"u":"eb3639b6734080b70cc91b7b7bb85839","t":1798191802938,"x":"GOLDEN_HORSE_ARMOR|Tragbare Steinsäge|{}","s":"GOLDEN_HORSE_ARMOR|Tragbare Steinsäge|*","p":167000.0,"a":1}
+{"u":"f888a1b35d6376b1281144da9e059765","t":1798191838714,"x":"AXOLOTL_SPAWN_EGG|Axolotl-Spawn-Egg|{}","s":"AXOLOTL_SPAWN_EGG|Axolotl-Spawn-Egg|*","p":1300000.0,"a":1}
+{"u":"e1b0647b1012e468b7c7b74304fd37f5","t":1798191901790,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":5000.0,"a":4}
+{"u":"99f19f4e70f202418a7ed5007e566860","t":1798191922504,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":5000.0,"a":4}
+{"u":"979edf48da6b5d7c18d80021ebf8f4e2","t":1798191967950,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1}","s":"DIAMOND_PICKAXE||*","p":20000.0,"a":1}
+{"u":"bd684416f83baa02bf7b0220f1c640bb","t":1798191977848,"x":"GOLDEN_HORSE_ARMOR|Eingefrorener Schädel|{}","s":"GOLDEN_HORSE_ARMOR|Eingefrorener Schädel|*","p":175000.0,"a":1}
+{"u":"ab8e9a68d8ccd4cad721e93fed636b5f","t":1798191998997,"x":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|*","p":200000.0,"a":1}
