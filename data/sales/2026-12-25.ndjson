@@ -231,3 +231,39 @@
 {"u":"50a855f1c5d23f3c264d53e9493b4fe3","t":1798222237933,"x":"SNOW_BLOCK|Erster Schnee|{minecraft:frost_walker=2}","s":"SNOW_BLOCK|Erster Schnee|*","p":101.0,"a":1}
 {"u":"ef22bc733a8bc6093d33b553cbb41265","t":1798222341039,"x":"IRON_HELMET|Marcels Adminhelm|{minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=12, minecraft:unbreaking=8}","s":"IRON_HELMET|Marcels Adminhelm|*","p":1900000.0,"a":1}
 {"u":"51204eaa8153265971ccec3e248c47af","t":1798222462934,"x":"DIAMOND_CHESTPLATE|Hummerbrustplatte|{minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=5}","s":"DIAMOND_CHESTPLATE|Hummerbrustplatte|*","p":60001.0,"a":1}
+{"u":"2bae226913e77ebcdcf2dd512cf06644","t":1798222616410,"x":"IRON_LEGGINGS|Nussknackerhose|{minecraft:blast_protection=8, minecraft:mending=2, minecraft:protection=10, minecraft:unbreaking=10}","s":"IRON_LEGGINGS|Nussknackerhose|*","p":3100000.0,"a":1}
+{"u":"fa599e220959464cf934a4d3d4262a36","t":1798222907490,"x":"SHEARS|Toter Korallenbuschschneider|{minecraft:silk_touch=1}","s":"SHEARS|Toter Korallenbuschschneider|*","p":300000.0,"a":1}
+{"u":"ff355b1cc8bf9f151f79d8399efaec03","t":1798222954360,"x":"DIAMOND_AXE|Hummeraxt|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=2, minecraft:unbreaking=5}","s":"DIAMOND_AXE|Hummeraxt|*","p":450000.0,"a":1}
+{"u":"9f6b8c74b7842780010e05fb54c6e0f5","t":1798223002931,"x":"GRAY_BUNDLE|Boosterpack Bundle|{}","s":"GRAY_BUNDLE|Boosterpack Bundle|*","p":10503.0,"a":1}
+{"u":"fccf337e715ecbe03263d392cfcb0a68","t":1798223017930,"x":"PLAYER_HEAD|ByteException_|{}","s":"PLAYER_HEAD|ByteException_|*","p":10.0,"a":1}
+{"u":"c99543bedee7176092376ec9c8c02631","t":1798223182931,"x":"SHIELD|Hummerschild|{minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=5}","s":"SHIELD|Hummerschild|*","p":12000.0,"a":1}
+{"u":"716f0b249e8c04b9251980f8ebcf7f49","t":1798223182948,"x":"PLAYER_HEAD|ByteException_|{}","s":"PLAYER_HEAD|ByteException_|*","p":2.0,"a":1}
+{"u":"5676ea7449e1818a97eb3a34d42084b3","t":1798223302928,"x":"GOLDEN_HORSE_ARMOR|Teleport Pad|{}","s":"GOLDEN_HORSE_ARMOR|Teleport Pad|*","p":380000.0,"a":1}
+{"u":"26c2898a28aa286c28be87b02fe92641","t":1798223314005,"x":"PAPER|Emmys Diamant|{}","s":"PAPER|Emmys Diamant|*","p":100000.0,"a":1}
+{"u":"86f4f0de48ce507698a98f63efdae911","t":1798223317930,"x":"GOLDEN_HORSE_ARMOR|Teleport Pad|{}","s":"GOLDEN_HORSE_ARMOR|Teleport Pad|*","p":281547.0,"a":1}
+{"u":"c58685bb8fb7b02e8f533d30364df950","t":1798223351057,"x":"NETHERITE_SHOVEL|XMAS Schaufelfragment|{}","s":"NETHERITE_SHOVEL|XMAS Schaufelfragment|*","p":1.85E8,"a":1}
+{"u":"12a938ef348e5eecbb3e015aef6498ed","t":1798223410003,"x":"NETHERITE_AXE|XMAS Axtfragment|{}","s":"NETHERITE_AXE|XMAS Axtfragment|*","p":1.9E8,"a":1}
+{"u":"f7d968d893f62722fcc1b40099ebef85","t":1798223482932,"x":"GOLDEN_HORSE_ARMOR|Eiskriegerhelm|{minecraft:mending=1, minecraft:protection=8, minecraft:respiration=4, minecraft:unbreaking=9}","s":"GOLDEN_HORSE_ARMOR|Eiskriegerhelm|*","p":500000.0,"a":1}
+{"u":"bbc2d509d87b9a54dd768d25efde4022","t":1798223512928,"x":"SHIELD|Kälteschild|{minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=5}","s":"SHIELD|Kälteschild|*","p":204000.0,"a":1}
+{"u":"1529c3e7bc9f0b04ad9a5c456cbd81b8","t":1798223557928,"x":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|*","p":255002.0,"a":1}
+{"u":"68b34c259561f4a3b8d0ec99678a5014","t":1798223557935,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":350001.0,"a":1}
+{"u":"fee96aace2c481d414b2c156651ba033","t":1798223640624,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"fdfd43052dda723dcff76b50741a8bdb","t":1798223692929,"x":"NETHERITE_SWORD|Schneezepter|{minecraft:mending=1, minecraft:sharpness=5, minecraft:swift_sneak=3, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Schneezepter|*","p":204000.0,"a":1}
+{"u":"4ce805e366b556b183fce8e97827372c","t":1798223694223,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":300000.0,"a":1}
+{"u":"36bbacea5c666a549308621c09c566d8","t":1798223716508,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":370000.0,"a":1}
+{"u":"7f0adbeab076cb482e4037d3f2f58bf5","t":1798223782927,"x":"PAPER|Eichhörnchenschwanz|{}","s":"PAPER|Eichhörnchenschwanz|*","p":2.0,"a":1}
+{"u":"148e17a9c98e199b0cf48ff572ee5622","t":1798223782935,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":500000.0,"a":1}
+{"u":"eeabf8bd8393573bf04c84825bb00503","t":1798223917928,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":1500.0,"a":1}
+{"u":"522826c6834e894394b6c37d9d04e17d","t":1798223933968,"x":"DIAMOND_SHOVEL|OPBirthSCHAUFEL #7|{minecraft:efficiency=14, minecraft:mending=2, minecraft:silk_touch=1, minecraft:unbreaking=10}","s":"DIAMOND_SHOVEL|OPBirthSCHAUFEL #7|*","p":1450000.0,"a":1}
+{"u":"e81f399618746ee8efac06e34031cd9b","t":1798223937238,"x":"NETHERITE_AXE|Builder Axt|{minecraft:efficiency=8, minecraft:fortune=4, minecraft:mending=2, minecraft:sharpness=5, minecraft:unbreaking=10}","s":"NETHERITE_AXE|Builder Axt|*","p":2000000.0,"a":1}
+{"u":"c17d47d77beb94ccbbe5bf08061c0804","t":1798223947936,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":1052.0,"a":1}
+{"u":"b9f1ad273cfe7104027e32ab8d00f641","t":1798223949957,"x":"SNOW_BLOCK|Erster Schnee|{minecraft:frost_walker=2}","s":"SNOW_BLOCK|Erster Schnee|*","p":20000.0,"a":1}
+{"u":"ddcfa614f9e40d9de8394fc90e778e68","t":1798224007932,"x":"NETHERITE_SHOVEL|Schneeschaufel|{minecraft:efficiency=10, minecraft:mending=1, minecraft:unbreaking=6}","s":"NETHERITE_SHOVEL|Schneeschaufel|*","p":1051016.0,"a":1}
+{"u":"f2e86ccc37a08a9790bb27cfd4c6e79f","t":1798224037929,"x":"GOLDEN_HORSE_ARMOR|Skihelm|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=4}","s":"GOLDEN_HORSE_ARMOR|Skihelm|*","p":102000.0,"a":1}
+{"u":"91a68a8474f10550cc7f887f3977b823","t":1798224172927,"x":"SHEARS|Toter Korallenbuschschneider|{minecraft:silk_touch=1}","s":"SHEARS|Toter Korallenbuschschneider|*","p":104043.0,"a":1}
+{"u":"11149be1d1ab6db8bd2aed14eba12a7a","t":1798224184632,"x":"GOLDEN_HORSE_ARMOR|Schutzgeist Talisman|{}","s":"GOLDEN_HORSE_ARMOR|Schutzgeist Talisman|*","p":400000.0,"a":1}
+{"u":"bedea752718c3c6abf5a011e8e8bfeff","t":1798224201584,"x":"GOLDEN_HORSE_ARMOR|Königlicher OP Thron|{}","s":"GOLDEN_HORSE_ARMOR|Königlicher OP Thron|*","p":390000.0,"a":1}
+{"u":"6d1c77a0338c3649e184443e1ca8b616","t":1798224233978,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":10000.0,"a":1}
+{"u":"499dd28790ac75790c875e46463e30b7","t":1798224247941,"x":"SHIELD|Höllenschild|{minecraft:fire_aspect=7, minecraft:mending=2, minecraft:unbreaking=5}","s":"SHIELD|Höllenschild|*","p":106124.0,"a":1}
+{"u":"d0c86ee7f479c74b28c0a4ddf1eebcd8","t":1798224247963,"x":"GOLDEN_HORSE_ARMOR|Nussknackerhelm|{minecraft:aqua_affinity=1, minecraft:blast_protection=6, minecraft:mending=2, minecraft:protection=10, minecraft:respiration=3, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|Nussknackerhelm|*","p":746649.0,"a":1}
+{"u":"2104e3c58ca3278293d912baf45722b9","t":1798224247972,"x":"QUARTZ_BLOCK||{}","s":"QUARTZ_BLOCK||*","p":15.64,"a":64}
