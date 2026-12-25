@@ -505,3 +505,36 @@
 {"u":"9aeaac43867556bf527197cad35dcb80","t":1798235128675,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":300000.0,"a":1}
 {"u":"1f6de64c9ff79f466abc59e9bc5e16e7","t":1798235150680,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{minecraft:mending=1}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":55000.0,"a":1}
 {"u":"3642a6ae9542b44ee7cb7167973c9c7b","t":1798235167933,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":3.0,"a":1}
+{"u":"b54a511f543217338d782fbf6221e392","t":1798235209728,"x":"NETHERITE_PICKAXE||{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE||*","p":100000.0,"a":1}
+{"u":"b661b670d28091ffdd7d7e3cb0440303","t":1798235214640,"x":"IRON_BOOTS|Eiskriegerschuhe|{minecraft:feather_falling=4, minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=9}","s":"IRON_BOOTS|Eiskriegerschuhe|*","p":400000.0,"a":1}
+{"u":"8d2e64f046c82ddc13f9c64cac31c82a","t":1798235234559,"x":"TOTEM_OF_UNDYING|Talisman des Mobschutzes|{}","s":"TOTEM_OF_UNDYING|Talisman des Mobschutzes|*","p":2.4E7,"a":1}
+{"u":"dbbcd93fc915c731e4a5283454e3661e","t":1798235248985,"x":"GOLDEN_HORSE_ARMOR|Eiskriegerhelm|{minecraft:mending=1, minecraft:protection=8, minecraft:respiration=4, minecraft:unbreaking=9}","s":"GOLDEN_HORSE_ARMOR|Eiskriegerhelm|*","p":1500000.0,"a":1}
+{"u":"f0f2e29941bb92422f606de5d9157b7d","t":1798235255876,"x":"NETHERITE_CHESTPLATE|Normale ★ Brust|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=6}","s":"NETHERITE_CHESTPLATE|Normale ★ Brust|*","p":70000.0,"a":1}
+{"u":"ac6c2b71f8df8d22e129b8c8b36788b3","t":1798235308265,"x":"LEATHER_HELMET|Blumenhelm|{minecraft:mending=1, minecraft:protection=4, minecraft:unbreaking=6}","s":"LEATHER_HELMET|Blumenhelm|*","p":20000.0,"a":1}
+{"u":"9ea6f8c412d42ceff79094e7b5dcb614","t":1798235377928,"x":"DIAMOND_CHESTPLATE|Winterbrustplatte|{minecraft:mending=1, minecraft:protection=4, minecraft:unbreaking=3}","s":"DIAMOND_CHESTPLATE|Winterbrustplatte|*","p":200001.0,"a":1}
+{"u":"e574044d3db7df0e10e7d7e2518acda5","t":1798235422928,"x":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|{}","s":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|*","p":1500001.0,"a":1}
+{"u":"ebd133d40043472029068ed09541cadf","t":1798235435347,"x":"AXOLOTL_BUCKET||{}","s":"AXOLOTL_BUCKET||*","p":19999.0,"a":1}
+{"u":"b2febb69745fea7aef3e9993ada640fe","t":1798235441605,"x":"AXOLOTL_BUCKET||{}","s":"AXOLOTL_BUCKET||*","p":19999.0,"a":1}
+{"u":"9d3bc85c0ba0717d53649320ebf905d6","t":1798235523693,"x":"GRANITE||{}","s":"GRANITE||*","p":285.71,"a":7}
+{"u":"e1442c8a82895ac4d1f17921db8f8410","t":1798235563947,"x":"IRON_BOOTS|Emmys Adminschuhe V2|{minecraft:feather_falling=10, minecraft:mending=2, minecraft:protection=10, minecraft:soul_speed=5, minecraft:unbreaking=12}","s":"IRON_BOOTS|Emmys Adminschuhe V2|*","p":800000.0,"a":1}
+{"u":"e0fca60a6fe3371f8a1371c39c440ff1","t":1798235617932,"x":"GOLDEN_HORSE_ARMOR|Item Sockelplatte|{}","s":"GOLDEN_HORSE_ARMOR|Item Sockelplatte|*","p":1.0,"a":1}
+{"u":"4bac4ff24a43ea9deddae3aa559d8e35","t":1798235617940,"x":"MULE_SPAWN_EGG|Maultier-Spawn-Egg|{}","s":"MULE_SPAWN_EGG|Maultier-Spawn-Egg|*","p":1050.0,"a":1}
+{"u":"e7dde51dd8711ce7c47303956e2c6464","t":1798235760309,"x":"IRON_BOOTS|Marcels Adminstiefel|{minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=12, minecraft:unbreaking=8}","s":"IRON_BOOTS|Marcels Adminstiefel|*","p":2500000.0,"a":1}
+{"u":"bd0ee460d5cb787cc893b37bd95f34ac","t":1798235864448,"x":"NETHERITE_HELMET|Normaler ★ Helm|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_HELMET|Normaler ★ Helm|*","p":45555.0,"a":1}
+{"u":"d93bf345cb89173c40d0893afe68241c","t":1798235887961,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":45555.0,"a":1}
+{"u":"5beab86b572ecfe9621262145de32b2a","t":1798235951930,"x":"NETHERITE_BOOTS|Normale ★ Schuhe|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_BOOTS|Normale ★ Schuhe|*","p":45555.0,"a":1}
+{"u":"4074bfbcea3c859f7bcaed3c3d492b0a","t":1798235959077,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":220000.0,"a":1}
+{"u":"b7eea137e7aafc3c16d14e5196f4ae04","t":1798236029526,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"f0c1445608752636247dcc05c7052e4c","t":1798236076142,"x":"NETHERITE_BOOTS|Schleimschuhe|{minecraft:feather_falling=2, minecraft:protection=9, minecraft:unbreaking=9}","s":"NETHERITE_BOOTS|Schleimschuhe|*","p":500000.0,"a":1}
+{"u":"f11568f2b28a7fe544f185555dd3d131","t":1798236097930,"x":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|{}","s":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|*","p":1350001.0,"a":1}
+{"u":"5f94eecdbff332f9408a598da61bdad9","t":1798236247866,"x":"GOLDEN_HORSE_ARMOR|Schnee Railgun|{}","s":"GOLDEN_HORSE_ARMOR|Schnee Railgun|*","p":1000000.0,"a":1}
+{"u":"f208cb8051c1ece26b2839031f3b41f6","t":1798236347883,"x":"NETHERITE_PICKAXE|Strikexs Modpicke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_PICKAXE|Strikexs Modpicke|*","p":1400000.0,"a":1}
+{"u":"46222f0378a20d4a2ba529a625136300","t":1798236371074,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE||*","p":50000.0,"a":1}
+{"u":"e60e8fd1e753e4ef5b086ec371e83702","t":1798236442486,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":220000.0,"a":1}
+{"u":"c7fc28e7d66793ab37cd3f0336f130f9","t":1798236451112,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":220000.0,"a":1}
+{"u":"e99d6132c78bfa762ceb949d11093101","t":1798236507112,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE||*","p":50000.0,"a":1}
+{"u":"bd938eff86276a3bf1434174c1deb8de","t":1798236607927,"x":"NETHERITE_AXE|Runenbrecher|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Runenbrecher|*","p":6000000.0,"a":1}
+{"u":"bb8e242c117c772df0bbd46f59fefe9c","t":1798236625875,"x":"LIGHT_BLUE_SHULKER_BOX|OPSUCHT Teamler Box|{}","s":"LIGHT_BLUE_SHULKER_BOX|OPSUCHT Teamler Box|*","p":500000.0,"a":1}
+{"u":"55bf41929ecf92c7316ad9f7ae57f637","t":1798236742931,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":220001.0,"a":1}
+{"u":"05a9fffdfb4ce60d98d07a8e8c79aee5","t":1798236757934,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":220001.0,"a":1}
+{"u":"49f5cb38dd43b31ab7683c04c6f5b312","t":1798236845886,"x":"DIAMOND_BOOTS|OPBirthSCHUHE #8|{minecraft:feather_falling=8, minecraft:mending=2, minecraft:protection=15, minecraft:unbreaking=10}","s":"DIAMOND_BOOTS|OPBirthSCHUHE #8|*","p":2600000.0,"a":1}
