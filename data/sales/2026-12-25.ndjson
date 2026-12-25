@@ -110,3 +110,22 @@
 {"u":"979edf48da6b5d7c18d80021ebf8f4e2","t":1798191967950,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1}","s":"DIAMOND_PICKAXE||*","p":20000.0,"a":1}
 {"u":"bd684416f83baa02bf7b0220f1c640bb","t":1798191977848,"x":"GOLDEN_HORSE_ARMOR|Eingefrorener Schädel|{}","s":"GOLDEN_HORSE_ARMOR|Eingefrorener Schädel|*","p":175000.0,"a":1}
 {"u":"ab8e9a68d8ccd4cad721e93fed636b5f","t":1798191998997,"x":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|*","p":200000.0,"a":1}
+{"u":"69b3461416da44ce6f4ec7c835c1a2c9","t":1798192096097,"x":"IRON_CHESTPLATE|Minerbrustplatte|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=7}","s":"IRON_CHESTPLATE|Minerbrustplatte|*","p":625000.0,"a":1}
+{"u":"050c1c3376d7b93a53902e49ef415684","t":1798192121650,"x":"IRON_CHESTPLATE|Witherbrustplatte|{minecraft:mending=2, minecraft:protection=5, minecraft:thorns=4, minecraft:unbreaking=4}","s":"IRON_CHESTPLATE|Witherbrustplatte|*","p":400000.0,"a":1}
+{"u":"a9f282999d8df89d25c9cb05a35bf62e","t":1798192158709,"x":"GOLDEN_BOOTS|Stiefel vom Weihnachtsmann|{minecraft:mending=1, minecraft:protection=6, minecraft:soul_speed=3, minecraft:unbreaking=10}","s":"GOLDEN_BOOTS|Stiefel vom Weihnachtsmann|*","p":150000.0,"a":1}
+{"u":"badd7d1cfa3a06276ffdd37941061c4d","t":1798192169719,"x":"SHEARS|Korallenbuschschneider|{minecraft:mending=1, minecraft:silk_touch=1}","s":"SHEARS|Korallenbuschschneider|*","p":680000.0,"a":1}
+{"u":"9567580f36c7142f6a549c98364797ae","t":1798192231290,"x":"LEATHER_HELMET|H4CKER.exe|{minecraft:aqua_affinity=5, minecraft:mending=1, minecraft:protection=22, minecraft:unbreaking=2}","s":"LEATHER_HELMET|H4CKER.exe|*","p":500000.0,"a":1}
+{"u":"c0ad6746b227d5539aa3404abf242933","t":1798192779157,"x":"NETHERITE_SHOVEL|Tonschaufler|{minecraft:efficiency=6, minecraft:mending=2, minecraft:silk_touch=1, minecraft:unbreaking=7}","s":"NETHERITE_SHOVEL|Tonschaufler|*","p":250000.0,"a":1}
+{"u":"8daca86cbc7220e88d44be6765d26a15","t":1798192867950,"x":"SHEARS|Korallenbuschschneider|{minecraft:mending=1, minecraft:silk_touch=1}","s":"SHEARS|Korallenbuschschneider|*","p":510002.0,"a":1}
+{"u":"db1de1dc10860a7ec0519a8867e83277","t":1798193045364,"x":"COAST_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"COAST_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":3125.0,"a":8}
+{"u":"2eb6845a3169625a4be30c9c0cbf2f78","t":1798193131837,"x":"GOLDEN_HORSE_ARMOR|Zombifizierte EinfachEmmy|{}","s":"GOLDEN_HORSE_ARMOR|Zombifizierte EinfachEmmy|*","p":1700000.0,"a":1}
+{"u":"cf0a09f80b0115ee428ea620e1280088","t":1798193158929,"x":"GOLDEN_HORSE_ARMOR|Zombifizierter SkyGuyTV|{}","s":"GOLDEN_HORSE_ARMOR|Zombifizierter SkyGuyTV|*","p":1300000.0,"a":1}
+{"u":"ed7a59005890a175f3dd8bc63916b766","t":1798193227118,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{minecraft:mending=1}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":50000.0,"a":1}
+{"u":"39f5ddd3675e152e63dae2fe62900b6d","t":1798193257415,"x":"NETHERITE_LEGGINGS|Normale ★ Hose|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_LEGGINGS|Normale ★ Hose|*","p":2.0,"a":1}
+{"u":"981bb4cce3fd594541e61ddec0208235","t":1798193321194,"x":"SHEARS|Korallenbuschschneider|{minecraft:mending=1, minecraft:silk_touch=1}","s":"SHEARS|Korallenbuschschneider|*","p":680000.0,"a":1}
+{"u":"574e7a1597ce1262d3597cad8839dce6","t":1798193361264,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
+{"u":"ff78ed6ea0f3e797023bfa94bd53b9c1","t":1798193570625,"x":"NETHERITE_HELMET|Normaler ★ Helm|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_HELMET|Normaler ★ Helm|*","p":19990.0,"a":1}
+{"u":"50f8419c8f3632dfff75099552b8fbb4","t":1798193658101,"x":"LIGHT_BLUE_SHULKER_BOX|OPSUCHT Rucksack|{}","s":"LIGHT_BLUE_SHULKER_BOX|OPSUCHT Rucksack|*","p":299999.0,"a":1}
+{"u":"cde1d444094a753ca737826bfd235bb2","t":1798193740240,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
+{"u":"f8921308b6baae90ecb9e82e5aca135c","t":1798193756601,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
+{"u":"f08c5e42e1cc5cf7c14eacca4831aace","t":1798193779100,"x":"SHEARS|Bedrockschere|{}","s":"SHEARS|Bedrockschere|*","p":180000.0,"a":1}
