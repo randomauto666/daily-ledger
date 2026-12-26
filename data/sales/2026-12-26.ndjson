@@ -653,3 +653,14 @@
 {"u":"088ff593811cfa6cbcd1faf930642cce","t":1798323513890,"x":"GOLDEN_HORSE_ARMOR|Geschenk|{}","s":"GOLDEN_HORSE_ARMOR|Geschenk|*","p":500000.0,"a":1}
 {"u":"2c184d30be25b54eb0e8aa2df4e25d28","t":1798323532685,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Infocenter|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Infocenter|*","p":500000.0,"a":1}
 {"u":"7c0f80f35ef7c05f0ed5bbb6aefa6bf2","t":1798323542447,"x":"GOLDEN_HORSE_ARMOR|Teslakugel|{}","s":"GOLDEN_HORSE_ARMOR|Teslakugel|*","p":350000.0,"a":1}
+{"u":"e993b7af18646706a1ae7bebe85b7cc8","t":1798323657089,"x":"GOLDEN_HORSE_ARMOR|Talismanrucksack|{}","s":"GOLDEN_HORSE_ARMOR|Talismanrucksack|*","p":3.75E8,"a":1}
+{"u":"6635572b3a8a1e54d911154b6fceec89","t":1798323677790,"x":"GOLDEN_HORSE_ARMOR|OPPass Trophäe|{}","s":"GOLDEN_HORSE_ARMOR|OPPass Trophäe|*","p":3400000.0,"a":1}
+{"u":"8ad993f36e1d2c493d0c0aea0a082188","t":1798323802689,"x":"LIGHT|Sonnenlicht|{}","s":"LIGHT|Sonnenlicht|*","p":3906.25,"a":64}
+{"u":"06f16300007cab569e8e73846a462840","t":1798323817688,"x":"SHULKER_BOX||{}","s":"SHULKER_BOX||*","p":2100001.0,"a":1}
+{"u":"8335fba7886b17afbe6b3a7659363dbf","t":1798323877684,"x":"ITEM_FRAME|Rahmen (unsichtbar)|{}","s":"ITEM_FRAME|Rahmen (unsichtbar)|*","p":2390.63,"a":64}
+{"u":"323d8f3515dbfe08d27c28635437c7f5","t":1798323908094,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"d1ba9aabe3ba84444bf43e31408634c8","t":1798323939403,"x":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|*","p":550000.0,"a":1}
+{"u":"da9b4c21ee6a0d94956d323b37c62839","t":1798324017804,"x":"PAPER|OP Werkzeugkoffer|{}","s":"PAPER|OP Werkzeugkoffer|*","p":35000.0,"a":5}
+{"u":"ed3040b18fe5f4353574f6a1aa65718d","t":1798324096964,"x":"NETHERITE_SWORD|Mini One Hit Wonder|{minecraft:fire_aspect=3, minecraft:knockback=2, minecraft:mending=1, minecraft:sweeping_edge=3, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Mini One Hit Wonder|*","p":200000.0,"a":1}
+{"u":"845b67782997e980fc2b6e09e541901a","t":1798324147686,"x":"GOLDEN_HORSE_ARMOR|Plüsch Fledermaus 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Fledermaus 1/5★|*","p":100001.0,"a":1}
+{"u":"0e35fc35515e272bfd5ab02925b64d7b","t":1798324237686,"x":"GOLDEN_HORSE_ARMOR|Plüsch Nautilus 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Nautilus 1/5★|*","p":75001.0,"a":1}
