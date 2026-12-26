@@ -287,3 +287,36 @@
 {"u":"63d32dff85473a5a3473cf864353ef3b","t":1798306975925,"x":"RAISER_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"RAISER_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":37500.0,"a":4}
 {"u":"910d7216d9a6aa9ab36e77e7c3ecf014","t":1798307039280,"x":"NETHERITE_CHESTPLATE|Normale ★ Brust|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_CHESTPLATE|Normale ★ Brust|*","p":20000.0,"a":1}
 {"u":"9cd4a0826845d8e8cec3183211cf8869","t":1798307160554,"x":"SHEARS|Apfelschere|{minecraft:fortune=1}","s":"SHEARS|Apfelschere|*","p":800000.0,"a":1}
+{"u":"33bf05ca7efc52f931d52f3336ca7e6d","t":1798307370772,"x":"IRON_CHESTPLATE|Piglinbrustplatte|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=5}","s":"IRON_CHESTPLATE|Piglinbrustplatte|*","p":300000.0,"a":1}
+{"u":"c4ac765634aabbe912aa6537458b89e4","t":1798307387938,"x":"NETHERITE_SWORD|Windkatana|{minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=7, minecraft:sweeping_edge=4, minecraft:unbreaking=6}","s":"NETHERITE_SWORD|Windkatana|*","p":500100.0,"a":1}
+{"u":"b772e63e024f384c4684ee3ebc2d7603","t":1798307404282,"x":"NETHERITE_CHESTPLATE|Normale ★ Brust|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_CHESTPLATE|Normale ★ Brust|*","p":20000.0,"a":1}
+{"u":"81484037a6ff5267d90a9214bee7f979","t":1798307518783,"x":"DIAMOND_SHOVEL|OPSUCHT XMAS Schaufel|{minecraft:efficiency=4, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_SHOVEL|OPSUCHT XMAS Schaufel|*","p":60000.0,"a":1}
+{"u":"b594bfa5507edacfc6c0839e7c0dd5a6","t":1798307542678,"x":"DIAMOND_SWORD|Creeper Klinge|{minecraft:fortune=2, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"DIAMOND_SWORD|Creeper Klinge|*","p":52500.0,"a":1}
+{"u":"13ae625b576727bab83773462b480f34","t":1798307542684,"x":"ENCHANTED_GOLDEN_APPLE|SkyGuys Apfel|{}","s":"ENCHANTED_GOLDEN_APPLE|SkyGuys Apfel|*","p":2316.0,"a":1}
+{"u":"30a945a94fea1170c48ad3c50db8c77e","t":1798307557677,"x":"DIAMOND_HELMET|SkyGuys Panzerhelm|{minecraft:fire_protection=5, minecraft:protection=5, minecraft:thorns=4, minecraft:unbreaking=3}","s":"DIAMOND_HELMET|SkyGuys Panzerhelm|*","p":500000.0,"a":1}
+{"u":"d3c6901cb7f5cd25ad25fa512403ab97","t":1798307572680,"x":"POTION|x  SkyGuy's Mystery Potion x|{}","s":"POTION|x  SkyGuy's Mystery Potion x|*","p":20000.0,"a":1}
+{"u":"0987196c5ddf2fd546e0742715fe1eb8","t":1798307572689,"x":"SPONGE|Schwamm|{}","s":"SPONGE|Schwamm|*","p":0.4,"a":5}
+{"u":"66e719a2ab3c5b60132f60b536a09322","t":1798307587684,"x":"FISHING_ROD|Angel|{minecraft:luck_of_the_sea=3, minecraft:lure=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"FISHING_ROD|Angel|*","p":99999.0,"a":1}
+{"u":"6218bc476a6a84196d10474d087575fb","t":1798307587721,"x":"DIAMOND_SHOVEL|Kiesschaufler|{minecraft:efficiency=6, minecraft:silk_touch=3, minecraft:unbreaking=3}","s":"DIAMOND_SHOVEL|Kiesschaufler|*","p":99999.0,"a":1}
+{"u":"6e76a060cc0fbdbcd81852e4a82b3bc8","t":1798307602678,"x":"DEAD_BUSH|gehofft´s letzte Hoffnung|{minecraft:infinity=1}","s":"DEAD_BUSH|gehofft´s letzte Hoffnung|*","p":99999.0,"a":1}
+{"u":"30e5f22767ebd2d523734eca551974dc","t":1798307602687,"x":"DIAMOND_SHOVEL|Sandcrasher|{minecraft:efficiency=6, minecraft:unbreaking=5}","s":"DIAMOND_SHOVEL|Sandcrasher|*","p":99999.0,"a":1}
+{"u":"d14dd390d4bd44244d5a2a939ec6c2f5","t":1798307617677,"x":"BOOK||{minecraft:fortune=1, minecraft:protection=1}","s":"BOOK||*","p":67000.0,"a":1}
+{"u":"8f3fa013f48cd55d8ae512236fa87583","t":1798307996672,"x":"DEEPSLATE_DIAMOND_ORE||{}","s":"DEEPSLATE_DIAMOND_ORE||*","p":343.75,"a":64}
+{"u":"e0e97aab4de55dd9de1b06d797c60806","t":1798308002822,"x":"DEEPSLATE_DIAMOND_ORE||{}","s":"DEEPSLATE_DIAMOND_ORE||*","p":343.75,"a":64}
+{"u":"929557c542c80a5a38995be120b764ab","t":1798308023993,"x":"DEEPSLATE_DIAMOND_ORE||{}","s":"DEEPSLATE_DIAMOND_ORE||*","p":343.75,"a":64}
+{"u":"15ad0493e2a9b38ecc58dfc43cf4e7f8","t":1798308047901,"x":"DEEPSLATE_DIAMOND_ORE||{}","s":"DEEPSLATE_DIAMOND_ORE||*","p":343.75,"a":64}
+{"u":"ffb103b92b936a11978aec56802d6427","t":1798308067678,"x":"IRON_BOOTS|Eiswandererschuhe|{minecraft:feather_falling=5, minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=7}","s":"IRON_BOOTS|Eiswandererschuhe|*","p":150001.0,"a":1}
+{"u":"a550084d37abdc534556079954f380b7","t":1798308328105,"x":"GOLDEN_HORSE_ARMOR|Radiergummi|{}","s":"GOLDEN_HORSE_ARMOR|Radiergummi|*","p":150000.0,"a":1}
+{"u":"95092d1424dcf1b8473fd4e70d114283","t":1798308352677,"x":"IRON_BOOTS|Marcels Adminstiefel|{minecraft:depth_strider=1, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=12, minecraft:unbreaking=8}","s":"IRON_BOOTS|Marcels Adminstiefel|*","p":1010000.0,"a":1}
+{"u":"ff606cf03905509e71d9fdcf86b72fe4","t":1798308395971,"x":"TOTEM_OF_UNDYING|Kleiner Beschützer Phil|{}","s":"TOTEM_OF_UNDYING|Kleiner Beschützer Phil|*","p":400000.0,"a":1}
+{"u":"c6ef26980f729acdd4d573cb387039d0","t":1798308451168,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":15000.0,"a":1}
+{"u":"1075d0897f503d4126e7d17edc184b32","t":1798308473275,"x":"GOLDEN_HORSE_ARMOR|Elfenhelm|{minecraft:aqua_affinity=1, minecraft:mending=2, minecraft:protection=10, minecraft:respiration=3, minecraft:unbreaking=8}","s":"GOLDEN_HORSE_ARMOR|Elfenhelm|*","p":380000.0,"a":1}
+{"u":"4ae39b9814be0bcca64dfdb268e1ab49","t":1798308492391,"x":"GOLDEN_HORSE_ARMOR|Plüsch oopslee|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch oopslee|*","p":400000.0,"a":1}
+{"u":"87a356d244abbb4393ac14db468eafbc","t":1798308502678,"x":"ITEM_FRAME|Rahmen (unsichtbar)|{}","s":"ITEM_FRAME|Rahmen (unsichtbar)|*","p":1250.25,"a":4}
+{"u":"b276abb39692ea6a0f3cad2bd0a75361","t":1798308517602,"x":"GOLDEN_HORSE_ARMOR|Weihnachts Philip|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachts Philip|*","p":500000.0,"a":1}
+{"u":"1f34c1969dd4ad3ff0176e0df3e2d427","t":1798308549192,"x":"GOLDEN_HORSE_ARMOR|Plüsch oopslee|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch oopslee|*","p":450000.0,"a":1}
+{"u":"d26aad9060801509e208e9c83d653e7b","t":1798308679758,"x":"ELYTRA||{minecraft:mending=1, minecraft:unbreaking=3}","s":"ELYTRA||*","p":70000.0,"a":1}
+{"u":"4f5494ce1cbaf1d0c081b1c1aa420a48","t":1798308904731,"x":"BLUE_ICE|Ewiges Eis|{minecraft:mending=1}","s":"BLUE_ICE|Ewiges Eis|*","p":50000.0,"a":1}
+{"u":"af045193363eae8bd8bc94fa694c2e71","t":1798308907055,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":15000.0,"a":1}
+{"u":"746f035f52bc1cdb157faa7c5c238730","t":1798308952676,"x":"FISHING_ROD|Profi Angel v3|{minecraft:impaling=2, minecraft:luck_of_the_sea=6, minecraft:lure=6, minecraft:mending=3, minecraft:unbreaking=10}","s":"FISHING_ROD|Profi Angel v3|*","p":384143.0,"a":1}
+{"u":"1f688d62c172ecf114efc59830fff367","t":1798308997678,"x":"SHEARS|Bedrockschere|{minecraft:efficiency=5, minecraft:mending=1, minecraft:unbreaking=3}","s":"SHEARS|Bedrockschere|*","p":276022.0,"a":1}
