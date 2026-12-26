@@ -25,3 +25,12 @@
 {"u":"f068377da7064bdee75555dcaa201fc1","t":1798265575671,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":950000.0,"a":1}
 {"u":"cd36fe658a5492141965c599a08f7c86","t":1798265593104,"x":"SHEARS|Korallenbuschschneider|{minecraft:mending=1, minecraft:silk_touch=1}","s":"SHEARS|Korallenbuschschneider|*","p":1500000.0,"a":1}
 {"u":"10e9fc9b0e85da201757dbbc7498052d","t":1798265677691,"x":"DIAMOND_HELMET|Winterelfenhelm|{minecraft:mending=1, minecraft:protection=5, minecraft:respiration=3, minecraft:unbreaking=6}","s":"DIAMOND_HELMET|Winterelfenhelm|*","p":1.0,"a":1}
+{"u":"a6d8ce920aa3a527612972c643a79054","t":1798266059592,"x":"SHEARS|Korallenbuschschneider|{minecraft:mending=1, minecraft:silk_touch=1}","s":"SHEARS|Korallenbuschschneider|*","p":2000000.0,"a":1}
+{"u":"4c1e91a79d8c45f5cd14eb4245740cc2","t":1798266130109,"x":"IRON_CHESTPLATE|Skijacke|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=4}","s":"IRON_CHESTPLATE|Skijacke|*","p":450000.0,"a":1}
+{"u":"1578b04d2fc5989983bd28eeef1efa76","t":1798266192639,"x":"IRON_BOOTS|Nussknackerschuhe|{minecraft:blast_protection=8, minecraft:feather_falling=6, minecraft:mending=2, minecraft:protection=10, minecraft:unbreaking=10}","s":"IRON_BOOTS|Nussknackerschuhe|*","p":900000.0,"a":1}
+{"u":"67762d8c40ffa1fd3d1f4fb29f42ced0","t":1798266220484,"x":"NETHERITE_HOE|Nussknackerhacke|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=7}","s":"NETHERITE_HOE|Nussknackerhacke|*","p":955000.0,"a":1}
+{"u":"2f6aeb7ec9d3a0c2d9122e56053a9f11","t":1798266440102,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
+{"u":"06a218feec4a6de4dcdfd37be7c2767c","t":1798266599239,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
+{"u":"1367e97096850a248df8f091b7961193","t":1798266683599,"x":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|*","p":250000.0,"a":1}
+{"u":"8de78801170eaa729aeb5df4abcfb46a","t":1798267079307,"x":"NETHERITE_SWORD|Nachtkatana|{minecraft:mending=2, minecraft:sharpness=5, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Nachtkatana|*","p":400000.0,"a":1}
+{"u":"eb1406c88516ea7dd3e466a6dc2d91eb","t":1798267357693,"x":"ELYTRA||{minecraft:mending=1}","s":"ELYTRA||*","p":25000.0,"a":1}
