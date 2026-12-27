@@ -102,3 +102,23 @@
 {"u":"0b25fc6c0fb9b8d89ed5fe24ad5631c6","t":1798362913666,"x":"GOLDEN_HORSE_ARMOR|Plüsch Enderman 4/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Enderman 4/5★|*","p":800000.0,"a":1}
 {"u":"e4b48cf0e386e62a2819de8b3400f0a5","t":1798362995004,"x":"POTION|OPSUCHT Trank|{}","s":"POTION|OPSUCHT Trank|*","p":77777.0,"a":1}
 {"u":"205753276e8e165e88780422c1ccffcd","t":1798363078611,"x":"GOLDEN_HORSE_ARMOR|Elytra Starter|{minecraft:infinity=1}","s":"GOLDEN_HORSE_ARMOR|Elytra Starter|*","p":147000.0,"a":1}
+{"u":"cc406fa20a4c4086b4a4fd012b4ff08f","t":1798363268069,"x":"TOTEM_OF_UNDYING|Kleiner Beschützer Marcel|{}","s":"TOTEM_OF_UNDYING|Kleiner Beschützer Marcel|*","p":200001.0,"a":1}
+{"u":"7c118da63c1d34207906c70e0aa74dcf","t":1798363289676,"x":"GOLDEN_HORSE_ARMOR|Oxidtalisman|{}","s":"GOLDEN_HORSE_ARMOR|Oxidtalisman|*","p":50000.0,"a":1}
+{"u":"bdebbed7c61c9af02fa7ded3f49d1956","t":1798363388187,"x":"GOLDEN_HORSE_ARMOR|Radiergummi|{}","s":"GOLDEN_HORSE_ARMOR|Radiergummi|*","p":175000.0,"a":1}
+{"u":"82c33203e956433036ceea5cda442c1c","t":1798363470662,"x":"FISHING_ROD|Angel (Unzerstörbar)|{minecraft:luck_of_the_sea=4, minecraft:lure=5}","s":"FISHING_ROD|Angel (Unzerstörbar)|*","p":550000.0,"a":1}
+{"u":"ad9aa04c2c280d1a3a374790bdb07379","t":1798363515232,"x":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|{minecraft:aqua_affinity=1, minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=8, minecraft:respiration=5, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|*","p":1100000.0,"a":1}
+{"u":"d1c5d4ef7b3db31217bb2988b9cbc2d5","t":1798363595479,"x":"NETHERITE_SWORD|Kunai|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"NETHERITE_SWORD|Kunai|*","p":250000.0,"a":1}
+{"u":"161d1e9090a39414d15d399c865543d6","t":1798363661471,"x":"NETHERITE_AXE|Runenbrecher|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Runenbrecher|*","p":6100000.0,"a":1}
+{"u":"a6c19a6e93f44b8d4b6f5d76c1e82c97","t":1798363757355,"x":"GOLDEN_HORSE_ARMOR|Geburtstags Muffin|{}","s":"GOLDEN_HORSE_ARMOR|Geburtstags Muffin|*","p":20000.0,"a":1}
+{"u":"5304aea8e7d4680a722619fecd6bb53a","t":1798363873691,"x":"PAPER|OP Werkzeugkoffer|{}","s":"PAPER|OP Werkzeugkoffer|*","p":80000.0,"a":5}
+{"u":"21a5fd29327c471a0cd0bc8fd81624c8","t":1798364003058,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Weihnachtsstiefel|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Weihnachtsstiefel|*","p":10763.0,"a":1}
+{"u":"d5b81f6d4c706f0a646635b8853c2946","t":1798364133008,"x":"NETHERITE_SWORD|Blitzbringer|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=6, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Blitzbringer|*","p":2250000.0,"a":1}
+{"u":"901ac50c882456239b3ace2a716cba63","t":1798364134028,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"3bc7e1d38a8f27a8c45524add4e7d337","t":1798364148924,"x":"GOLDEN_HORSE_ARMOR|Halloweendeko OPPhil|{}","s":"GOLDEN_HORSE_ARMOR|Halloweendeko OPPhil|*","p":450000.0,"a":1}
+{"u":"7a9ce31bb36e88028ea8dd6bcb01f4aa","t":1798364273060,"x":"PLAYER_HEAD|ByteException_|{}","s":"PLAYER_HEAD|ByteException_|*","p":5000.0,"a":1}
+{"u":"e4b380cba84effaf60255d91054b16d2","t":1798364369700,"x":"GOLDEN_HORSE_ARMOR|Shard Blockzerstörer|{}","s":"GOLDEN_HORSE_ARMOR|Shard Blockzerstörer|*","p":1590000.0,"a":1}
+{"u":"8193e52a3d8dc137e6cafdecc47b6fef","t":1798364374648,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":5000.0,"a":4}
+{"u":"45771d5e59ff4524edfda3b66198c720","t":1798364380135,"x":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|*","p":400000.0,"a":1}
+{"u":"9c20411a46bc6033492eaf35fec97616","t":1798364403827,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":20000.0,"a":1}
+{"u":"7d834feea144a4332940c06504ad8007","t":1798364806330,"x":"NETHERITE_PICKAXE|Glowstonespitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Glowstonespitzhacke|*","p":550000.0,"a":1}
+{"u":"e4775059c1d482a385d7d976654b76ff","t":1798364938526,"x":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|*","p":300000.0,"a":1}
