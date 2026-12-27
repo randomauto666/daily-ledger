@@ -126,3 +126,44 @@
 {"u":"349096f9b7207d79820cf4553019e780","t":1798365353054,"x":"GOLDEN_HORSE_ARMOR|Streak Trophäe|{}","s":"GOLDEN_HORSE_ARMOR|Streak Trophäe|*","p":90000.0,"a":1}
 {"u":"feb2df23f2a4b442c06f9630cdb8b245","t":1798365408654,"x":"IRON_CHESTPLATE|Piglinbrustplatte|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=5}","s":"IRON_CHESTPLATE|Piglinbrustplatte|*","p":114000.0,"a":1}
 {"u":"cb5c46f0efbd862e2b3542cf93962a13","t":1798365706225,"x":"ENDER_PEARL|Unendliche Enderperle|{minecraft:infinity=1}","s":"ENDER_PEARL|Unendliche Enderperle|*","p":325000.0,"a":1}
+{"u":"9155f8944d43faebcce0d3b1eb9c22e9","t":1798386603893,"x":"NETHERITE_SHOVEL|Tonschaufler|{minecraft:efficiency=6, minecraft:mending=2, minecraft:silk_touch=1, minecraft:unbreaking=7}","s":"NETHERITE_SHOVEL|Tonschaufler|*","p":300000.0,"a":1}
+{"u":"73a55a61b9d5792f728bafd8916addb5","t":1798386618622,"x":"NETHERITE_SHOVEL|Tonschaufler|{minecraft:efficiency=6, minecraft:mending=2, minecraft:silk_touch=1, minecraft:unbreaking=7}","s":"NETHERITE_SHOVEL|Tonschaufler|*","p":300000.0,"a":1}
+{"u":"f6d08fcc1745b21208599b24f77aa4d9","t":1798386651023,"x":"TOTEM_OF_UNDYING|OP Aktenkoffer|{}","s":"TOTEM_OF_UNDYING|OP Aktenkoffer|*","p":100000.0,"a":1}
+{"u":"d91b30b325ef70de83f81fa2d62da612","t":1798386663414,"x":"GOLDEN_HORSE_ARMOR|Megaperle|{}","s":"GOLDEN_HORSE_ARMOR|Megaperle|*","p":400000.0,"a":1}
+{"u":"979677aaf0b78b5a33b83933008faa02","t":1798386671525,"x":"GOLDEN_HORSE_ARMOR|Megaperle|{}","s":"GOLDEN_HORSE_ARMOR|Megaperle|*","p":499000.0,"a":1}
+{"u":"e5a4a9d5ef58a997b2498d172006718a","t":1798386761590,"x":"SPAWNER||{}","s":"SPAWNER||*","p":1.65E7,"a":1}
+{"u":"13e0fe0ef03e831099e4363adcefa2eb","t":1798386836394,"x":"NETHERITE_SWORD|Slowfallingzepter|{}","s":"NETHERITE_SWORD|Slowfallingzepter|*","p":30000.0,"a":1}
+{"u":"f68f15b8724a0ed883d79f7cadff8fbf","t":1798386863566,"x":"ELYTRA|SkyGuys Grieferflügel (Unzerstörbar)|{minecraft:loyalty=10, minecraft:protection=5}","s":"ELYTRA|SkyGuys Grieferflügel (Unzerstörbar)|*","p":1900000.0,"a":1}
+{"u":"0db1e3972ad0f27b0e74bd21c82452c2","t":1798387013018,"x":"PACKED_ICE|Frostmagie des Nordpols|{minecraft:mending=1, minecraft:unbreaking=1}","s":"PACKED_ICE|Frostmagie des Nordpols|*","p":1000.0,"a":1}
+{"u":"d73e3753a88ace23f21c712b10227f6f","t":1798387121759,"x":"DIAMOND_PICKAXE||{minecraft:mending=1}","s":"DIAMOND_PICKAXE||*","p":1500.0,"a":1}
+{"u":"fe034055a66e6dd94f453db7cf96dd39","t":1798387133018,"x":"IRON_LEGGINGS|Eiskriegerhose|{minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=9}","s":"IRON_LEGGINGS|Eiskriegerhose|*","p":300001.0,"a":1}
+{"u":"cca73e7ad7169171cdaf73f094a7338f","t":1798387355127,"x":"SHEARS|Rankenschneider|{minecraft:efficiency=5, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"SHEARS|Rankenschneider|*","p":1000000.0,"a":1}
+{"u":"0c1c854203998e9924e8adc17ec98473","t":1798387478033,"x":"DIAMOND_PICKAXE|OPSUCHT XMAS Spitzhacke|{minecraft:efficiency=4, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|OPSUCHT XMAS Spitzhacke|*","p":50001.0,"a":1}
+{"u":"81083c11f946e87ba25e343fd0103acb","t":1798387490677,"x":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|{}","s":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|*","p":1700000.0,"a":1}
+{"u":"896ccfcb1b6f604de17e6af6df088228","t":1798387539337,"x":"PAPER|OP Werkzeugkoffer|{}","s":"PAPER|OP Werkzeugkoffer|*","p":100000.0,"a":1}
+{"u":"fba75f43fd9b364f690c0fdfc45a1718","t":1798387643019,"x":"GOLDEN_HORSE_ARMOR|Weihnachtskranz|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachtskranz|*","p":125000.0,"a":1}
+{"u":"d0a65420adc595c670584236d8d50656","t":1798387658020,"x":"ELYTRA||{minecraft:mending=1, minecraft:unbreaking=3}","s":"ELYTRA||*","p":60000.0,"a":1}
+{"u":"3f0de01f7ba3de300b8dc1eb54b07176","t":1798387737594,"x":"MAGENTA_SHULKER_BOX|Blumen Paket|{}","s":"MAGENTA_SHULKER_BOX|Blumen Paket|*","p":250000.0,"a":1}
+{"u":"6ed4c0d5197659788e8eab57ea8b292e","t":1798387864884,"x":"DIAMOND_SWORD|OPBirthSCHWERT #8|{minecraft:fire_aspect=8, minecraft:knockback=8, minecraft:looting=8, minecraft:mending=2, minecraft:sharpness=10, minecraft:unbreaking=12}","s":"DIAMOND_SWORD|OPBirthSCHWERT #8|*","p":9200000.0,"a":1}
+{"u":"a2775a1f61cea86146a30384f749e95c","t":1798387913018,"x":"NETHERITE_SHOVEL|Tiki-Schaufel|{minecraft:efficiency=10, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=7}","s":"NETHERITE_SHOVEL|Tiki-Schaufel|*","p":670139.0,"a":1}
+{"u":"75273ca83ba7c24a5b7b8af8e5fe05fc","t":1798387923604,"x":"GOLDEN_HORSE_ARMOR|Technikerflügel|{}","s":"GOLDEN_HORSE_ARMOR|Technikerflügel|*","p":130000.0,"a":1}
+{"u":"141efd40e1a8b810f1d68d2fcb6e556a","t":1798387932254,"x":"GOLDEN_HORSE_ARMOR|Plüsch Enderdrache 5/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Enderdrache 5/5★|*","p":1.0E7,"a":1}
+{"u":"f75015e9b085b78c4e6099de6b7f8470","t":1798387952771,"x":"NETHERITE_HOE|Frosthacke|{minecraft:efficiency=5, minecraft:fortune=4, minecraft:mending=1, minecraft:unbreaking=6}","s":"NETHERITE_HOE|Frosthacke|*","p":450000.0,"a":1}
+{"u":"ebe1bd4669dce94f0eac3ea59d6d1413","t":1798387958017,"x":"GOLDEN_HORSE_ARMOR|Tiki-Maske|{minecraft:aqua_affinity=1, minecraft:fire_protection=10, minecraft:mending=1, minecraft:protection=9, minecraft:respiration=3, minecraft:unbreaking=6}","s":"GOLDEN_HORSE_ARMOR|Tiki-Maske|*","p":633492.0,"a":1}
+{"u":"41b8220923799db5ec35434fb1b89cf5","t":1798387971074,"x":"POTION|OPSUCHT Frosttrank|{}","s":"POTION|OPSUCHT Frosttrank|*","p":50000.0,"a":1}
+{"u":"50218b3279b21738273719b013e9d436","t":1798388051802,"x":"NETHERITE_SWORD|Jagdmesser|{minecraft:mending=1, minecraft:sharpness=8, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Jagdmesser|*","p":1100000.0,"a":1}
+{"u":"9945f8c7430f8891c10eebbc576f5f2a","t":1798388063028,"x":"SHIELD|Tiki-Schild|{minecraft:mending=1, minecraft:unbreaking=7}","s":"SHIELD|Tiki-Schild|*","p":300845.0,"a":1}
+{"u":"5ccd805c153aa7bff6932d7817e27c39","t":1798388075432,"x":"GOLDEN_HORSE_ARMOR|Krokodil-Hüpfburg|{}","s":"GOLDEN_HORSE_ARMOR|Krokodil-Hüpfburg|*","p":45000.0,"a":1}
+{"u":"9a4532ad4b6e88194682c2138949c884","t":1798388078016,"x":"IRON_CHESTPLATE|Tiki-Brustplatte|{minecraft:fire_protection=10, minecraft:mending=1, minecraft:protection=9, minecraft:unbreaking=6}","s":"IRON_CHESTPLATE|Tiki-Brustplatte|*","p":1576517.0,"a":1}
+{"u":"78ddd051d89bccf61f058cb8c01fc837","t":1798388138019,"x":"NETHERITE_AXE|Tiki-Axt|{minecraft:efficiency=10, minecraft:mending=1, minecraft:sharpness=10, minecraft:silk_touch=1, minecraft:unbreaking=7}","s":"NETHERITE_AXE|Tiki-Axt|*","p":1500102.0,"a":1}
+{"u":"e873107745f8ac3ce4ad1ec17f0dff55","t":1798388170851,"x":"SHIELD|Winterelfenschild|{minecraft:mending=1, minecraft:unbreaking=6}","s":"SHIELD|Winterelfenschild|*","p":49999.0,"a":1}
+{"u":"35b3126ed3f054ddc4d323435ed9e129","t":1798388190894,"x":"GOLDEN_HORSE_ARMOR|Minerhelm|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=7}","s":"GOLDEN_HORSE_ARMOR|Minerhelm|*","p":600000.0,"a":1}
+{"u":"018f474deb4788e9718915f67094abff","t":1798388302270,"x":"NETHERITE_CHESTPLATE|Normale ★ Brust|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_CHESTPLATE|Normale ★ Brust|*","p":10000.0,"a":1}
+{"u":"c4fb7c8c83ac7faf917929be60b80326","t":1798388326174,"x":"GOLDEN_HORSE_ARMOR|Eiskriegerhelm|{minecraft:mending=1, minecraft:protection=8, minecraft:respiration=4, minecraft:unbreaking=9}","s":"GOLDEN_HORSE_ARMOR|Eiskriegerhelm|*","p":600000.0,"a":1}
+{"u":"892f5bd6f90e7ea8fa6c39051dae7781","t":1798388348276,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":400000.0,"a":1}
+{"u":"ef1141598854f24f1425125eecbd9aa9","t":1798388355918,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":450000.0,"a":1}
+{"u":"9e20907b4504823f4513cdb3f6cf567f","t":1798388363017,"x":"EGG|Kiesbombe|{}","s":"EGG|Kiesbombe|*","p":470.14,"a":99}
+{"u":"f824caedcf16fdd049780faba456d09f","t":1798388363026,"x":"TOTEM_OF_UNDYING|Sommerliches Totem|{}","s":"TOTEM_OF_UNDYING|Sommerliches Totem|*","p":10864.0,"a":1}
+{"u":"87e65f0c9b3bd03437dd11f3fe771f8d","t":1798388375919,"x":"ELYTRA||{}","s":"ELYTRA||*","p":65000.0,"a":1}
+{"u":"bdcdf7d7422db0df1f8308de8d37bbc8","t":1798388378019,"x":"NETHERITE_SPEAR|Tiki-Speer|{minecraft:lunge=6, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=7}","s":"NETHERITE_SPEAR|Tiki-Speer|*","p":300000.0,"a":1}
+{"u":"9d363b3627fff239d2282e65abf5685d","t":1798388392444,"x":"GOLDEN_HORSE_ARMOR|Zuckerstangen|{}","s":"GOLDEN_HORSE_ARMOR|Zuckerstangen|*","p":200000.0,"a":1}
