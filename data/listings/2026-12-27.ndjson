@@ -208,3 +208,5 @@
 {"u":"02f8edb19afe3e663bb28055b67e7dfa","t":1798349939917,"x":"GOLDEN_HORSE_ARMOR|Schnee Railgun|{}","s":"GOLDEN_HORSE_ARMOR|Schnee Railgun|*","p":1000000.0}
 {"u":"4fc51f927cd73648afc9cbd920b3442d","t":1798350544840,"x":"FISHING_ROD|Yetiangel|{minecraft:luck_of_the_sea=5, minecraft:lure=5, minecraft:mending=1, minecraft:unbreaking=6}","s":"FISHING_ROD|Yetiangel|*","p":950000.0}
 {"u":"ce97854b35d964df773ecf47028c3278","t":1798350544840,"x":"SNOWBALL|Wintergruß|{minecraft:loyalty=3}","s":"SNOWBALL|Wintergruß|*","p":150000.0}
+{"u":"830463f1a8a20a8834b330a3cb6ee221","t":1798351755824,"x":"NETHERITE_CHESTPLATE|Drachenbrustplatte|{minecraft:mending=1, minecraft:protection=10, minecraft:unbreaking=8}","s":"NETHERITE_CHESTPLATE|Drachenbrustplatte|*","p":1.3E7}
+{"u":"fb331de58cfa43a05fd59853415cbb60","t":1798351755824,"x":"NETHERITE_SWORD|Dämonischer Dolch|{minecraft:fire_aspect=10, minecraft:knockback=10, minecraft:mending=1, minecraft:sharpness=8, minecraft:smite=10, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Dämonischer Dolch|*","p":4.0E7}
