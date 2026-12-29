@@ -105,3 +105,38 @@
 {"u":"d73a5f3630697603fb32a5061f23060e","t":1798540159470,"x":"NETHERITE_PICKAXE|Knochenspitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Knochenspitzhacke|*","p":400000.0,"a":1}
 {"u":"747a3c3daa97a293a13370fdd7d0e191","t":1798540189161,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":50000.0,"a":1}
 {"u":"b29a13b7d1fd21c1d54ba772b436acc3","t":1798540213618,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":80001.0,"a":1}
+{"u":"7b816554fb0bfad52c949a2fa14a2dfb","t":1798540498617,"x":"GOLDEN_HORSE_ARMOR|Loren Entferner|{}","s":"GOLDEN_HORSE_ARMOR|Loren Entferner|*","p":250000.0,"a":1}
+{"u":"3b4e984394fc8390557e394f3a6de3c7","t":1798540504930,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Kaffeetasse|*","p":17500.0,"a":4}
+{"u":"543415a0c5808250948860b1b104c05e","t":1798540513617,"x":"POTION|Trank des Osterhasen v2|{}","s":"POTION|Trank des Osterhasen v2|*","p":3.0,"a":1}
+{"u":"fc6bccd0bb12207ea0912f7f1daa0c4d","t":1798540528618,"x":"DIAMOND_LEGGINGS|Winterelfenhose|{minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=6}","s":"DIAMOND_LEGGINGS|Winterelfenhose|*","p":7589.0,"a":1}
+{"u":"e20d399e82b5f9279f9f13dc079df8d7","t":1798540543617,"x":"POTION|Trank der Feuerresistenz|{}","s":"POTION|Trank der Feuerresistenz|*","p":2.0,"a":1}
+{"u":"2accfb17a1445de143aa3b73135f0f4b","t":1798540553608,"x":"PAPER|OP Werkzeugkoffer|{}","s":"PAPER|OP Werkzeugkoffer|*","p":10000.0,"a":1}
+{"u":"9a2188325e9fd6a7ecdfebe0933daad1","t":1798540556057,"x":"LIGHT_BLUE_SHULKER_BOX|OPSUCHT Teamler Box|{}","s":"LIGHT_BLUE_SHULKER_BOX|OPSUCHT Teamler Box|*","p":1050000.0,"a":1}
+{"u":"60b093b1f2a161e3dc84cb6aade9c3b7","t":1798540558619,"x":"DIAMOND_CHESTPLATE|Winterelfenbrustplatte|{minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=6}","s":"DIAMOND_CHESTPLATE|Winterelfenbrustplatte|*","p":60.0,"a":1}
+{"u":"2f46559c4beaf4ed3ad28b931edb2468","t":1798540558623,"x":"POTION|Trank des Osterhasen|{}","s":"POTION|Trank des Osterhasen|*","p":2.0,"a":1}
+{"u":"2919b617193ed025a882f032e841526d","t":1798540561427,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":900000.0,"a":1}
+{"u":"02eedb83bb954b71fedfd456cf4fd174","t":1798540569144,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":266000.0,"a":1}
+{"u":"6b706c48d28284b774572685095bd440","t":1798540573618,"x":"LANTERN|Schneelicht|{minecraft:flame=1}","s":"LANTERN|Schneelicht|*","p":40.0,"a":1}
+{"u":"fa7fb37f8a739489cfc74b7e07fffc8d","t":1798540588618,"x":"POTION|Trank der Feuerresistenz|{}","s":"POTION|Trank der Feuerresistenz|*","p":2.0,"a":1}
+{"u":"cb529173e31113dce3ccff33cee030f0","t":1798540603617,"x":"FIRE_CHARGE|Grillanzünder|{}","s":"FIRE_CHARGE|Grillanzünder|*","p":2.0,"a":1}
+{"u":"7d6f3151d1740cc4315af857fc904147","t":1798540618618,"x":"POTION|Trank der Feuerresistenz|{}","s":"POTION|Trank der Feuerresistenz|*","p":2.0,"a":1}
+{"u":"edd32093882dc88db9e859f8739398c1","t":1798540625513,"x":"SHULKER_BOX|Holzbündel|{}","s":"SHULKER_BOX|Holzbündel|*","p":4200000.0,"a":1}
+{"u":"288c44ee91985dd8c6a592b8b171657f","t":1798540633620,"x":"FIRE_CORAL|Herzenskoralle|{}","s":"FIRE_CORAL|Herzenskoralle|*","p":30.0,"a":1}
+{"u":"355d58d57b80f670afc08e75d98d877f","t":1798540633625,"x":"BOOK|Buch der Weihnachtsgeschichten|{}","s":"BOOK|Buch der Weihnachtsgeschichten|*","p":2.0,"a":1}
+{"u":"00f121f65ad22008834e24d95155011b","t":1798540744865,"x":"IRON_SWORD|Deadpools Katana|{minecraft:looting=6, minecraft:mending=2, minecraft:sharpness=15, minecraft:unbreaking=9}","s":"IRON_SWORD|Deadpools Katana|*","p":2.0E7,"a":1}
+{"u":"43508528f62b6678b8183714b711f134","t":1798540768618,"x":"SHULKER_BOX||{}","s":"SHULKER_BOX||*","p":200001.0,"a":1}
+{"u":"7e56d809da0dd6d0ed692b4863ba5394","t":1798540911841,"x":"SHEARS|Rankenschneider|{minecraft:efficiency=5, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"SHEARS|Rankenschneider|*","p":300000.0,"a":1}
+{"u":"6c0b2cbb50e7793f826c1a9cc3a9ec51","t":1798541054222,"x":"GOLDEN_HORSE_ARMOR|Eulenflügel|{}","s":"GOLDEN_HORSE_ARMOR|Eulenflügel|*","p":120000.0,"a":1}
+{"u":"6ad1251db2968cc3080fc1029a24b2aa","t":1798541113617,"x":"SHEARS|Licht-/Luftblock-Schneider|{minecraft:efficiency=5, minecraft:silk_touch=1}","s":"SHEARS|Licht-/Luftblock-Schneider|*","p":88200.0,"a":1}
+{"u":"3ad98dc3c04dadb78d8248e0bb495788","t":1798541218619,"x":"IRON_LEGGINGS|Eiskriegerhose|{minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=9}","s":"IRON_LEGGINGS|Eiskriegerhose|*","p":1000001.0,"a":1}
+{"u":"66894ea7b4c7127c495e4a9b593dc2c7","t":1798541325568,"x":"SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":8200.0,"a":1}
+{"u":"ce676144975a8e4f4bce38931de565d1","t":1798541335559,"x":"DIAMOND_HORSE_ARMOR|Festmuffelschwert|{}","s":"DIAMOND_HORSE_ARMOR|Festmuffelschwert|*","p":50000.0,"a":1}
+{"u":"f47dcf4126f0f7e796a886a46e8f75f6","t":1798541443618,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":71400.0,"a":4}
+{"u":"618f1821dd195d16190ca87bc50d053e","t":1798541458619,"x":"PAPER|Wichtel Flink 4/5★|{}","s":"PAPER|Wichtel Flink 4/5★|*","p":73500.0,"a":1}
+{"u":"bca8d2e262cbe43363bbb6878ca84f27","t":1798541497276,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":6000.0,"a":1}
+{"u":"e3231fce5e044496fe154980f129fcde","t":1798541594331,"x":"TOTEM_OF_UNDYING|Flammentalisman|{}","s":"TOTEM_OF_UNDYING|Flammentalisman|*","p":220000.0,"a":1}
+{"u":"471a844a55eb7501eedd4fbb4ac2495a","t":1798541673862,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":40000.0,"a":1}
+{"u":"69600d4f85f3a229a7685b8e92b86f43","t":1798541788618,"x":"SNOW_BLOCK|Erster Schnee|{minecraft:frost_walker=2}","s":"SNOW_BLOCK|Erster Schnee|*","p":100.0,"a":1}
+{"u":"350ddd2ff74d6c0ec1390ed0965c5002","t":1798541803617,"x":"WATER_BUCKET|Unendlicher Wassereimer|{}","s":"WATER_BUCKET|Unendlicher Wassereimer|*","p":60777.0,"a":1}
+{"u":"4d8bbaa72045dd56f0f884d414b2f5c5","t":1798541922166,"x":"WATER_BUCKET|Unendlicher Wassereimer|{}","s":"WATER_BUCKET|Unendlicher Wassereimer|*","p":173000.0,"a":1}
+{"u":"39e8c7ca8bd30d413e14a14706834ca7","t":1798542119157,"x":"IRON_CHESTPLATE|Eiskriegerbrustplatte|{minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=9}","s":"IRON_CHESTPLATE|Eiskriegerbrustplatte|*","p":350000.0,"a":1}
