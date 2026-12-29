@@ -194,3 +194,26 @@
 {"u":"5e6d52ce172029790433aa76e68bff26","t":1798547251817,"x":"SHEARS|Bedrockschere|{}","s":"SHEARS|Bedrockschere|*","p":300000.0,"a":1}
 {"u":"d5a10a2805035df4f0ee50a0611a1f89","t":1798547269671,"x":"BRUSH|OPSUCHT Gräber Pinsel|{minecraft:fortune=3, minecraft:unbreaking=3}","s":"BRUSH|OPSUCHT Gräber Pinsel|*","p":60000.0,"a":1}
 {"u":"2aa4b56d57c9da33bd278b3d2a9f0606","t":1798547457414,"x":"NETHERITE_AXE|Frostaxt|{minecraft:efficiency=5, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=6}","s":"NETHERITE_AXE|Frostaxt|*","p":115000.0,"a":1}
+{"u":"52dbb1e4fe8f4e65a808328c67fad1ff","t":1798547878611,"x":"NETHERITE_HOE|Nussknackerhacke|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=7}","s":"NETHERITE_HOE|Nussknackerhacke|*","p":159182.0,"a":1}
+{"u":"410272055b845e713a60cb79a345f205","t":1798547921577,"x":"TOTEM_OF_UNDYING|Flammentalisman|{}","s":"TOTEM_OF_UNDYING|Flammentalisman|*","p":350000.0,"a":1}
+{"u":"a911b0e07691bddfd9dae9061f5a3d33","t":1798547938610,"x":"IRON_BOOTS|Eiswandererschuhe|{minecraft:feather_falling=5, minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=7}","s":"IRON_BOOTS|Eiswandererschuhe|*","p":40000.0,"a":1}
+{"u":"5c8d90aeb3a276e4f81c2f93b30a159b","t":1798548058610,"x":"GOLDEN_HORSE_ARMOR|Thanos Handschuh|{}","s":"GOLDEN_HORSE_ARMOR|Thanos Handschuh|*","p":1500001.0,"a":1}
+{"u":"9f0a0ca5ecca407b1499428914b00e33","t":1798548163612,"x":"GOLDEN_HORSE_ARMOR|Radiergummi|{}","s":"GOLDEN_HORSE_ARMOR|Radiergummi|*","p":42000.0,"a":1}
+{"u":"3cd16ec5ba8cc0229768cf9225f76556","t":1798548253612,"x":"DIAMOND_PICKAXE|Polips Modpicke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"DIAMOND_PICKAXE|Polips Modpicke|*","p":1450000.0,"a":1}
+{"u":"e88270f6d7a00a54d6a0adc753f6cce6","t":1798548276950,"x":"PAPER|Liebevolles Gesicht|{}","s":"PAPER|Liebevolles Gesicht|*","p":1700000.0,"a":1}
+{"u":"714e8d6fa191ec85e012547c6e399531","t":1798548380854,"x":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|{}","s":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|*","p":1500000.0,"a":1}
+{"u":"2eaed5215143fc58398eafa1ec7bb693","t":1798548388611,"x":"PAPER|Liebevolles Gesicht|{}","s":"PAPER|Liebevolles Gesicht|*","p":2081209.0,"a":1}
+{"u":"4b837f2defdc54482fc6c65f560dd5bd","t":1798548391988,"x":"IRON_CHESTPLATE|Frostbrustplatte|{minecraft:mending=1, minecraft:unbreaking=6}","s":"IRON_CHESTPLATE|Frostbrustplatte|*","p":500000.0,"a":1}
+{"u":"f7d7efc0f6030d17bfa85e33e5314938","t":1798548420188,"x":"IRON_LEGGINGS|Frosthose|{minecraft:mending=1, minecraft:unbreaking=6}","s":"IRON_LEGGINGS|Frosthose|*","p":500000.0,"a":1}
+{"u":"46ae8574e71c93a03321e2f2887e8dd7","t":1798548522723,"x":"NETHERITE_SWORD|Lotterieschwert|{minecraft:knockback=2, minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=6, minecraft:sweeping_edge=3, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Lotterieschwert|*","p":100000.0,"a":1}
+{"u":"f6e04cb3e55c8d002f7e585069cd135d","t":1798548570127,"x":"IRON_BOOTS|Eiswandererschuhe|{minecraft:feather_falling=5, minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=7}","s":"IRON_BOOTS|Eiswandererschuhe|*","p":200000.0,"a":1}
+{"u":"23040559b0d9f1e863227f32e9b3a406","t":1798548613612,"x":"NETHERITE_BOOTS|Normale ★ Schuhe|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_BOOTS|Normale ★ Schuhe|*","p":15500.0,"a":1}
+{"u":"988c53421acac54a724faf7e0b7f162f","t":1798548703610,"x":"GOLDEN_HORSE_ARMOR|Frosthandschuh|{}","s":"GOLDEN_HORSE_ARMOR|Frosthandschuh|*","p":714000.0,"a":1}
+{"u":"313739a6bfd82b066c0f45360faca710","t":1798548805111,"x":"IRON_LEGGINGS|Beinschutz des Olymp|{minecraft:fire_protection=7, minecraft:mending=2, minecraft:projectile_protection=8, minecraft:protection=10, minecraft:swift_sneak=6, minecraft:unbreaking=8}","s":"IRON_LEGGINGS|Beinschutz des Olymp|*","p":2999000.0,"a":1}
+{"u":"22b68d4e4fd3e313cf4e9a46588d2e63","t":1798548836364,"x":"IRON_BOOTS|Stiefel des Olymp|{minecraft:fire_protection=10, minecraft:mending=2, minecraft:projectile_protection=8, minecraft:protection=10, minecraft:unbreaking=8}","s":"IRON_BOOTS|Stiefel des Olymp|*","p":2500000.0,"a":1}
+{"u":"ff563e399aa968887cfa60d6497dbbb1","t":1798548961263,"x":"CAMPFIRE|Winterfeuer|{minecraft:unbreaking=3}","s":"CAMPFIRE|Winterfeuer|*","p":10000.0,"a":1}
+{"u":"c57734b6a44d6e4928ea56bf7f4a1bf0","t":1798549018611,"x":"DIAMOND_HELMET|OPSUCHT BDay Helm|{minecraft:mending=1, minecraft:protection=4, minecraft:unbreaking=3}","s":"DIAMOND_HELMET|OPSUCHT BDay Helm|*","p":5001.0,"a":1}
+{"u":"464b07f1b8c9c842d8b41304e9fbca6e","t":1798549145464,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"2d59b512d51952288ae7739d16ac9293","t":1798549198918,"x":"LAVA_BUCKET|Unendlicher Lavaeimer|{}","s":"LAVA_BUCKET|Unendlicher Lavaeimer|*","p":350000.0,"a":1}
+{"u":"ad130d2954f254c21a585c02b8ff2b26","t":1798549203410,"x":"GOLDEN_HORSE_ARMOR|Schattenengelschwingen|{}","s":"GOLDEN_HORSE_ARMOR|Schattenengelschwingen|*","p":1.1E7,"a":1}
+{"u":"dab51e41612b1e3d3a76a171302e3920","t":1798549212569,"x":"NETHERITE_SWORD|Jagdmesser|{minecraft:mending=1, minecraft:sharpness=8, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Jagdmesser|*","p":1200000.0,"a":1}
