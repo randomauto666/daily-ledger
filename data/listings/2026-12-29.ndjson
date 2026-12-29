@@ -332,3 +332,27 @@
 {"u":"2d59b512d51952288ae7739d16ac9293","t":1798545813252,"x":"LAVA_BUCKET|Unendlicher Lavaeimer|{}","s":"LAVA_BUCKET|Unendlicher Lavaeimer|*","p":350000.0}
 {"u":"14309da95138012cf45de8545bc4774b","t":1798545813252,"x":"LANTERN|Schneelicht|{minecraft:flame=1}","s":"LANTERN|Schneelicht|*","p":50000.0}
 {"u":"46ae8574e71c93a03321e2f2887e8dd7","t":1798545813252,"x":"NETHERITE_SWORD|Lotterieschwert|{minecraft:knockback=2, minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=6, minecraft:sweeping_edge=3, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Lotterieschwert|*","p":100000.0}
+{"u":"4ea1e62354b72c6639b795b64b8a2500","t":1798546420407,"x":"GOLDEN_HORSE_ARMOR|Adventskalender|{}","s":"GOLDEN_HORSE_ARMOR|Adventskalender|*","p":750000.0}
+{"u":"5300855a16e8ba28b940edf2cf5eeae2","t":1798546420407,"x":"PAPER|Wichtel Emmy 4/5★|{}","s":"PAPER|Wichtel Emmy 4/5★|*","p":2000000.0}
+{"u":"ee312c02db77c015851f0b64c676614e","t":1798546420407,"x":"PAPER|1. EDITION Boosterpack 2/5★|{}","s":"PAPER|1. EDITION Boosterpack 2/5★|*","p":1.5E7}
+{"u":"dc4452155889cdf179353259749b44c5","t":1798546420407,"x":"TRIDENT|Poseidons Dreizack|{minecraft:impaling=5, minecraft:mending=1, minecraft:riptide=3, minecraft:unbreaking=4}","s":"TRIDENT|Poseidons Dreizack|*","p":500000.0}
+{"u":"9e22e172696117f82905996b447ef734","t":1798547025907,"x":"DIAMOND_HORSE_ARMOR|Festmuffelhacke|{}","s":"DIAMOND_HORSE_ARMOR|Festmuffelhacke|*","p":250000.0}
+{"u":"678efc04d1bb079075220b42f24add64","t":1798547025907,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":45000.0}
+{"u":"9aeed5f1420dd0dcacb9ce6f081d9bde","t":1798547025907,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":80000.0}
+{"u":"718b287f306dc186cf2ca6bd08bd8241","t":1798547025907,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":110000.0}
+{"u":"fc286903a325b737c4a47322db347f5d","t":1798547025907,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":35000.0}
+{"u":"895ebe157749f78e6256edba8d7e6e9c","t":1798547025907,"x":"ELYTRA||{}","s":"ELYTRA||*","p":200000.0}
+{"u":"e3d41623bdf3d523e903d5b90d23d11c","t":1798547025907,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":45000.0}
+{"u":"7b2105632f3d201d3a72d82ea61538f5","t":1798547631265,"x":"GOLDEN_HORSE_ARMOR|Lebkuchenherz|{}","s":"GOLDEN_HORSE_ARMOR|Lebkuchenherz|*","p":650000.0}
+{"u":"88a0ed4a1b1cf3cd91037f3fe8368b92","t":1798547631265,"x":"SHIELD|Kälteschild|{minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=5}","s":"SHIELD|Kälteschild|*","p":475000.0}
+{"u":"6c8674d98a2ddd6138c96dc059b1e5fa","t":1798547631265,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":2000000.0}
+{"u":"90a3738eb35cdc2a34d1bde99d785777","t":1798547631265,"x":"PLAYER_HEAD|ByteException_|{}","s":"PLAYER_HEAD|ByteException_|*","p":20000.0}
+{"u":"25004ecf193f61ebd5f9634d8892e8c2","t":1798547631265,"x":"NETHERITE_SHOVEL|Strandschaufel|{minecraft:efficiency=5, minecraft:mending=1, minecraft:unbreaking=3}","s":"NETHERITE_SHOVEL|Strandschaufel|*","p":150000.0}
+{"u":"6032d1eb8ef634b273c800a4ccc170f5","t":1798547631265,"x":"NETHERITE_SHOVEL|Kiestaucher-Schaufel|{minecraft:efficiency=8, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=7}","s":"NETHERITE_SHOVEL|Kiestaucher-Schaufel|*","p":1.25E7}
+{"u":"d35bd3ccd93f4b4708bdf21dd4f2ed88","t":1798547631265,"x":"COAL|Unendliche Kohle|{}","s":"COAL|Unendliche Kohle|*","p":1800000.0}
+{"u":"d4dc4de822b97f58bdf415806a37bb1b","t":1798547631265,"x":"PLAYER_HEAD|Flink040|{}","s":"PLAYER_HEAD|Flink040|*","p":25000.0}
+{"u":"f761a053bd9e161367d1a07e40ec19cf","t":1798547631265,"x":"GOLDEN_HORSE_ARMOR|x Emmy´s Flügel x|{minecraft:fire_protection=5, minecraft:mending=1, minecraft:thorns=4, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|x Emmy´s Flügel x|*","p":650000.0}
+{"u":"410272055b845e713a60cb79a345f205","t":1798547631265,"x":"TOTEM_OF_UNDYING|Flammentalisman|{}","s":"TOTEM_OF_UNDYING|Flammentalisman|*","p":350000.0}
+{"u":"dfe6fa161717e55cae03617a7a9dbaf3","t":1798547631265,"x":"GOLDEN_HORSE_ARMOR|Frostkrone|{minecraft:mending=1, minecraft:unbreaking=6}","s":"GOLDEN_HORSE_ARMOR|Frostkrone|*","p":300000.0}
+{"u":"2962b13e60fe840092cdc3482ca40edd","t":1798547631265,"x":"IRON_HELMET|Marcels Adminhelm|{minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=12, minecraft:unbreaking=8}","s":"IRON_HELMET|Marcels Adminhelm|*","p":1200000.0}
+{"u":"9aad640fba5b9191537e1f0310deb968","t":1798547631265,"x":"WARD_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"WARD_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":22727.27}
