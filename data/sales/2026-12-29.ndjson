@@ -376,3 +376,48 @@
 {"u":"4284652bf4369f7b81c3680c96c24f2b","t":1798568803591,"x":"STRUCTURE_VOID||{}","s":"STRUCTURE_VOID||*","p":180.89,"a":64}
 {"u":"364a8157c8195743197d8539c1718056","t":1798568803597,"x":"NETHERITE_AXE|Tote Korallenaxt|{minecraft:efficiency=6, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Tote Korallenaxt|*","p":50000.0,"a":1}
 {"u":"762e8213ca72269fe1606dbc028a05ca","t":1798568902351,"x":"GOLDEN_HORSE_ARMOR|Wachstumsrassel|{}","s":"GOLDEN_HORSE_ARMOR|Wachstumsrassel|*","p":7000000.0,"a":1}
+{"u":"9e3c0a2e79c39977e47c029c44a01e60","t":1798568965525,"x":"DIAMOND_PICKAXE||{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE||*","p":55000.0,"a":1}
+{"u":"69aa8bba55b0f2c09ea59412130d0796","t":1798569069964,"x":"SHEARS|Korallenbuschschneider|{minecraft:mending=1, minecraft:silk_touch=1}","s":"SHEARS|Korallenbuschschneider|*","p":600000.0,"a":1}
+{"u":"0256ac4b57cf25e873797f7a69c148fc","t":1798569080641,"x":"GOLDEN_HORSE_ARMOR|Eulenflügel|{}","s":"GOLDEN_HORSE_ARMOR|Eulenflügel|*","p":120000.0,"a":1}
+{"u":"a46704a157d449c714ec6d42f2e787af","t":1798569109046,"x":"GOLDEN_HORSE_ARMOR|Eulenflügel|{}","s":"GOLDEN_HORSE_ARMOR|Eulenflügel|*","p":150000.0,"a":1}
+{"u":"cba844ecbc71aed5362c4d578b49aa0d","t":1798569178597,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":112500.0,"a":64}
+{"u":"8888e9098a1a269c2f9852ec31b47f2b","t":1798569242552,"x":"NETHERITE_SHOVEL|Tunnelgräber Schaufel|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_SHOVEL|Tunnelgräber Schaufel|*","p":8.5E7,"a":1}
+{"u":"be68451a2c8b56991db436bfa0174116","t":1798569342259,"x":"NETHERITE_SWORD|X Will's Schwert X|{minecraft:knockback=6, minecraft:looting=5, minecraft:mending=2, minecraft:sharpness=8, minecraft:unbreaking=12}","s":"NETHERITE_SWORD|X Will's Schwert X|*","p":2700000.0,"a":1}
+{"u":"3dd47f02b93a4d221f72a39c3caed7de","t":1798569360722,"x":"BUNDLE|Boosterpack Bundle|{}","s":"BUNDLE|Boosterpack Bundle|*","p":100000.0,"a":1}
+{"u":"9ae9a2537a950ec591707699bc6e1550","t":1798569397358,"x":"CYAN_BUNDLE|Boosterpack Bundle|{}","s":"CYAN_BUNDLE|Boosterpack Bundle|*","p":150000.0,"a":1}
+{"u":"a5275704b7a66e3d0945cfceba9627ef","t":1798569450988,"x":"SHEARS|Korallenbuschschneider|{minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"SHEARS|Korallenbuschschneider|*","p":1000000.0,"a":1}
+{"u":"cce61824620cdde3bb4a7abbcf51e7af","t":1798569488142,"x":"GRAY_SHULKER_BOX|Nussknacker set|{}","s":"GRAY_SHULKER_BOX|Nussknacker set|*","p":7000000.0,"a":1}
+{"u":"f3cafb10bf4fae092de27531626a1454","t":1798569508594,"x":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|{}","s":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|*","p":1200001.0,"a":1}
+{"u":"e745d2fb58ef7409aa89ab3b9324da05","t":1798569528802,"x":"GOLDEN_HORSE_ARMOR|Plüsch Zombie Dorfbewohner 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Zombie Dorfbewohner 1/5★|*","p":150000.0,"a":1}
+{"u":"7fece84a0c931c1832eed7d7ea2828bb","t":1798569550788,"x":"GOLDEN_HORSE_ARMOR|Plüsch Ziege 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Ziege 1/5★|*","p":120000.0,"a":1}
+{"u":"331210121c365f8d720aef1939aa754c","t":1798569564083,"x":"GOLDEN_HORSE_ARMOR|Plüsch Fledermaus 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Fledermaus 1/5★|*","p":120000.0,"a":1}
+{"u":"6f90b29552f2008f174c7c867480fe3f","t":1798569639687,"x":"GOLDEN_HORSE_ARMOR|SkyGuys Motorrad|{}","s":"GOLDEN_HORSE_ARMOR|SkyGuys Motorrad|*","p":2.15E7,"a":1}
+{"u":"f0ad17bcaf47d3e992ab5f153c885853","t":1798569682738,"x":"FISHING_ROD||{minecraft:luck_of_the_sea=3, minecraft:lure=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"FISHING_ROD||*","p":150000.0,"a":1}
+{"u":"ce3205b45fea9ec1e39a46650f36f984","t":1798569760910,"x":"ELYTRA||{}","s":"ELYTRA||*","p":65000.0,"a":1}
+{"u":"302fc528080f8fe25c7ab263d2afd409","t":1798569775145,"x":"NETHERITE_PICKAXE|Amethystbrecher|{minecraft:efficiency=10, minecraft:fortune=4, minecraft:mending=1, minecraft:unbreaking=7}","s":"NETHERITE_PICKAXE|Amethystbrecher|*","p":3.3E7,"a":1}
+{"u":"8b498f969e043e826e2477a9e5eef1a9","t":1798569876662,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":250000.0,"a":1}
+{"u":"2a65763ccf3d48ecf0baebd161414623","t":1798569918464,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":250000.0,"a":1}
+{"u":"44b25c7ee6948824c343f05ec6db3e12","t":1798569941020,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":250000.0,"a":1}
+{"u":"94b1f155aa1636e5eabbe063b71280ba","t":1798570018589,"x":"GOLDEN_HORSE_ARMOR|Plüsch Zoglin 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Zoglin 2/5★|*","p":150001.0,"a":1}
+{"u":"613627e7564b450b7390f9e05eebda03","t":1798570093588,"x":"NETHERITE_SWORD|Erfahrungsklinge|{minecraft:fire_aspect=2, minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Erfahrungsklinge|*","p":350001.0,"a":1}
+{"u":"c951f6bd3eeed9129ccc34a6db3c168f","t":1798570108588,"x":"PAPER|Steve Collectible 1/5★|{}","s":"PAPER|Steve Collectible 1/5★|*","p":1000.0,"a":1}
+{"u":"3eecf694cb418600d438021e13d50e9b","t":1798570123589,"x":"PAPER|Klarabella Collectible 1/5★|{}","s":"PAPER|Klarabella Collectible 1/5★|*","p":1000.0,"a":1}
+{"u":"ae2529f3e68ccd26cf3f171a3d1fce9b","t":1798570247068,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"5889a6db6428da47b407693f5baa8549","t":1798570258608,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"3d1b0c267ed4778eca4ef91827de6769","t":1798570266858,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"c7890c0257c8eba92e10c8bd482ffb8a","t":1798570274001,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"07c09b6205d87f983cb7be2b2c5e84e0","t":1798570281557,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"0ab321845f98a5882ce35074bb81f42c","t":1798570288707,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"5132b821cd5c69cb83bce7e17f1114e3","t":1798570294918,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"b00cd36e5391361beb5889490c280e73","t":1798570303159,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"8d79a0965ed6cb65d8067b1086e59c55","t":1798570310359,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
+{"u":"8db4a6b8221f4cb273a6995da388a2c1","t":1798570428895,"x":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|{}","s":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|*","p":1500000.0,"a":1}
+{"u":"97ace1d83b51e9e81d13031a6bd3bfdf","t":1798570483588,"x":"PAPER|Eisengolem Collectible 1/5★|{}","s":"PAPER|Eisengolem Collectible 1/5★|*","p":3001.0,"a":1}
+{"u":"cbce202707b8a9e1ce0ef4f612938e69","t":1798570512196,"x":"NETHERITE_CHESTPLATE|Normale ★ Brust|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=6}","s":"NETHERITE_CHESTPLATE|Normale ★ Brust|*","p":10000.0,"a":1}
+{"u":"86f8f23f2f85cc348bab737d86ee20f5","t":1798570513588,"x":"GOLDEN_HORSE_ARMOR|Plüsch Wüstenzombie 3/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Wüstenzombie 3/5★|*","p":100001.0,"a":1}
+{"u":"23e2db1c45797c0027c47dd5a8b77cbc","t":1798570560900,"x":"NETHERITE_BOOTS||{minecraft:depth_strider=3, minecraft:feather_falling=4, minecraft:mending=1, minecraft:protection=4, minecraft:soul_speed=3, minecraft:unbreaking=3}","s":"NETHERITE_BOOTS||*","p":30001.0,"a":1}
+{"u":"dcc544fdc08b0035d49a4cd05f7ae4b4","t":1798570577533,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":350000.0,"a":1}
+{"u":"d8c20dffb8e73aa8743cc24fb99814a4","t":1798570631924,"x":"DIAMOND_BOOTS|12 OPSUCHT Schuhe 12|{minecraft:feather_falling=4, minecraft:fire_protection=4, minecraft:mending=1, minecraft:protection=5, minecraft:thorns=3, minecraft:unbreaking=5}","s":"DIAMOND_BOOTS|12 OPSUCHT Schuhe 12|*","p":150000.0,"a":1}
+{"u":"0bf2b6c445d8a4593c629e061ff5e943","t":1798570657325,"x":"DIAMOND_CHESTPLATE|12 OPSUCHT Brustplatte 12|{minecraft:fire_protection=4, minecraft:mending=1, minecraft:protection=5, minecraft:thorns=3, minecraft:unbreaking=5}","s":"DIAMOND_CHESTPLATE|12 OPSUCHT Brustplatte 12|*","p":250000.0,"a":1}
+{"u":"73e26661de2218cc8d8a46ad1e70f522","t":1798570728882,"x":"NETHERITE_SWORD|Kirschblütenfächer|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"NETHERITE_SWORD|Kirschblütenfächer|*","p":210000.0,"a":1}
+{"u":"c0cb9a9d4853ee6bc6a735c79f2641c2","t":1798570738591,"x":"PAPER|Weihnachtlicher Phil 5/5★|{}","s":"PAPER|Weihnachtlicher Phil 5/5★|*","p":4040002.0,"a":1}
