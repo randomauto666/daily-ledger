@@ -219,3 +219,20 @@
 {"u":"c89d3c6dd2c53dbc207665155b83bfca","t":1798537930632,"x":"GREEN_SHULKER_BOX|Schleim-Kiste|{}","s":"GREEN_SHULKER_BOX|Schleim-Kiste|*","p":2000000.0}
 {"u":"b489ee7b6652361a404a7126b729e865","t":1798538536081,"x":"GOLDEN_HORSE_ARMOR|Blockwandlerkanone|{}","s":"GOLDEN_HORSE_ARMOR|Blockwandlerkanone|*","p":1.5E7}
 {"u":"56811bbae17b8637b8c2b88c332a4c34","t":1798538536081,"x":"TNT|Unendliches TNT|{minecraft:mending=1}","s":"TNT|Unendliches TNT|*","p":350000.0}
+{"u":"8372bb3792b791dd1453976f690ab00d","t":1798539143310,"x":"GOLDEN_HORSE_ARMOR|Frostkrone|{minecraft:mending=1, minecraft:unbreaking=6}","s":"GOLDEN_HORSE_ARMOR|Frostkrone|*","p":250000.0}
+{"u":"a5275704b7a66e3d0945cfceba9627ef","t":1798539143310,"x":"SHEARS|Korallenbuschschneider|{minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"SHEARS|Korallenbuschschneider|*","p":1000000.0}
+{"u":"af1953abdd7ab79f166f3adba5431cea","t":1798539143310,"x":"GOLDEN_HORSE_ARMOR|Plüsch Magier 4/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Magier 4/5★|*","p":2000000.0}
+{"u":"de422766a2c35d8f31f8ee19de9800fd","t":1798539143310,"x":"NETHERITE_HOE|Nussknackerhacke|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=7}","s":"NETHERITE_HOE|Nussknackerhacke|*","p":830000.0}
+{"u":"80c101a7c0bd698b3041f26b74c8eb70","t":1798539143310,"x":"FISHING_ROD|FINNS KAPITÄNSANGEL|{minecraft:luck_of_the_sea=3, minecraft:lure=3, minecraft:mending=1, minecraft:unbreaking=4}","s":"FISHING_ROD|FINNS KAPITÄNSANGEL|*","p":35000.0}
+{"u":"338edee5f93ae088c3b6b264d837bcd6","t":1798539143310,"x":"DRIED_GHAST||{}","s":"DRIED_GHAST||*","p":100000.0}
+{"u":"00f121f65ad22008834e24d95155011b","t":1798539749368,"x":"IRON_SWORD|Deadpools Katana|{minecraft:looting=6, minecraft:mending=2, minecraft:sharpness=15, minecraft:unbreaking=9}","s":"IRON_SWORD|Deadpools Katana|*","p":2.0E7}
+{"u":"ed5a67a2c917e7a59702ac66e3e8a0d7","t":1798539749368,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":100000.0}
+{"u":"5f4c86a2c129a04cca56a0ccdb72323d","t":1798539749368,"x":"ELYTRA|Party-Elytra|{minecraft:blast_protection=8, minecraft:fire_protection=8, minecraft:projectile_protection=8, minecraft:protection=8}","s":"ELYTRA|Party-Elytra|*","p":6.8E7}
+{"u":"c788ba45d036a7ad1a1f0d36e826f556","t":1798540355180,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":15000.0}
+{"u":"41bf132e43653112f5e44211be7ad69a","t":1798540355180,"x":"GOLDEN_HORSE_ARMOR|Skelett Plüschtier|{}","s":"GOLDEN_HORSE_ARMOR|Skelett Plüschtier|*","p":850000.0}
+{"u":"5e6d52ce172029790433aa76e68bff26","t":1798540355180,"x":"SHEARS|Bedrockschere|{}","s":"SHEARS|Bedrockschere|*","p":300000.0}
+{"u":"ad8c1232bae59a5aefad285eb0b4ec0f","t":1798540355180,"x":"IRON_BOOTS|Engelschuhe v3|{minecraft:mending=1, minecraft:unbreaking=4}","s":"IRON_BOOTS|Engelschuhe v3|*","p":2799000.0}
+{"u":"52ad92f193030cb2839dc933a8fa679e","t":1798540355180,"x":"GOLDEN_HORSE_ARMOR|Blockwandlerkanone|{}","s":"GOLDEN_HORSE_ARMOR|Blockwandlerkanone|*","p":1.4E7}
+{"u":"fd06bd0fed599c42c6130989b7bcce2d","t":1798540355180,"x":"GOLDEN_HORSE_ARMOR|Plüsch Schnüffler 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Schnüffler 1/5★|*","p":119500.0}
+{"u":"33b5ce1991e07d38c22ca88b96836b66","t":1798540355180,"x":"TOTEM_OF_UNDYING|OP Aktenkoffer|{}","s":"TOTEM_OF_UNDYING|OP Aktenkoffer|*","p":170000.0}
+{"u":"71a1b2c4dc32a8c93469ab8fa710bb19","t":1798540355180,"x":"NETHERITE_SWORD|Jagdmesser|{minecraft:mending=1, minecraft:sharpness=8, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Jagdmesser|*","p":1750000.0}

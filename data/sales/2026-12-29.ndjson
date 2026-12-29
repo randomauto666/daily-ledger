@@ -87,3 +87,21 @@
 {"u":"64eb54ee0180be6190fdf2f4654d3132","t":1798538409604,"x":"LANTERN|Schneelicht|{minecraft:flame=1}","s":"LANTERN|Schneelicht|*","p":35000.0,"a":1}
 {"u":"5d391b77a100cef70151202d32943813","t":1798538480049,"x":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"TIDE_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":6200.0,"a":1}
 {"u":"d9d70bbb596bb7bc773516ef8ed4ed8f","t":1798538540666,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":25000.0,"a":1}
+{"u":"7e2d1131b1d4dd4d33441ee8b5e5f267","t":1798538564368,"x":"SNOWBALL|Wintergruß|{minecraft:loyalty=3}","s":"SNOWBALL|Wintergruß|*","p":49990.0,"a":1}
+{"u":"b0c527d54bdfb564dc5f8444aaa89dd2","t":1798538734120,"x":"GOLDEN_HORSE_ARMOR|Plüsch Magier 4/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Magier 4/5★|*","p":1000000.0,"a":1}
+{"u":"c3e29721ba45792f77caca64f6d896d9","t":1798538848620,"x":"DIAMOND_HELMET|Erntemeisterhelm|{minecraft:aqua_affinity=1, minecraft:mending=1, minecraft:protection=6, minecraft:respiration=3, minecraft:unbreaking=4}","s":"DIAMOND_HELMET|Erntemeisterhelm|*","p":63000.0,"a":1}
+{"u":"c9d773e77faca9c8c89678dc55075fb6","t":1798538848629,"x":"DIAMOND_CHESTPLATE|Erntemeisterbrustplatte|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=4}","s":"DIAMOND_CHESTPLATE|Erntemeisterbrustplatte|*","p":10001.0,"a":1}
+{"u":"59a32d4bbbf0299169f30f31c5b07183","t":1798538848639,"x":"DIAMOND_LEGGINGS|Erntemeisterhose|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=4}","s":"DIAMOND_LEGGINGS|Erntemeisterhose|*","p":10502.0,"a":1}
+{"u":"3e7ddf2808c10373a8e23f9b6253daad","t":1798538999061,"x":"POTION|Trank des Farmers|{}","s":"POTION|Trank des Farmers|*","p":250000.0,"a":1}
+{"u":"40b9514295b538f503dbebb1ebbfb087","t":1798539355820,"x":"APPLE|Zwergenpilz|{}","s":"APPLE|Zwergenpilz|*","p":20000.0,"a":1}
+{"u":"5973107386fb8e44a3e288dba81199e0","t":1798539431683,"x":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|{minecraft:aqua_affinity=1, minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=8, minecraft:respiration=5, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|*","p":1300000.0,"a":1}
+{"u":"49ec698006056f132764d5574540cc4a","t":1798539493617,"x":"GOLDEN_HORSE_ARMOR|Spawnegg | Pinguin|{}","s":"GOLDEN_HORSE_ARMOR|Spawnegg | Pinguin|*","p":10500.0,"a":1}
+{"u":"1a04c2a86653a811eec1756d1dd1c82e","t":1798539663541,"x":"PLAYER_HEAD|Schicker Würfel|{}","s":"PLAYER_HEAD|Schicker Würfel|*","p":29999.0,"a":1}
+{"u":"dbae6f24d5c45c15d281e64561a032e6","t":1798539699066,"x":"APPLE|Zwergenpilz|{}","s":"APPLE|Zwergenpilz|*","p":20000.0,"a":1}
+{"u":"e851fe242b7e5037679652e6459cc5c9","t":1798539778618,"x":"NETHERITE_AXE|Shard Timber Axt|{minecraft:efficiency=8, minecraft:unbreaking=50}","s":"NETHERITE_AXE|Shard Timber Axt|*","p":1000001.0,"a":1}
+{"u":"606ebc0df9fbd9903a334538c5055ad4","t":1798539781837,"x":"SHEARS|Bedrockschere|{}","s":"SHEARS|Bedrockschere|*","p":300000.0,"a":1}
+{"u":"9cb9b290c1185b173f5a36bfed4ba9f1","t":1798539963009,"x":"DIAMOND_PICKAXE|LeoYammis Modpicke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"DIAMOND_PICKAXE|LeoYammis Modpicke|*","p":1700000.0,"a":1}
+{"u":"7930b4bf4b487738c0d360149d9b1fd9","t":1798539973784,"x":"APPLE|Zwergenpilz|{}","s":"APPLE|Zwergenpilz|*","p":40000.0,"a":1}
+{"u":"d73a5f3630697603fb32a5061f23060e","t":1798540159470,"x":"NETHERITE_PICKAXE|Knochenspitzhacke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Knochenspitzhacke|*","p":400000.0,"a":1}
+{"u":"747a3c3daa97a293a13370fdd7d0e191","t":1798540189161,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":50000.0,"a":1}
+{"u":"b29a13b7d1fd21c1d54ba772b436acc3","t":1798540213618,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":80001.0,"a":1}
