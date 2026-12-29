@@ -140,3 +140,21 @@
 {"u":"350ddd2ff74d6c0ec1390ed0965c5002","t":1798541803617,"x":"WATER_BUCKET|Unendlicher Wassereimer|{}","s":"WATER_BUCKET|Unendlicher Wassereimer|*","p":60777.0,"a":1}
 {"u":"4d8bbaa72045dd56f0f884d414b2f5c5","t":1798541922166,"x":"WATER_BUCKET|Unendlicher Wassereimer|{}","s":"WATER_BUCKET|Unendlicher Wassereimer|*","p":173000.0,"a":1}
 {"u":"39e8c7ca8bd30d413e14a14706834ca7","t":1798542119157,"x":"IRON_CHESTPLATE|Eiskriegerbrustplatte|{minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=9}","s":"IRON_CHESTPLATE|Eiskriegerbrustplatte|*","p":350000.0,"a":1}
+{"u":"3424e931ebee841bb6f77285475b0031","t":1798542261759,"x":"TNT|Unendliches TNT|{minecraft:mending=1}","s":"TNT|Unendliches TNT|*","p":373000.0,"a":1}
+{"u":"c55424e4e9f17dd3c9a387bac8e94704","t":1798542292469,"x":"TNT|Unendliches TNT|{minecraft:mending=1}","s":"TNT|Unendliches TNT|*","p":373000.0,"a":1}
+{"u":"bf431127bffc8081740dabf8c217d27d","t":1798542368761,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":12500.0,"a":4}
+{"u":"dbd4c7922e76dde07c197c9137977e6f","t":1798542385500,"x":"NETHERITE_HOE|Yetihacke|{minecraft:efficiency=6, minecraft:mending=2, minecraft:unbreaking=4}","s":"NETHERITE_HOE|Yetihacke|*","p":60000.0,"a":1}
+{"u":"4564f5ab0666cebefe19561063661ba3","t":1798542419824,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":125000.0,"a":2}
+{"u":"254ceb9bb49e02c8585fd01b2b0972c6","t":1798542476625,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":35000.0,"a":1}
+{"u":"c4c7bac84dd72e3181a320c08eb7998c","t":1798542547771,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":60000.0,"a":1}
+{"u":"7ad69daf7fe4f5639852da3735c0b986","t":1798542629225,"x":"HOPPER|Filtertrichter|{}","s":"HOPPER|Filtertrichter|*","p":950000.0,"a":1}
+{"u":"948ea8d704140b9a398a91bd05d6c441","t":1798542773372,"x":"NETHERITE_AXE|Runenbrecher|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Runenbrecher|*","p":6000000.0,"a":1}
+{"u":"c318550c43273554b54cf629a1b62ad3","t":1798542859221,"x":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|{minecraft:aqua_affinity=1, minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=8, minecraft:respiration=5, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|*","p":1200000.0,"a":1}
+{"u":"d3ab4b6138cb0368329bf3bf795edd68","t":1798542928619,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":10000.0,"a":1}
+{"u":"64686d7b4911da2fde5518431a7c1f50","t":1798543198620,"x":"GOLDEN_HORSE_ARMOR|Christians Helm|{minecraft:fire_protection=5, minecraft:mending=1, minecraft:protection=10, minecraft:unbreaking=8}","s":"GOLDEN_HORSE_ARMOR|Christians Helm|*","p":104040.0,"a":1}
+{"u":"b86319a67d996bc96e330da01153d266","t":1798543198624,"x":"GOLDEN_HORSE_ARMOR|Gaming Monitor|{}","s":"GOLDEN_HORSE_ARMOR|Gaming Monitor|*","p":22190.0,"a":1}
+{"u":"ec3c87e5f83c79f1a609a5cf5309c19d","t":1798543213619,"x":"GOLDEN_HORSE_ARMOR|Gaming Stuhl|{}","s":"GOLDEN_HORSE_ARMOR|Gaming Stuhl|*","p":21133.0,"a":1}
+{"u":"a56e8ef8f35b3e41bcd18bbd3885eaf9","t":1798543287046,"x":"GOLDEN_HORSE_ARMOR|Megaperle|{}","s":"GOLDEN_HORSE_ARMOR|Megaperle|*","p":200000.0,"a":1}
+{"u":"c788ba45d036a7ad1a1f0d36e826f556","t":1798543345215,"x":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||{}","s":"NETHERITE_UPGRADE_SMITHING_TEMPLATE||*","p":15000.0,"a":1}
+{"u":"3e1a0a1766a7c5ce38fc654de2ad5697","t":1798543573621,"x":"PLAYER_HEAD|OPPhil|{}","s":"PLAYER_HEAD|OPPhil|*","p":10000.0,"a":1}
+{"u":"f27a032071242c94bdd123d59e67523c","t":1798543823728,"x":"NETHERITE_PICKAXE|II OPSUCHT Bannhammer II|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE|II OPSUCHT Bannhammer II|*","p":300000.0,"a":1}
