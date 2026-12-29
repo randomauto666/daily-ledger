@@ -27,3 +27,8 @@
 {"u":"3361a9b39ccfdc4e767a10cb05812049","t":1798516579207,"x":"SHEARS|Rankenschneider|{minecraft:efficiency=5, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"SHEARS|Rankenschneider|*","p":150000.0,"a":1}
 {"u":"ee026cda4da532740402ce07839dd5e7","t":1798516660683,"x":"BEDROCK|Bedrock|{}","s":"BEDROCK|Bedrock|*","p":10000.0,"a":10}
 {"u":"3fc7cdcb85e6476861aec731e8cb2ce8","t":1798516853388,"x":"BRUSH|OPSUCHT Gräber Pinsel|{minecraft:fortune=3, minecraft:unbreaking=3}","s":"BRUSH|OPSUCHT Gräber Pinsel|*","p":10000.0,"a":1}
+{"u":"b17baed4dbdb608d10e5058e397c477c","t":1798518306021,"x":"SHULKER_BOX|Allerlei|{}","s":"SHULKER_BOX|Allerlei|*","p":3000000.0,"a":1}
+{"u":"8a103f38b2c854f412b2949e8a84a956","t":1798518410218,"x":"GOLDEN_HORSE_ARMOR|Lebkuchenherz|{}","s":"GOLDEN_HORSE_ARMOR|Lebkuchenherz|*","p":600000.0,"a":1}
+{"u":"b6a8ee341ffe11084f964712e8171744","t":1798518515218,"x":"FISHING_ROD|Profi Angel v3|{minecraft:impaling=2, minecraft:luck_of_the_sea=6, minecraft:lure=6, minecraft:mending=3, minecraft:unbreaking=10}","s":"FISHING_ROD|Profi Angel v3|*","p":550001.0,"a":1}
+{"u":"0a3f1078ac66cdf16e22c0295529ee0b","t":1798519130217,"x":"MACE|ADMIN Banhammer|{minecraft:density=7, minecraft:looting=5, minecraft:mending=1, minecraft:unbreaking=6, minecraft:wind_burst=5}","s":"MACE|ADMIN Banhammer|*","p":850001.0,"a":1}
+{"u":"9025eb51a9fdfda563ad135987e56c75","t":1798519636705,"x":"BOW|Witherbogen|{minecraft:flame=1, minecraft:infinity=1, minecraft:mending=1, minecraft:power=5, minecraft:unbreaking=5}","s":"BOW|Witherbogen|*","p":175000.0,"a":1}
