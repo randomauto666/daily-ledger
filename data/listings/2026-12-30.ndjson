@@ -217,3 +217,33 @@
 {"u":"3220f97b4ef72ae2588583ccc5bd8642","t":1798624287661,"x":"SPLASH_POTION|x SPEED BOMBE x|{}","s":"SPLASH_POTION|x SPEED BOMBE x|*","p":15000.0}
 {"u":"b52903ab861bb6dac0081ab97d27f03b","t":1798624287661,"x":"IRON_LEGGINGS|Sculkhose|{minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=10}","s":"IRON_LEGGINGS|Sculkhose|*","p":350000.0}
 {"u":"06338f56ace5e19af07a8ab9ec4fcfb1","t":1798624287661,"x":"GOLDEN_HORSE_ARMOR|Sculkhelm|{minecraft:aqua_affinity=1, minecraft:mending=1, minecraft:protection=6, minecraft:respiration=3, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|Sculkhelm|*","p":200000.0}
+{"u":"feb2fc8e0db0f2aabbf8b98c581a8647","t":1798624893135,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":300000.0}
+{"u":"30f9358f36bcbcb279bbacf9ed6ac9e4","t":1798624893135,"x":"NETHERITE_HELMET|Poseidons Krone|{minecraft:aqua_affinity=1, minecraft:mending=1, minecraft:protection=5, minecraft:respiration=3, minecraft:unbreaking=4}","s":"NETHERITE_HELMET|Poseidons Krone|*","p":200000.0}
+{"u":"3899c0c931f63787ee932bf780337752","t":1798624893135,"x":"IRON_BARS|Will's Gefängnisgitter|{}","s":"IRON_BARS|Will's Gefängnisgitter|*","p":30000.0}
+{"u":"d6cf32e4282c6d57ffdfbbcb97d7a3b3","t":1798624893135,"x":"SPLASH_POTION|x SPEED BOMBE x|{}","s":"SPLASH_POTION|x SPEED BOMBE x|*","p":15000.0}
+{"u":"de5a043ac52c3b5f74579b443d430b63","t":1798624893135,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":300000.0}
+{"u":"de606e1c597a4d088c59625b6b1d27e5","t":1798624893135,"x":"LIGHT_BLUE_CANDLE||{}","s":"LIGHT_BLUE_CANDLE||*","p":500.0}
+{"u":"430d1a2d3e92870747615ec6acf13da9","t":1798625497377,"x":"NETHERITE_SWORD|Slowfallingzepter|{}","s":"NETHERITE_SWORD|Slowfallingzepter|*","p":180000.0}
+{"u":"02d26da14186cd7d6e29e6d740678ddc","t":1798625497377,"x":"ELYTRA||{}","s":"ELYTRA||*","p":100000.0}
+{"u":"eec7d8c47db8005d2fffa61924ee9496","t":1798625497377,"x":"GOLDEN_HORSE_ARMOR|Verschneite Teestube|{}","s":"GOLDEN_HORSE_ARMOR|Verschneite Teestube|*","p":750000.0}
+{"u":"9da63c36c835eaf0233a38fef247ee44","t":1798625497377,"x":"GOLDEN_HORSE_ARMOR|Verschneite Teestube|{}","s":"GOLDEN_HORSE_ARMOR|Verschneite Teestube|*","p":750000.0}
+{"u":"c326a63c8fbc44bac4c7173791ee699e","t":1798625497377,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":150000.0}
+{"u":"38b071df6a71e6e2e7615df3016f0184","t":1798625497377,"x":"GOLDEN_HORSE_ARMOR|Shard Magnet|{}","s":"GOLDEN_HORSE_ARMOR|Shard Magnet|*","p":1.3E7}
+{"u":"4c4e91fc245e0475c5dac4a896d2bbea","t":1798625497377,"x":"GOLDEN_HORSE_ARMOR|Verschneite Teestube|{}","s":"GOLDEN_HORSE_ARMOR|Verschneite Teestube|*","p":750000.0}
+{"u":"5839018611d2a66bafd2f3c977bfad97","t":1798625497377,"x":"NETHERITE_SWORD|Hades Seelensense|{minecraft:fire_aspect=6, minecraft:mending=2, minecraft:sharpness=7, minecraft:sweeping_edge=6, minecraft:unbreaking=6}","s":"NETHERITE_SWORD|Hades Seelensense|*","p":260000.0}
+{"u":"ca2ec2e88ef2c253bab8b0ca8e1186e3","t":1798625497377,"x":"GOLDEN_HORSE_ARMOR|Eingefrorener Schädel|{}","s":"GOLDEN_HORSE_ARMOR|Eingefrorener Schädel|*","p":650000.0}
+{"u":"7d01f8667d485aa4f191a0a0c6002647","t":1798625497377,"x":"YELLOW_SHULKER_BOX|Minenarbeiteranzug|{}","s":"YELLOW_SHULKER_BOX|Minenarbeiteranzug|*","p":4000000.0}
+{"u":"3bdf2edab538d15a885f765c146e0ee0","t":1798625497377,"x":"GOLDEN_HORSE_ARMOR|Geschenk|{}","s":"GOLDEN_HORSE_ARMOR|Geschenk|*","p":180000.0}
+{"u":"9cbc7d9086312fb8e26eb592387f6d61","t":1798625497377,"x":"PAPER|Jagender OPPhil 5/5★|{}","s":"PAPER|Jagender OPPhil 5/5★|*","p":9000000.0}
+{"u":"2a9764ce59c2968506f2f9df4866f23a","t":1798625497377,"x":"NETHERITE_SWORD|Hades Seelensense|{minecraft:fire_aspect=6, minecraft:mending=2, minecraft:sharpness=7, minecraft:sweeping_edge=6, minecraft:unbreaking=6}","s":"NETHERITE_SWORD|Hades Seelensense|*","p":260000.0}
+{"u":"0987c2249d25b5cdd2f778708acbbc2a","t":1798625497377,"x":"SHEARS|Heckenschere|{minecraft:mending=1, minecraft:unbreaking=8}","s":"SHEARS|Heckenschere|*","p":160000.0}
+{"u":"6edfc0153148b99b8c457135cd30a1c9","t":1798625497377,"x":"PAPER|✦ OP XMAS Promo ✦ 1/1★|{}","s":"PAPER|✦ OP XMAS Promo ✦ 1/1★|*","p":2000000.0}
+{"u":"06637deb854969625a154ca9bb4dc734","t":1798625497377,"x":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachtslichterbogen|*","p":500000.0}
+{"u":"1c261ad556023cc8fa89e03c5bd8a79d","t":1798626101648,"x":"SPYGLASS|Neujahrsfernrohr|{minecraft:luck_of_the_sea=3}","s":"SPYGLASS|Neujahrsfernrohr|*","p":45000.0}
+{"u":"2be62f3a129026b3e053bf2d23eb5a61","t":1798626101648,"x":"GOLDEN_HORSE_ARMOR|Plüsch Pilzkuh 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Pilzkuh 2/5★|*","p":230000.0}
+{"u":"03a8d351d1c2001d0899ea8dafd9e64c","t":1798626101648,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{minecraft:mending=1}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":50000.0}
+{"u":"7ee3f0e959ab11802d90b526c0458e4f","t":1798626101648,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{minecraft:mending=1}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":50000.0}
+{"u":"8c9ba8a2dbb11308a623a4ca20c38b87","t":1798626101648,"x":"GOLDEN_HORSE_ARMOR|Plüsch Tintenfisch 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Tintenfisch 1/5★|*","p":110000.0}
+{"u":"5d2d1379853e1e80e1f0cde7c1843b49","t":1798626101648,"x":"SHULKER_BOX||{}","s":"SHULKER_BOX||*","p":1450000.0}
+{"u":"a8813a573e682a8c0f0a40bdb078f89d","t":1798626101648,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{minecraft:mending=1}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":50000.0}
+{"u":"db277b4d5053d5b07074799b3975f86c","t":1798626101648,"x":"GOLDEN_HORSE_ARMOR|Plüsch Kupfergolem 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Kupfergolem 2/5★|*","p":110000.0}
