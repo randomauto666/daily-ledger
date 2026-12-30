@@ -33,3 +33,11 @@
 {"u":"96155e02bfdfd6f39e5e5ef0bc234947","t":1798616031300,"x":"NETHERITE_SWORD|Netherschwert|{minecraft:looting=4, minecraft:mending=2, minecraft:sharpness=6, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Netherschwert|*","p":30000.0,"a":1}
 {"u":"8e71a789d9f8c356cf1b49a3f220035b","t":1798616087233,"x":"NETHERITE_SWORD|Frostsense|{minecraft:knockback=5, minecraft:mending=1, minecraft:sharpness=8, minecraft:sweeping_edge=5, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Frostsense|*","p":500000.0,"a":1}
 {"u":"062ebeb40369c987ecdf293bbb8cf852","t":1798616637325,"x":"NETHERITE_SWORD||{minecraft:knockback=2, minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=4, minecraft:sweeping_edge=3, minecraft:unbreaking=3}","s":"NETHERITE_SWORD||*","p":100000.0,"a":1}
+{"u":"7f11ef0b32a8331963a0239444ba9ab7","t":1798617212393,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{minecraft:mending=1}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":50000.0,"a":1}
+{"u":"4fbe977b33e104e78228c0e61d55e73d","t":1798617305472,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":450000.0,"a":1}
+{"u":"15db9b3d2824c8ba4a25f8c9707d4f3a","t":1798617351180,"x":"NETHERITE_SWORD|Nachtkatana|{minecraft:mending=2, minecraft:sharpness=5, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Nachtkatana|*","p":600000.0,"a":1}
+{"u":"a3494dcd1d095905a2b870c9399acae4","t":1798617397517,"x":"NETHERITE_CHESTPLATE|Normale ★ Brust|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_CHESTPLATE|Normale ★ Brust|*","p":45555.0,"a":1}
+{"u":"e3897b07a9299fa69797e99c534732c6","t":1798618071113,"x":"SPYGLASS|Neujahrsfernrohr|{minecraft:luck_of_the_sea=3}","s":"SPYGLASS|Neujahrsfernrohr|*","p":45000.0,"a":1}
+{"u":"80bc0a8868829977da655122e7fec6bc","t":1798618163675,"x":"DEEPSLATE_DIAMOND_ORE||{}","s":"DEEPSLATE_DIAMOND_ORE||*","p":328.13,"a":64}
+{"u":"eed2d0cc68106a8caf3789df4b173b32","t":1798618176295,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":208083.0,"a":1}
+{"u":"8f037fed1023892caed3aa1e1bd3687f","t":1798618615618,"x":"PINK_CANDLE|EinfachEmmys Adventskerze|{}","s":"PINK_CANDLE|EinfachEmmys Adventskerze|*","p":30000.0,"a":1}
