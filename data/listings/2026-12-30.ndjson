@@ -173,3 +173,21 @@
 {"u":"58fe3ef1845115f4cfebabb28842c0d3","t":1798620656834,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":250000.0}
 {"u":"f1ceda718e9936b3ba571dc97826688d","t":1798620656834,"x":"COOKIE|Geburtstagskekse|{}","s":"COOKIE|Geburtstagskekse|*","p":390.63}
 {"u":"a311ca695b3c6e8a6a11f91719245172","t":1798620656834,"x":"GOLDEN_HORSE_ARMOR|Eulenflügel|{}","s":"GOLDEN_HORSE_ARMOR|Eulenflügel|*","p":125000.0}
+{"u":"e5b7ae5089d5d50410f60e89c58b3efe","t":1798621262961,"x":"IRON_BOOTS|Minerstiefel|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=7}","s":"IRON_BOOTS|Minerstiefel|*","p":1240000.0}
+{"u":"9172bcb7174aead3c42c395884ed30ee","t":1798621262961,"x":"SHEARS|Barrierschere|{}","s":"SHEARS|Barrierschere|*","p":150000.0}
+{"u":"dfbea0027ea4eb19b0b234e4b137b4e6","t":1798621262961,"x":"GOLDEN_HORSE_ARMOR|Witherhelm|{minecraft:mending=2, minecraft:protection=5, minecraft:respiration=4, minecraft:thorns=5, minecraft:unbreaking=4}","s":"GOLDEN_HORSE_ARMOR|Witherhelm|*","p":245000.0}
+{"u":"b25f3d1e775d900f576800c5887438e7","t":1798621262961,"x":"GOLDEN_HORSE_ARMOR|Fischernetz|{}","s":"GOLDEN_HORSE_ARMOR|Fischernetz|*","p":1300000.0}
+{"u":"e6154e33816254979b4a84efdffa2405","t":1798621262961,"x":"DIAMOND_PICKAXE|OliSchus Modpicke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"DIAMOND_PICKAXE|OliSchus Modpicke|*","p":2000000.0}
+{"u":"d48eea291f239b3fb20d73083ed0e29b","t":1798621262961,"x":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|{}","s":"GOLDEN_HORSE_ARMOR|Automatischer Komprimierer|*","p":1450000.0}
+{"u":"afacefa239e771a88f917e6ea6e44d66","t":1798621262961,"x":"NETHERITE_SHOVEL|Shard Tunnelgräber Schaufel|{minecraft:efficiency=8, minecraft:unbreaking=50}","s":"NETHERITE_SHOVEL|Shard Tunnelgräber Schaufel|*","p":1100000.0}
+{"u":"a9d710c7cceb9fc73877bb725d5e71dc","t":1798621867332,"x":"MACE|Hephaistos Schmiedehammer|{minecraft:breach=4, minecraft:density=5, minecraft:fire_aspect=2, minecraft:mending=2, minecraft:unbreaking=4}","s":"MACE|Hephaistos Schmiedehammer|*","p":175000.0}
+{"u":"b8b24fca12e6139e84e8f3176bb728f6","t":1798621867332,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{minecraft:mending=1}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":150000.0}
+{"u":"6afcc230614bf06e2bb1615c6cdaa1d5","t":1798621867332,"x":"GOLDEN_HORSE_ARMOR|OPSUCHT Weihnachtsbaum|{}","s":"GOLDEN_HORSE_ARMOR|OPSUCHT Weihnachtsbaum|*","p":775000.0}
+{"u":"7f16bb7cb6d8060836a8707d8899a412","t":1798622471737,"x":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|*","p":450000.0}
+{"u":"b7195b6a55b8415b145abd9f33ba9848","t":1798622471737,"x":"SNOWBALL||{}","s":"SNOWBALL||*","p":62.5}
+{"u":"c61dd3d27c5697a2e3e7314c5a9fa604","t":1798622471737,"x":"REINFORCED_DEEPSLATE||{}","s":"REINFORCED_DEEPSLATE||*","p":2000.0}
+{"u":"d8a360fe7def9ecc4054256c38b078d5","t":1798622471737,"x":"NETHERITE_AXE|Runenbrecher|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Runenbrecher|*","p":6000000.0}
+{"u":"5a58df6165db90ae1585e2df9aadc95f","t":1798622471737,"x":"TOTEM_OF_UNDYING|Multitotem|{}","s":"TOTEM_OF_UNDYING|Multitotem|*","p":500000.0}
+{"u":"bf9942ddcb75006a58820e0b711825ca","t":1798622471737,"x":"GOLDEN_HORSE_ARMOR|Eiskriegerhelm|{minecraft:mending=1, minecraft:protection=8, minecraft:respiration=4, minecraft:unbreaking=9}","s":"GOLDEN_HORSE_ARMOR|Eiskriegerhelm|*","p":650000.0}
+{"u":"1d5bb5bf5b8e23e4ecc82e28520ca10a","t":1798622471737,"x":"TOTEM_OF_UNDYING|Multitotem|{}","s":"TOTEM_OF_UNDYING|Multitotem|*","p":550000.0}
+{"u":"64f8e95f19dc2e7e819a80d8f5638928","t":1798622471737,"x":"IRON_BOOTS|Eiskriegerschuhe|{minecraft:feather_falling=4, minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=9}","s":"IRON_BOOTS|Eiskriegerschuhe|*","p":600000.0}
