@@ -610,3 +610,20 @@
 {"u":"0f8a9b8948c0a74d50ac94be1f825bfb","t":1798746006767,"x":"GOLDEN_HORSE_ARMOR|Radiergummi|{}","s":"GOLDEN_HORSE_ARMOR|Radiergummi|*","p":100001.0,"a":1}
 {"u":"2d46d8dce6f02dcfb0d56de7a523226a","t":1798746191678,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":250000.0,"a":1}
 {"u":"b6a59f188b98070c88e07816422c60ee","t":1798746201764,"x":"TOTEM_OF_UNDYING|Schmelztalisman|{}","s":"TOTEM_OF_UNDYING|Schmelztalisman|*","p":306000.0,"a":1}
+{"u":"0a2e30b7e146587ffe603a5c3bb83925","t":1798746246764,"x":"GOLDEN_HORSE_ARMOR|Megaperle|{}","s":"GOLDEN_HORSE_ARMOR|Megaperle|*","p":60780.0,"a":1}
+{"u":"9d7146f9c7c8f67ead7aaa8f25a53dd5","t":1798746263632,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":250000.0,"a":1}
+{"u":"a8ad7d1e10feb8392d9cd394c8c4c251","t":1798746327433,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":240000.0,"a":1}
+{"u":"726b2e767fc789f03c942d00275f8417","t":1798746394963,"x":"BEACON|Shard Leuchtfeuer|{}","s":"BEACON|Shard Leuchtfeuer|*","p":280000.0,"a":1}
+{"u":"5ac838cd2a19f69844855311d7d00f6f","t":1798746404541,"x":"BEACON|Shard Leuchtfeuer|{}","s":"BEACON|Shard Leuchtfeuer|*","p":280000.0,"a":1}
+{"u":"9060224b26e80863e224390c445d75fb","t":1798746437747,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":250000.0,"a":1}
+{"u":"fb079726b3089f1fe663678a7f0f29ec","t":1798746576764,"x":"PAPER|Entity Erweiterung|{}","s":"PAPER|Entity Erweiterung|*","p":520200.0,"a":1}
+{"u":"7dab5f7999174d0e85cd68804c50a4db","t":1798746636764,"x":"LEATHER_CHESTPLATE|Blumenbrustplatte|{minecraft:mending=1, minecraft:protection=4, minecraft:unbreaking=3}","s":"LEATHER_CHESTPLATE|Blumenbrustplatte|*","p":250.0,"a":1}
+{"u":"3eb9cb3fca38fd512bda3cc526fcc4fe","t":1798746775404,"x":"NETHERITE_PICKAXE||{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE||*","p":100000.0,"a":1}
+{"u":"ea84863b1a7f3b4630cd3f97be4fee8d","t":1798746846043,"x":"GOLDEN_HORSE_ARMOR|Jahreskugel 2026|{}","s":"GOLDEN_HORSE_ARMOR|Jahreskugel 2026|*","p":100000.0,"a":1}
+{"u":"a8a35769a501cee9c1e0ab9a948fd8d3","t":1798746897736,"x":"ELYTRA||{}","s":"ELYTRA||*","p":65000.0,"a":1}
+{"u":"db6ace10c5ff4805217dae3bb3522f07","t":1798746929521,"x":"BUNDLE|11 Karten Mix|{}","s":"BUNDLE|11 Karten Mix|*","p":40000.0,"a":1}
+{"u":"41a9b4beda89355d085f6ef7371f2cd3","t":1798746986473,"x":"GOLDEN_HORSE_ARMOR|Plüsch Papagei 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Papagei 1/5★|*","p":86250.0,"a":1}
+{"u":"865c9a16e346a38a8fdc5318cc79bf00","t":1798747071765,"x":"GOLDEN_HORSE_ARMOR|Plüsch Schleim 4/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Schleim 4/5★|*","p":1250001.0,"a":1}
+{"u":"c862a432e9f25a5c26839e9f717de6d0","t":1798747086765,"x":"PAPER|Steve Collectible 1/5★|{}","s":"PAPER|Steve Collectible 1/5★|*","p":1.0,"a":1}
+{"u":"1cfb600e1f3178a0c3887e5db8f34105","t":1798747204763,"x":"NETHERITE_SWORD|Skelettschwert|{minecraft:looting=3, minecraft:mending=1, minecraft:sharpness=6, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Skelettschwert|*","p":300000.0,"a":1}
+{"u":"00d2f2811efb6204df962814f8bf2d4b","t":1798747408850,"x":"IRON_CHESTPLATE|EXO-Harnisch|{minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=8, minecraft:unbreaking=10}","s":"IRON_CHESTPLATE|EXO-Harnisch|*","p":1.5999E7,"a":1}
