@@ -669,3 +669,32 @@
 {"u":"5b62a22e6078a246d153b4a12320e704","t":1798753011764,"x":"NETHERITE_SWORD|Heilungszepter|{minecraft:fire_aspect=2, minecraft:mending=1, minecraft:sharpness=5}","s":"NETHERITE_SWORD|Heilungszepter|*","p":102114.0,"a":1}
 {"u":"810234b028426ef9c3415e4c95b81a01","t":1798753333342,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":30000.0,"a":2}
 {"u":"4d02899f066915bbd6ff60810f56f0f9","t":1798753395686,"x":"NETHERITE_BOOTS|Schleimschuhe|{minecraft:feather_falling=2, minecraft:protection=9, minecraft:unbreaking=9}","s":"NETHERITE_BOOTS|Schleimschuhe|*","p":495000.0,"a":1}
+{"u":"7e271a75204e18dd676847408e55127e","t":1798753508757,"x":"SHEARS|Heckenschere|{minecraft:mending=1, minecraft:unbreaking=8}","s":"SHEARS|Heckenschere|*","p":250000.0,"a":1}
+{"u":"0a2a0111cdd5bbce113d874926ee0628","t":1798753585179,"x":"GOLDEN_HORSE_ARMOR|x Emmy´s Flügel x|{minecraft:fire_protection=5, minecraft:mending=1, minecraft:thorns=4, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|x Emmy´s Flügel x|*","p":800000.0,"a":1}
+{"u":"dfe717e42d196863535a7199ac082c28","t":1798753751167,"x":"NETHERITE_AXE|XMAS Axtfragment|{}","s":"NETHERITE_AXE|XMAS Axtfragment|*","p":1.65E8,"a":1}
+{"u":"1810830a1697019d12a2d5b0cdce2984","t":1798753823443,"x":"ELYTRA|Shard Elytra|{minecraft:infinity=1, minecraft:mending=1, minecraft:protection=4, minecraft:unbreaking=5}","s":"ELYTRA|Shard Elytra|*","p":60000.0,"a":1}
+{"u":"bc14ab5c3761f4d588bee6346efa9413","t":1798753911767,"x":"WHITE_SHULKER_BOX|Advent Bundle|{}","s":"WHITE_SHULKER_BOX|Advent Bundle|*","p":600000.0,"a":1}
+{"u":"601ca3e8337461b6fb9e46bb7b4eb43d","t":1798754046763,"x":"DIAMOND_BOOTS|OPSUCHT XMAS Schuhe|{minecraft:mending=1, minecraft:protection=4, minecraft:unbreaking=3}","s":"DIAMOND_BOOTS|OPSUCHT XMAS Schuhe|*","p":5100.0,"a":1}
+{"u":"44dbd275f840f7532131893633497e06","t":1798754061983,"x":"NETHERITE_CHESTPLATE|Normale ★ Brust|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_CHESTPLATE|Normale ★ Brust|*","p":30000.0,"a":1}
+{"u":"27cde1bcc2a96aa7ba4050ac5382fd7f","t":1798754114737,"x":"ELYTRA||{}","s":"ELYTRA||*","p":55000.0,"a":1}
+{"u":"819344a14a680e58c2b9e78664f1d597","t":1798754151761,"x":"GOLDEN_HORSE_ARMOR|Jahreskugel 2026|{}","s":"GOLDEN_HORSE_ARMOR|Jahreskugel 2026|*","p":1000001.0,"a":1}
+{"u":"456c7102dae050e0b8bf994b3aa0e602","t":1798754209038,"x":"LANTERN|Schneelicht|{minecraft:flame=1}","s":"LANTERN|Schneelicht|*","p":35000.0,"a":1}
+{"u":"4f7fc1499e916d5d2e8ce0d80a8673a5","t":1798754338278,"x":"APPLE|Zwergenpilz|{}","s":"APPLE|Zwergenpilz|*","p":1.0,"a":1}
+{"u":"a0b131d7492415877da63b594999d9e4","t":1798754426938,"x":"GOLDEN_HORSE_ARMOR|Eiskrone|{}","s":"GOLDEN_HORSE_ARMOR|Eiskrone|*","p":4172000.0,"a":1}
+{"u":"eafb9e30fc15650a668cbfa22a97c113","t":1798754438441,"x":"GOLDEN_HORSE_ARMOR|OP2-D2|{}","s":"GOLDEN_HORSE_ARMOR|OP2-D2|*","p":256000.0,"a":1}
+{"u":"72d59132eb55c16034a6430024b5bbf9","t":1798754585280,"x":"DIAMOND_SHOVEL|OPSUCHT XMAS Schaufel|{minecraft:efficiency=4, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_SHOVEL|OPSUCHT XMAS Schaufel|*","p":25000.0,"a":1}
+{"u":"129f53a84f1fcae038b433775eee9fe5","t":1798754651914,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":575000.0,"a":1}
+{"u":"614fbb30843da729238295c2d759b136","t":1798754676764,"x":"IRON_CHESTPLATE|Frostbrustplatte|{minecraft:mending=1, minecraft:unbreaking=6}","s":"IRON_CHESTPLATE|Frostbrustplatte|*","p":19845.0,"a":1}
+{"u":"1cb7f5631288095454468bc4828eeb2d","t":1798754676771,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":150000.0,"a":1}
+{"u":"373cfefb49b044801601a0c8c1d22cd5","t":1798754676779,"x":"GRAY_BUNDLE|Boosterpack Bundle|{}","s":"GRAY_BUNDLE|Boosterpack Bundle|*","p":500001.0,"a":1}
+{"u":"570263b8581903973b52eb7920710400","t":1798754862351,"x":"IRON_CHESTPLATE|Drachenbrustplatte|{minecraft:fire_protection=6, minecraft:mending=2, minecraft:protection=6, minecraft:unbreaking=5}","s":"IRON_CHESTPLATE|Drachenbrustplatte|*","p":1800000.0,"a":1}
+{"u":"9e3f4d2244938ec3940b574f12a99c75","t":1798755002926,"x":"IRON_CHESTPLATE|Nussknackerbrustplatte|{minecraft:blast_protection=8, minecraft:mending=2, minecraft:protection=10, minecraft:unbreaking=10}","s":"IRON_CHESTPLATE|Nussknackerbrustplatte|*","p":1800000.0,"a":1}
+{"u":"e34bf5ef09f522542e16c64104a4ed43","t":1798755045535,"x":"NETHERITE_SWORD|Aquaspeer|{minecraft:mending=1, minecraft:sharpness=6, minecraft:sweeping_edge=4, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Aquaspeer|*","p":1300000.0,"a":1}
+{"u":"c9166c0aad38d232037c1e063f509c0d","t":1798755052131,"x":"NETHERITE_SWORD|Nussknackerschwert|{minecraft:mending=1, minecraft:sharpness=8, minecraft:unbreaking=7}","s":"NETHERITE_SWORD|Nussknackerschwert|*","p":4000000.0,"a":1}
+{"u":"8d396194f542eef86b0056d69f7eff95","t":1798755060811,"x":"DIAMOND_PICKAXE|OliSchus Modpicke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"DIAMOND_PICKAXE|OliSchus Modpicke|*","p":1850000.0,"a":1}
+{"u":"6cd4a923927951b2a75232c6ca14984f","t":1798755116281,"x":"IRON_LEGGINGS|H4CKER.exe|{minecraft:aqua_affinity=5, minecraft:mending=1, minecraft:protection=22, minecraft:unbreaking=2}","s":"IRON_LEGGINGS|H4CKER.exe|*","p":800000.0,"a":1}
+{"u":"e4249eb24107e43b1d7c9e5c7667db91","t":1798755137826,"x":"GOLDEN_HORSE_ARMOR|Gaming Stuhl|{}","s":"GOLDEN_HORSE_ARMOR|Gaming Stuhl|*","p":80000.0,"a":1}
+{"u":"176fe3fc7c34d7f5019c40391dee4c34","t":1798755142691,"x":"NETHERITE_HOE|Nussknackerhacke|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=7}","s":"NETHERITE_HOE|Nussknackerhacke|*","p":600000.0,"a":1}
+{"u":"cf64e7e08420ed3d77de8518aa675f7c","t":1798755202970,"x":"BOW|Nussknackerbogen|{minecraft:infinity=1, minecraft:mending=2, minecraft:power=6, minecraft:unbreaking=7}","s":"BOW|Nussknackerbogen|*","p":990000.0,"a":1}
+{"u":"f22d59c3291d3f923671fb5c623264b0","t":1798755219017,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"b74f08135d3007a7cd18e75c6831e0bd","t":1798755310988,"x":"GOLDEN_HORSE_ARMOR|Couch|{}","s":"GOLDEN_HORSE_ARMOR|Couch|*","p":100000.0,"a":1}
