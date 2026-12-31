@@ -698,3 +698,31 @@
 {"u":"cf64e7e08420ed3d77de8518aa675f7c","t":1798755202970,"x":"BOW|Nussknackerbogen|{minecraft:infinity=1, minecraft:mending=2, minecraft:power=6, minecraft:unbreaking=7}","s":"BOW|Nussknackerbogen|*","p":990000.0,"a":1}
 {"u":"f22d59c3291d3f923671fb5c623264b0","t":1798755219017,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
 {"u":"b74f08135d3007a7cd18e75c6831e0bd","t":1798755310988,"x":"GOLDEN_HORSE_ARMOR|Couch|{}","s":"GOLDEN_HORSE_ARMOR|Couch|*","p":100000.0,"a":1}
+{"u":"45175199fcf6844fb284d50ae631d2f6","t":1798755406751,"x":"IRON_BOOTS|Sculk-Schleicherstiefel|{minecraft:feather_falling=5, minecraft:mending=2, minecraft:protection=6, minecraft:unbreaking=5}","s":"IRON_BOOTS|Sculk-Schleicherstiefel|*","p":175000.0,"a":1}
+{"u":"eb7737aa11bb215978190d5e1b19818b","t":1798755461391,"x":"GOLDEN_HORSE_ARMOR|Couchecke|{}","s":"GOLDEN_HORSE_ARMOR|Couchecke|*","p":100000.0,"a":1}
+{"u":"a251cb51d3ed55c9ffe1a5245441cfd7","t":1798755553036,"x":"DIAMOND_PICKAXE|OPSUCHT XMAS Spitzhacke|{minecraft:efficiency=4, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|OPSUCHT XMAS Spitzhacke|*","p":50000.0,"a":1}
+{"u":"672dbddcc48850985c88cfcb0ac4ba0e","t":1798755560688,"x":"GOLDEN_HORSE_ARMOR|Couchecke|{}","s":"GOLDEN_HORSE_ARMOR|Couchecke|*","p":100000.0,"a":1}
+{"u":"20d32401ed984111094cddc7b68136dd","t":1798755686037,"x":"GOLDEN_HORSE_ARMOR|Holzstuhl|{}","s":"GOLDEN_HORSE_ARMOR|Holzstuhl|*","p":100000.0,"a":1}
+{"u":"f575752040df61761fd68ec2ea94366e","t":1798755709326,"x":"NETHERITE_PICKAXE||{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE||*","p":100000.0,"a":1}
+{"u":"6f3dd395dd587519fe6461f0173f211b","t":1798755726763,"x":"SNOWBALL|Wintergruß|{minecraft:loyalty=3}","s":"SNOWBALL|Wintergruß|*","p":1062.0,"a":1}
+{"u":"4e43f38c9927c7237c2bed9f3aa68cc3","t":1798755741764,"x":"BLUE_ICE|Ewiges Eis|{minecraft:mending=1}","s":"BLUE_ICE|Ewiges Eis|*","p":50000.0,"a":1}
+{"u":"c1a5508d781b6fe6c52a061506cc825e","t":1798755771764,"x":"CAMPFIRE|Winterfeuer|{minecraft:unbreaking=3}","s":"CAMPFIRE|Winterfeuer|*","p":30000.0,"a":1}
+{"u":"872a15e98ff247e4127439fd767f07ea","t":1798755916710,"x":"GOLDEN_HORSE_ARMOR|🍂 Frühlingsschwingen 🍂|{}","s":"GOLDEN_HORSE_ARMOR|🍂 Frühlingsschwingen 🍂|*","p":1400000.0,"a":1}
+{"u":"53806a0c33d643f6e8f345b4ed4f461e","t":1798756026763,"x":"FIREWORK_ROCKET||{}","s":"FIREWORK_ROCKET||*","p":3.28,"a":32}
+{"u":"d5becd84e06cdb3f38652feafcd633ae","t":1798756041764,"x":"FIREWORK_ROCKET||{}","s":"FIREWORK_ROCKET||*","p":3.33,"a":30}
+{"u":"fd0f2564354342c4d962b46dfbb7128b","t":1798756086763,"x":"FIREWORK_ROCKET||{}","s":"FIREWORK_ROCKET||*","p":3.28,"a":32}
+{"u":"cec422f7a31bdd92887684156de97c2e","t":1798756094343,"x":"IRON_BOOTS|EXO-Stiefel|{minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:frost_walker=5, minecraft:mending=2, minecraft:protection=8, minecraft:unbreaking=10}","s":"IRON_BOOTS|EXO-Stiefel|*","p":3100000.0,"a":1}
+{"u":"d61a36ff85de6c0b72fba4b6b732f962","t":1798756101765,"x":"FIREWORK_ROCKET||{}","s":"FIREWORK_ROCKET||*","p":3.33,"a":30}
+{"u":"4c79a8d84f333811590ac331a6d183e2","t":1798756147145,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"dc9a13a595ae4fc82954c7fe68c6acaf","t":1798756282891,"x":"BEACON||{}","s":"BEACON||*","p":181250.0,"a":8}
+{"u":"71301e7854120ebeafba2b352c603dd5","t":1798756329379,"x":"NETHERITE_AXE|Berserkeraxt|{minecraft:efficiency=5, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Berserkeraxt|*","p":300000.0,"a":1}
+{"u":"6c19bc5c207207a5f0bacba683a5d996","t":1798756371764,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":73500.0,"a":1}
+{"u":"a24b4a5be75b5b78f3c6688840528a99","t":1798756386764,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":73500.0,"a":1}
+{"u":"f9ac52af2736d36795317f4071f7473c","t":1798756419043,"x":"PAPER|Wichtel Businezz 4/5★|{}","s":"PAPER|Wichtel Businezz 4/5★|*","p":900000.0,"a":1}
+{"u":"99f96fefcffe5662e7c8c00f2356d5bc","t":1798756429206,"x":"NETHERITE_HOE|Krabbenhacke|{minecraft:efficiency=6, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_HOE|Krabbenhacke|*","p":56000.0,"a":1}
+{"u":"ae4a941b012194a76d3e12aa25531f07","t":1798756457980,"x":"PAPER|Weihnachtlicher Marcel 5/5★|{}","s":"PAPER|Weihnachtlicher Marcel 5/5★|*","p":8000000.0,"a":1}
+{"u":"52b653e0cf84ef9b0bf5c6e64dbe4803","t":1798756533831,"x":"CROSSBOW|Drachenarmbrust|{minecraft:mending=1, minecraft:multishot=1, minecraft:quick_charge=4, minecraft:unbreaking=5}","s":"CROSSBOW|Drachenarmbrust|*","p":91000.0,"a":1}
+{"u":"77f081cd8f164001eff450b3c80059a7","t":1798756577578,"x":"IRON_BOOTS|Krabbenschuhe|{minecraft:feather_falling=4, minecraft:mending=2, minecraft:protection=7, minecraft:unbreaking=7}","s":"IRON_BOOTS|Krabbenschuhe|*","p":49000.0,"a":1}
+{"u":"29f4554eb436abeefc505ed8e4b888de","t":1798756806763,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":5000.0,"a":20}
+{"u":"04bc9f3c757d0b4cf42723f4a95161a5","t":1798756851763,"x":"TRIDENT||{minecraft:impaling=5, minecraft:knockback=2, minecraft:mending=1, minecraft:riptide=3, minecraft:sharpness=5, minecraft:unbreaking=3}","s":"TRIDENT||*","p":91350.0,"a":1}
+{"u":"6dad0caa2a4eb5bd06a00362cdf76071","t":1798757135476,"x":"DIAMOND_PICKAXE|OPSUCHT Miner OP-Spitzhacke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:unbreaking=8}","s":"DIAMOND_PICKAXE|OPSUCHT Miner OP-Spitzhacke|*","p":1500000.0,"a":1}
