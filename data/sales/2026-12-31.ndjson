@@ -109,3 +109,7 @@
 {"u":"9cb7f9c5f579a2680d06ea7676134461","t":1798688489995,"x":"IRON_CHESTPLATE|EXO-Harnisch|{minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=8, minecraft:unbreaking=10}","s":"IRON_CHESTPLATE|EXO-Harnisch|*","p":1.0000001E7,"a":1}
 {"u":"703726e98c362f3631a2e18c54523f71","t":1798688513074,"x":"GOLDEN_HORSE_ARMOR|Weihnachts Emmy|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachts Emmy|*","p":320000.0,"a":1}
 {"u":"e2d0dd4569ce52df6e7dfd97724a6c55","t":1798688579993,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":10001.0,"a":1}
+{"u":"d522e9d463cb55437fc2bf54855d39a1","t":1798689239996,"x":"NETHERITE_SHOVEL|Frostschaufel|{minecraft:efficiency=5, minecraft:fortune=4, minecraft:mending=1, minecraft:unbreaking=6}","s":"NETHERITE_SHOVEL|Frostschaufel|*","p":204002.0,"a":1}
+{"u":"9b2db096db7bf2fdb83827028005af18","t":1798689247683,"x":"NETHERITE_SWORD|Nussknackerschwert|{minecraft:mending=1, minecraft:sharpness=8, minecraft:unbreaking=7}","s":"NETHERITE_SWORD|Nussknackerschwert|*","p":2500000.0,"a":1}
+{"u":"febd001de01c5061a33e615b45b964d0","t":1798689264393,"x":"NETHERITE_AXE|Nussknackeraxt|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=7}","s":"NETHERITE_AXE|Nussknackeraxt|*","p":7000000.0,"a":1}
+{"u":"7aaa42c2234dc50bd6ac645e74d12261","t":1798689336489,"x":"ELYTRA|Handelsflügel|{minecraft:mending=1, minecraft:protection=5, minecraft:unbreaking=5}","s":"ELYTRA|Handelsflügel|*","p":650000.0,"a":1}
