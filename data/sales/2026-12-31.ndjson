@@ -147,3 +147,31 @@
 {"u":"30f9358f36bcbcb279bbacf9ed6ac9e4","t":1798717437189,"x":"NETHERITE_HELMET|Poseidons Krone|{minecraft:aqua_affinity=1, minecraft:mending=1, minecraft:protection=5, minecraft:respiration=3, minecraft:unbreaking=4}","s":"NETHERITE_HELMET|Poseidons Krone|*","p":200000.0,"a":1}
 {"u":"36a5e477e35e7f3140ddf6551c7088e5","t":1798717448623,"x":"ENCHANTED_BOOK||{}","s":"ENCHANTED_BOOK||*","p":1.0,"a":1}
 {"u":"c021092a4e8d14bf36094dfa7a630252","t":1798717506797,"x":"FIREWORK_ROCKET|Silvesterrakete|{minecraft:infinity=1}","s":"FIREWORK_ROCKET|Silvesterrakete|*","p":100000.0,"a":1}
+{"u":"1224cbee66f6309d3ccc45acf2d85ec5","t":1798717731788,"x":"GOLDEN_HORSE_ARMOR|Collectible Drop|{}","s":"GOLDEN_HORSE_ARMOR|Collectible Drop|*","p":400000.0,"a":1}
+{"u":"3c71a4bd047e942fba1bb7a7da1d6a44","t":1798717731797,"x":"MACE||{minecraft:density=5, minecraft:fire_aspect=2, minecraft:mending=1, minecraft:unbreaking=3}","s":"MACE||*","p":120360.0,"a":1}
+{"u":"ecca5a8c5757c7414fd15eccac6d713b","t":1798717949286,"x":"NETHERITE_SHOVEL|Frostschaufel|{minecraft:efficiency=5, minecraft:fortune=4, minecraft:mending=1, minecraft:unbreaking=6}","s":"NETHERITE_SHOVEL|Frostschaufel|*","p":80000.0,"a":1}
+{"u":"e29e0610015cd60457d5fa0e9117111e","t":1798718030016,"x":"PAPER|Neujahrs Gruß|{}","s":"PAPER|Neujahrs Gruß|*","p":100000.0,"a":1}
+{"u":"73a90ecf7a7ed3b33028e29a70342ba6","t":1798718129393,"x":"IRON_CHESTPLATE|Nussknackerbrustplatte|{minecraft:blast_protection=8, minecraft:mending=2, minecraft:protection=10, minecraft:unbreaking=10}","s":"IRON_CHESTPLATE|Nussknackerbrustplatte|*","p":2400000.0,"a":1}
+{"u":"d5033a3d06dd8f7d9db3587cc0016352","t":1798718178699,"x":"SHEARS|Apfelschere|{minecraft:fortune=1}","s":"SHEARS|Apfelschere|*","p":480000.0,"a":1}
+{"u":"bc476d44596de88026b232926002ded4","t":1798718196547,"x":"NETHERITE_PICKAXE|OliSchus Modpicke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_PICKAXE|OliSchus Modpicke|*","p":1699999.0,"a":1}
+{"u":"2675bd8aafaca05ec935031dc6464e9f","t":1798718356455,"x":"FIREWORK_ROCKET|Silvesterrakete|{minecraft:infinity=1}","s":"FIREWORK_ROCKET|Silvesterrakete|*","p":200000.0,"a":1}
+{"u":"f51c4977890536515981a84a17e0b8b1","t":1798718556347,"x":"NETHERITE_SWORD|Infinity Drachenklinge|{minecraft:fire_aspect=3, minecraft:looting=5, minecraft:sharpness=7, minecraft:sweeping_edge=4}","s":"NETHERITE_SWORD|Infinity Drachenklinge|*","p":2.2E7,"a":1}
+{"u":"fac7938c12e7f9090a1c225c34f35982","t":1798718630295,"x":"NETHERITE_SWORD|Dämonischer Dolch|{minecraft:fire_aspect=10, minecraft:knockback=10, minecraft:mending=1, minecraft:sharpness=8, minecraft:smite=10, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Dämonischer Dolch|*","p":4.9999E7,"a":1}
+{"u":"fb873582150a241d997f1b567c219516","t":1798718691790,"x":"SPYGLASS|Neujahrsfernrohr|{minecraft:luck_of_the_sea=3}","s":"SPYGLASS|Neujahrsfernrohr|*","p":15000.0,"a":1}
+{"u":"85ed0df5910cc403d9166ecaa09046a6","t":1798718706788,"x":"NETHERITE_SWORD|Hades Seelensense|{minecraft:fire_aspect=6, minecraft:mending=2, minecraft:sharpness=7, minecraft:sweeping_edge=6, minecraft:unbreaking=6}","s":"NETHERITE_SWORD|Hades Seelensense|*","p":200000.0,"a":1}
+{"u":"c2fddfb4db6e5d5208a77817f41744b2","t":1798718731353,"x":"ENDER_PEARL|Unendliche Enderperle|{minecraft:infinity=1}","s":"ENDER_PEARL|Unendliche Enderperle|*","p":400000.0,"a":1}
+{"u":"56692e481f3c85b802cc73f29e7ffdfc","t":1798718738842,"x":"DIAMOND_AXE|OPBirthAXT #8|{minecraft:efficiency=18, minecraft:fortune=4, minecraft:mending=2, minecraft:sharpness=8, minecraft:unbreaking=12}","s":"DIAMOND_AXE|OPBirthAXT #8|*","p":4000000.0,"a":1}
+{"u":"45cd6161e04cbf3babcaf8e7aee3280c","t":1798718783017,"x":"GOLDEN_HORSE_ARMOR|Item Vitrine|{}","s":"GOLDEN_HORSE_ARMOR|Item Vitrine|*","p":400000.0,"a":1}
+{"u":"c0534572180330aba1a513b67731ddfb","t":1798718829755,"x":"GOLDEN_HORSE_ARMOR|Feuer Flügel|{}","s":"GOLDEN_HORSE_ARMOR|Feuer Flügel|*","p":665000.0,"a":1}
+{"u":"a1ee29861da773e5c4e209ae695343e1","t":1798718856787,"x":"NETHERITE_AXE|Erntebrecher|{minecraft:efficiency=6, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=4}","s":"NETHERITE_AXE|Erntebrecher|*","p":500001.0,"a":1}
+{"u":"9a627adb785e79259b318507138cd74c","t":1798718871789,"x":"AMETHYST_SHARD|Shard Booster|{minecraft:loyalty=10, minecraft:unbreaking=10}","s":"AMETHYST_SHARD|Shard Booster|*","p":457000.0,"a":1}
+{"u":"3b372a8f668f94875e485421a3024d52","t":1798718916790,"x":"PAPER|Erfolge 2/5★|{}","s":"PAPER|Erfolge 2/5★|*","p":1050.0,"a":1}
+{"u":"d4237cf97ccc86c2574715b915e869da","t":1798718916794,"x":"NETHERITE_SWORD|Nachtkatana|{minecraft:mending=2, minecraft:sharpness=5, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Nachtkatana|*","p":500001.0,"a":1}
+{"u":"75e7050c241fb15b8755c4a67bf85caa","t":1798718946795,"x":"PAPER|OP Werkzeugkoffer|{}","s":"PAPER|OP Werkzeugkoffer|*","p":21000.0,"a":1}
+{"u":"28c72ca1ac19c5e0a81de0cf706d182a","t":1798719141788,"x":"BLUE_GLAZED_TERRACOTTA||{}","s":"BLUE_GLAZED_TERRACOTTA||*","p":0.03,"a":64}
+{"u":"680d7ff6031886c6be8828c8141db88b","t":1798719171788,"x":"BLUE_GLAZED_TERRACOTTA||{}","s":"BLUE_GLAZED_TERRACOTTA||*","p":0.03,"a":64}
+{"u":"f28caa51be7b322bab452da17db07b22","t":1798719180883,"x":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|{minecraft:aqua_affinity=1, minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=8, minecraft:respiration=5, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|*","p":1250000.0,"a":1}
+{"u":"55c3e5600de889aa951815f5f52d6716","t":1798719210225,"x":"GOLDEN_HORSE_ARMOR|XP Talisman|{}","s":"GOLDEN_HORSE_ARMOR|XP Talisman|*","p":1.3E7,"a":1}
+{"u":"81e187bf7dc958c34a8bc62cf9c77d6d","t":1798719248970,"x":"FIREWORK_ROCKET|Silvesterrakete|{minecraft:infinity=1}","s":"FIREWORK_ROCKET|Silvesterrakete|*","p":485000.0,"a":1}
+{"u":"e810203cd0bc42029914275c757c5bac","t":1798719276261,"x":"GOLDEN_HORSE_ARMOR|Jahreskugel 2026|{}","s":"GOLDEN_HORSE_ARMOR|Jahreskugel 2026|*","p":1450000.0,"a":1}
+{"u":"25c3d6698b8e88e5c62ffce274fb4dcb","t":1798719285355,"x":"GOLDEN_HORSE_ARMOR|Jahreskugel 2026|{}","s":"GOLDEN_HORSE_ARMOR|Jahreskugel 2026|*","p":1500000.0,"a":1}
