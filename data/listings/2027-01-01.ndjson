@@ -176,3 +176,46 @@
 {"u":"a10a2bd7fdd0d732cfc41bbbb013cc98","t":1798779255696,"x":"NETHERITE_SHOVEL|Erdspalter-Schaufel|{minecraft:efficiency=5, minecraft:mending=1, minecraft:unbreaking=4}","s":"NETHERITE_SHOVEL|Erdspalter-Schaufel|*","p":1399999.0}
 {"u":"792b46c93a3a89073baaa0f6cb79fca5","t":1798781679844,"x":"NETHERITE_AXE|Shard Axt|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Shard Axt|*","p":55555.0}
 {"u":"d254fc405bf5d218c835883966e1aaaa","t":1798781679844,"x":"CYAN_SHULKER_BOX|Eiskriegerkollektion (4/4)|{}","s":"CYAN_SHULKER_BOX|Eiskriegerkollektion (4/4)|*","p":3333333.0}
+{"u":"cf700852a4d829d95555cae342937d52","t":1798791312936,"x":"FISHING_ROD|Winterelfenangel|{minecraft:luck_of_the_sea=3, minecraft:lure=3, minecraft:mending=1, minecraft:unbreaking=6}","s":"FISHING_ROD|Winterelfenangel|*","p":300000.0}
+{"u":"bf470fd565ffb5ab93af3cc8d2506a3e","t":1798791312936,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":500000.0}
+{"u":"dd9b7442ee5272c809415abc23451b7f","t":1798791312936,"x":"YELLOW_SHULKER_BOX|Besonderes Kopf Paket|{}","s":"YELLOW_SHULKER_BOX|Besonderes Kopf Paket|*","p":200000.0}
+{"u":"91073da01adbfe0e83c0dfdcd62aef47","t":1798791312936,"x":"DIAMOND_HOE|OPBirthHACKE #8|{minecraft:efficiency=18, minecraft:fortune=4, minecraft:unbreaking=12}","s":"DIAMOND_HOE|OPBirthHACKE #8|*","p":150000.0}
+{"u":"f70875b16544956e60911d1581ba75e1","t":1798791312936,"x":"YELLOW_SHULKER_BOX|Minenarbeiteranzug|{}","s":"YELLOW_SHULKER_BOX|Minenarbeiteranzug|*","p":3500000.0}
+{"u":"4f07e9a5a2bf81b339f3469479759f78","t":1798791312936,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":200000.0}
+{"u":"a7ce786c71c8a9b355e060700e21256c","t":1798791312936,"x":"GOLDEN_HORSE_ARMOR|Kleiner Inventar Filter|{}","s":"GOLDEN_HORSE_ARMOR|Kleiner Inventar Filter|*","p":1.3333333E7}
+{"u":"b15328fb4bd5017b7edba4459cfd9501","t":1798791312936,"x":"NETHERITE_HELMET|Normaler ★ Helm|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_HELMET|Normaler ★ Helm|*","p":40000.0}
+{"u":"dd8eefef92bb69da8c59fec941166907","t":1798791312936,"x":"NETHERITE_PICKAXE|Eisbrecherpicke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=6}","s":"NETHERITE_PICKAXE|Eisbrecherpicke|*","p":2500000.0}
+{"u":"2e6e2de9799dd42d25938bf94b219c3a","t":1798791312936,"x":"GOLDEN_HORSE_ARMOR|Phils Rollator|{}","s":"GOLDEN_HORSE_ARMOR|Phils Rollator|*","p":300000.0}
+{"u":"37e872daecae30feefeed29750014bfb","t":1798791312936,"x":"GOLDEN_HORSE_ARMOR|Flammenwerfer|{}","s":"GOLDEN_HORSE_ARMOR|Flammenwerfer|*","p":1500000.0}
+{"u":"c9d1cf0bee0da060d686d3490a65205f","t":1798791312936,"x":"GOLDEN_HORSE_ARMOR|Shard Blockzerstörer|{}","s":"GOLDEN_HORSE_ARMOR|Shard Blockzerstörer|*","p":1800000.0}
+{"u":"89b4d7bdd05beec3c325128358a45d15","t":1798791312936,"x":"BLUE_SHULKER_BOX|Frost & Winter|{}","s":"BLUE_SHULKER_BOX|Frost & Winter|*","p":1500000.0}
+{"u":"b836b3ba4705276f2afe1a2621ef1f3b","t":1798791312936,"x":"ELYTRA||{}","s":"ELYTRA||*","p":65000.0}
+{"u":"eb1895ccf50a494db7d8466fd9085ab3","t":1798791312936,"x":"ELYTRA||{}","s":"ELYTRA||*","p":65000.0}
+{"u":"97ec72d71691eb9b27056eb3cfcdd994","t":1798791312936,"x":"BOW|Frostbogen|{minecraft:infinity=1, minecraft:mending=1, minecraft:power=5, minecraft:punch=6, minecraft:unbreaking=6}","s":"BOW|Frostbogen|*","p":110000.0}
+{"u":"1cf42696a2b0884e79ef16f822e9e788","t":1798791312936,"x":"STRUCTURE_VOID||{}","s":"STRUCTURE_VOID||*","p":1000000.0}
+{"u":"7bdce7aaeb12c2a4173efff56e78c975","t":1798791312936,"x":"GOLDEN_HORSE_ARMOR|Technikerflügel|{}","s":"GOLDEN_HORSE_ARMOR|Technikerflügel|*","p":5000000.0}
+{"u":"4b5e7bd91a7c8eea0fb2420ed4234149","t":1798791312936,"x":"NETHERITE_SWORD|Blitzsense|{minecraft:looting=5, minecraft:mending=2, minecraft:sharpness=10, minecraft:unbreaking=8}","s":"NETHERITE_SWORD|Blitzsense|*","p":2.8E7}
+{"u":"5a0b1f2502290e515c293b566fb000dd","t":1798791312936,"x":"PAPER|✦ OP XMAS Promo ✦ 1/1★|{}","s":"PAPER|✦ OP XMAS Promo ✦ 1/1★|*","p":1800000.0}
+{"u":"fd043e8c97ba1ff2eb8af16c565fb471","t":1798791312936,"x":"GOLDEN_HORSE_ARMOR|Streak Krone|{}","s":"GOLDEN_HORSE_ARMOR|Streak Krone|*","p":490000.0}
+{"u":"3fcc3571607eafcd722b37d73e8c9189","t":1798791312936,"x":"GOLDEN_HORSE_ARMOR|Blueprint|{}","s":"GOLDEN_HORSE_ARMOR|Blueprint|*","p":4.5E7}
+{"u":"0bd51c000efeab58e954ed5ee2db73d8","t":1798791312936,"x":"ELYTRA|Kapitänsflügel|{minecraft:mending=1, minecraft:unbreaking=4}","s":"ELYTRA|Kapitänsflügel|*","p":60000.0}
+{"u":"e3366c5ae94a72452a45d52abff61ae4","t":1798791312936,"x":"FISHING_ROD|Hightechangel|{minecraft:luck_of_the_sea=7, minecraft:lure=7, minecraft:mending=2, minecraft:unbreaking=9}","s":"FISHING_ROD|Hightechangel|*","p":1.5E7}
+{"u":"a2a8433b2dc540117dd3057ac5c41a62","t":1798791312936,"x":"DIAMOND_CHESTPLATE|● Devins Brustplatte ●|{minecraft:fire_protection=5, minecraft:protection=10, minecraft:thorns=3, minecraft:unbreaking=5}","s":"DIAMOND_CHESTPLATE|● Devins Brustplatte ●|*","p":1000000.0}
+{"u":"ac00ad368b6e0bba85450c2c885492c2","t":1798791312936,"x":"GOLDEN_HORSE_ARMOR|Plüsch Schleim 4/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Schleim 4/5★|*","p":2200000.0}
+{"u":"9a2e7ea4037239149c396be1af16a764","t":1798791312936,"x":"FISHING_ROD|Lotterieangel|{minecraft:luck_of_the_sea=3, minecraft:lure=4, minecraft:mending=1, minecraft:unbreaking=5}","s":"FISHING_ROD|Lotterieangel|*","p":350000.0}
+{"u":"d9bb662449c9263671cd4bf68cda3a31","t":1798791312936,"x":"NETHERITE_PICKAXE|Obsidianpicke|{minecraft:efficiency=5, minecraft:mending=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE|Obsidianpicke|*","p":1.1E7}
+{"u":"f064e5cac0089b02062eaf464f12aa7a","t":1798791918690,"x":"PAPER|Trade n' Travel Boosterpack 2/5★|{}","s":"PAPER|Trade n' Travel Boosterpack 2/5★|*","p":390625.0}
+{"u":"52387997ac666ba6237759b5f23efc03","t":1798791918690,"x":"NETHERITE_SWORD|X Will's Schwert X|{minecraft:knockback=6, minecraft:looting=5, minecraft:mending=2, minecraft:sharpness=8, minecraft:unbreaking=12}","s":"NETHERITE_SWORD|X Will's Schwert X|*","p":3500000.0}
+{"u":"5b4b43d118cdb77dec7ea78ec8faf7a8","t":1798791918690,"x":"SHEARS|Duoschere|{minecraft:efficiency=5, minecraft:silk_touch=1}","s":"SHEARS|Duoschere|*","p":1000000.0}
+{"u":"e3e35ec3c36621a882616f18231eaa8a","t":1798791918690,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":148437.5}
+{"u":"80c156c8712c86cec82995d753060f13","t":1798791918690,"x":"GOLDEN_HORSE_ARMOR|Blätterschwingen|{}","s":"GOLDEN_HORSE_ARMOR|Blätterschwingen|*","p":999999.0}
+{"u":"6da69e24393b07efa58b37cb7abd834e","t":1798791918690,"x":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|{minecraft:aqua_affinity=1, minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=8, minecraft:respiration=5, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|*","p":2000000.0}
+{"u":"bd1dc7822d5b328b4b6e05c18a741669","t":1798792523623,"x":"LEATHER_CHESTPLATE|H4CKER.exe|{minecraft:aqua_affinity=5, minecraft:mending=1, minecraft:protection=22, minecraft:unbreaking=2}","s":"LEATHER_CHESTPLATE|H4CKER.exe|*","p":1500000.0}
+{"u":"1e5062f7d3a7b9e9d5b12b94afb203e0","t":1798792523623,"x":"GOLDEN_HORSE_ARMOR|Magnet Upgrade Modul 3/3★|{}","s":"GOLDEN_HORSE_ARMOR|Magnet Upgrade Modul 3/3★|*","p":6.7E7}
+{"u":"00c5519e2adf56f68b4376dbf217d37f","t":1798792523623,"x":"GOLDEN_HORSE_ARMOR|Magnet Upgrade Modul 3/3★|{}","s":"GOLDEN_HORSE_ARMOR|Magnet Upgrade Modul 3/3★|*","p":6.5E7}
+{"u":"a2bdb0bb9280608ab38dedf1be36af9f","t":1798793128338,"x":"GOLDEN_HORSE_ARMOR|+20% Speed Upgrade Modul 3/3★|{}","s":"GOLDEN_HORSE_ARMOR|+20% Speed Upgrade Modul 3/3★|*","p":5100000.0}
+{"u":"c6d82c2205b3d157f3914346beb764e2","t":1798793128338,"x":"NETHERITE_SWORD|Nachtkatana|{minecraft:fire_aspect=2, minecraft:looting=3, minecraft:mending=2, minecraft:sharpness=5, minecraft:sweeping_edge=3, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Nachtkatana|*","p":1000000.0}
+{"u":"4443204998a9bcbdc3c780b92efc17af","t":1798793128338,"x":"GOLDEN_HORSE_ARMOR|+20% Speed Upgrade Modul 3/3★|{}","s":"GOLDEN_HORSE_ARMOR|+20% Speed Upgrade Modul 3/3★|*","p":6000000.0}
+{"u":"ef678b588176097956de528995c097aa","t":1798793128338,"x":"DIAMOND_PICKAXE|OliSchus Modpicke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"DIAMOND_PICKAXE|OliSchus Modpicke|*","p":2000000.0}
+{"u":"5e6b7c9023f0a8351d9ea86b3da07ad0","t":1798793128338,"x":"GOLDEN_HORSE_ARMOR|Marcels SUV|{}","s":"GOLDEN_HORSE_ARMOR|Marcels SUV|*","p":2.2E7}
+{"u":"b7e013ef0b94fe8686c2ccb0a62fbdbe","t":1798793128338,"x":"COAL|Unendliche Kohle|{}","s":"COAL|Unendliche Kohle|*","p":1999990.0}
