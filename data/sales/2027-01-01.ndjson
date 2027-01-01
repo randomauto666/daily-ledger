@@ -549,3 +549,27 @@
 {"u":"955a24d8bc09933be5ffb7191ba8e5b5","t":1798829093303,"x":"GOLDEN_HORSE_ARMOR|Plüsch Huhn 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Huhn 2/5★|*","p":100000.0,"a":1}
 {"u":"61e93315df18dae37d671b6f6e33c935","t":1798829093314,"x":"NETHERITE_SWORD|Zeus Götterblitz|{minecraft:knockback=2, minecraft:mending=1, minecraft:sharpness=5, minecraft:sweeping_edge=3, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Zeus Götterblitz|*","p":1500001.0,"a":1}
 {"u":"aa1d4f1de5e286fe1d2cc87db9c97ae6","t":1798829100580,"x":"NETHERITE_AXE|Runenbrecher|{minecraft:efficiency=8, minecraft:mending=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Runenbrecher|*","p":6100000.0,"a":1}
+{"u":"71a65a7056a45c0025df18e8740f1515","t":1798829138323,"x":"SNOWBALL|Ködergranate|{}","s":"SNOWBALL|Ködergranate|*","p":69.06,"a":16}
+{"u":"6eeeb81f4f74c432592918eb576b3aa4","t":1798829198291,"x":"GOLDEN_HORSE_ARMOR|Plüsch Kupfergolem 2/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Kupfergolem 2/5★|*","p":102000.0,"a":1}
+{"u":"92a363b94f139f6529d2f1e3141f4263","t":1798829324446,"x":"IRON_LEGGINGS|Witherhose|{minecraft:mending=2, minecraft:protection=5, minecraft:thorns=4, minecraft:unbreaking=4}","s":"IRON_LEGGINGS|Witherhose|*","p":380000.0,"a":1}
+{"u":"2c1a59e2b3af0fefcd348d5ff6f8004d","t":1798829403981,"x":"TRIDENT|Dreizack des Poseidon|{minecraft:loyalty=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"TRIDENT|Dreizack des Poseidon|*","p":225000.0,"a":1}
+{"u":"6f5ffde5d28068ac7a12a1c9e705947b","t":1798829432983,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":100000.0,"a":1}
+{"u":"19b7e4a101295b0bfe02f48c7a7b005e","t":1798829459838,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":140000.0,"a":1}
+{"u":"81667cdee37850e55081efa6ba6449ee","t":1798829588599,"x":"BREAD|Christstollen|{minecraft:infinity=1}","s":"BREAD|Christstollen|*","p":45000.0,"a":1}
+{"u":"504e7d1aaa3c8a90f3afabb52c2a1b17","t":1798829748871,"x":"PAPER|Job Aufgaben 2/5★|{}","s":"PAPER|Job Aufgaben 2/5★|*","p":1000.0,"a":1}
+{"u":"ce2f57a37890d1b56efcd4fe511e328d","t":1798829771852,"x":"BUDDING_AMETHYST||{}","s":"BUDDING_AMETHYST||*","p":10000.0,"a":2}
+{"u":"79f8906440082002e0a0eea59b5bbad1","t":1798829898432,"x":"PAPER|Vote Belohnungen 2/5★|{}","s":"PAPER|Vote Belohnungen 2/5★|*","p":15250.0,"a":1}
+{"u":"d1540bad00d0ef3a62eca6aa6597fae2","t":1798830098518,"x":"ELYTRA||{minecraft:mending=1, minecraft:unbreaking=3}","s":"ELYTRA||*","p":60000.0,"a":1}
+{"u":"668bca05bd93f839cd0a47ac0e64a46b","t":1798830210227,"x":"DIAMOND_PICKAXE|MAX PICKE|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_PICKAXE|MAX PICKE|*","p":55000.0,"a":1}
+{"u":"dfa17df27276d08dc0e66e4fd3cc7792","t":1798830242415,"x":"NETHERITE_PICKAXE||{minecraft:efficiency=5, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=3}","s":"NETHERITE_PICKAXE||*","p":100000.0,"a":1}
+{"u":"b17ad106f2df208663287dd91c47bc3d","t":1798830323294,"x":"IRON_CHESTPLATE|Shulkerbrustplatte|{minecraft:mending=2, minecraft:protection=5, minecraft:thorns=4, minecraft:unbreaking=4}","s":"IRON_CHESTPLATE|Shulkerbrustplatte|*","p":255002.0,"a":1}
+{"u":"f14f7d9689a3c7a352197418dd3fb347","t":1798830407513,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":150000.0,"a":1}
+{"u":"46117b0398e955cfe9db799ea6cbde68","t":1798830422465,"x":"FISHING_ROD|Axolotlangel|{minecraft:luck_of_the_sea=6, minecraft:lure=4, minecraft:mending=1, minecraft:unbreaking=7}","s":"FISHING_ROD|Axolotlangel|*","p":273440.0,"a":1}
+{"u":"d78c5ebf278695e9ce221ea438f6e681","t":1798830765019,"x":"COAL|Unendliche Kohle|{}","s":"COAL|Unendliche Kohle|*","p":1500000.0,"a":1}
+{"u":"da300622d75f35286a7a55523c45b9b4","t":1798830797058,"x":"PAPER|Wichtel Flink 4/5★|{}","s":"PAPER|Wichtel Flink 4/5★|*","p":120000.0,"a":1}
+{"u":"30c4ca20f74b40dd8bd699c381768fe6","t":1798830818303,"x":"PAPER|Scheck|{}","s":"PAPER|Scheck|*","p":10404.0,"a":10}
+{"u":"caf97199e43a38ec4551828307339f37","t":1798830848292,"x":"SHIELD|Spiegelschild|{}","s":"SHIELD|Spiegelschild|*","p":153000.0,"a":1}
+{"u":"007bf19da1adab9ffb6521cee023c144","t":1798830863297,"x":"SADDLE|Mobsattel|{}","s":"SADDLE|Mobsattel|*","p":6000.0,"a":1}
+{"u":"69c1261785789fc943b1b29b30c7d088","t":1798830878296,"x":"IRON_LEGGINGS|Antriebshose|{}","s":"IRON_LEGGINGS|Antriebshose|*","p":31500.0,"a":1}
+{"u":"45d2efb85272844b49dd060fdf7ca16e","t":1798830893893,"x":"GOLDEN_HORSE_ARMOR|Weihnachts Philip|{}","s":"GOLDEN_HORSE_ARMOR|Weihnachts Philip|*","p":200000.0,"a":1}
+{"u":"473eaf4f542b9f6c32b6a12d94411a40","t":1798830923462,"x":"BOW|Dev Bogen|{minecraft:infinity=1, minecraft:mending=1, minecraft:power=6, minecraft:punch=4, minecraft:unbreaking=8}","s":"BOW|Dev Bogen|*","p":560000.0,"a":1}
