@@ -379,3 +379,9 @@
 {"u":"96a5f8f2814b9fc375be50edf9158af9","t":1798811090197,"x":"LIGHT|Sonnenlicht|{}","s":"LIGHT|Sonnenlicht|*","p":4999.8,"a":5}
 {"u":"78458f800ac0930a7dd3202fe4bf9d11","t":1798811104635,"x":"WOODEN_PICKAXE|Daymans Trollpicke|{minecraft:efficiency=10, minecraft:fortune=5, minecraft:mending=1, minecraft:unbreaking=10}","s":"WOODEN_PICKAXE|Daymans Trollpicke|*","p":550000.0,"a":1}
 {"u":"8593702e17a535a4ec9e630e5865c4b4","t":1798811110563,"x":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|{minecraft:mending=1, minecraft:protection=7, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|Nachtsichtbrille|*","p":150000.0,"a":1}
+{"u":"f8ac9a24437825499c9ad53dbbbc57f1","t":1798811341692,"x":"FISHING_ROD|Hightechangel|{minecraft:luck_of_the_sea=7, minecraft:lure=7, minecraft:mending=2, minecraft:unbreaking=9}","s":"FISHING_ROD|Hightechangel|*","p":1.29E7,"a":1}
+{"u":"ae72bca14834f371be95dbed28884579","t":1798811592503,"x":"GOLDEN_HORSE_ARMOR|Item Vitrine|{}","s":"GOLDEN_HORSE_ARMOR|Item Vitrine|*","p":250000.0,"a":1}
+{"u":"f71e26e5301ce79ea7a07d44206350f8","t":1798811598683,"x":"LANTERN|Schneelicht|{minecraft:flame=1}","s":"LANTERN|Schneelicht|*","p":50000.0,"a":1}
+{"u":"d2f59855a04abf2653d0422d7ea151c9","t":1798811778998,"x":"NETHERITE_AXE|Förster Axt|{minecraft:efficiency=10, minecraft:mending=1, minecraft:unbreaking=12}","s":"NETHERITE_AXE|Förster Axt|*","p":9.4E7,"a":1}
+{"u":"e670cd94af007f5fc502f913f6ca8911","t":1798811873277,"x":"NETHERITE_SWORD|Mini One Hit Wonder|{minecraft:fire_aspect=3, minecraft:knockback=2, minecraft:mending=1, minecraft:sweeping_edge=3, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Mini One Hit Wonder|*","p":668562.0,"a":1}
+{"u":"8e1b75b794b49db5bf7b144a76219aa0","t":1798811942715,"x":"SHULKER_BOX|Holzbündle|{}","s":"SHULKER_BOX|Holzbündle|*","p":4200000.0,"a":1}

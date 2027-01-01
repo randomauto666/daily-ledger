@@ -587,3 +587,31 @@
 {"u":"fc26521d6fda60da612eb40a9f0ed2f9","t":1798811289173,"x":"SHULKER_BOX|Sorglospaket|{}","s":"SHULKER_BOX|Sorglospaket|*","p":5000001.0}
 {"u":"3278575e648034a1ae07e7b51511912b","t":1798811289173,"x":"GOLDEN_HORSE_ARMOR|Nikolaushut|{}","s":"GOLDEN_HORSE_ARMOR|Nikolaushut|*","p":12000.0}
 {"u":"15671784ad638a4f19b3b1c70c0fd986","t":1798811289173,"x":"YELLOW_SHULKER_BOX|Minenarbeiteranzug|{}","s":"YELLOW_SHULKER_BOX|Minenarbeiteranzug|*","p":4000000.0}
+{"u":"455822281a8314d20f08119d026315ae","t":1798811895460,"x":"GOLDEN_HORSE_ARMOR|Meisterball|{}","s":"GOLDEN_HORSE_ARMOR|Meisterball|*","p":1.0E8}
+{"u":"63069494a7df55de88efd009fe11c5c6","t":1798811895460,"x":"GOLDEN_HORSE_ARMOR|Engelsblock|{}","s":"GOLDEN_HORSE_ARMOR|Engelsblock|*","p":1.8E7}
+{"u":"6f15c43147f16b43dd8ebb19119a4e7e","t":1798811895460,"x":"GOLDEN_HORSE_ARMOR|Item Vitrine|{}","s":"GOLDEN_HORSE_ARMOR|Item Vitrine|*","p":250000.0}
+{"u":"e8e31fb9b3615409f62cb33ae9bd12dc","t":1798811895460,"x":"IRON_BOOTS|Eiswandererschuhe|{minecraft:feather_falling=5, minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=7}","s":"IRON_BOOTS|Eiswandererschuhe|*","p":210000.0}
+{"u":"baee95bfd6b12e0f7c92277e9663bdad","t":1798811895460,"x":"IRON_BOOTS|Schneegolemschuhe|{minecraft:feather_falling=5, minecraft:fire_protection=6, minecraft:mending=1, minecraft:protection=6, minecraft:unbreaking=8}","s":"IRON_BOOTS|Schneegolemschuhe|*","p":1500000.0}
+{"u":"8de8fa9ef77d12296f7fe99c7e924f52","t":1798811895460,"x":"TNT|Unendliches TNT|{minecraft:mending=1}","s":"TNT|Unendliches TNT|*","p":450000.0}
+{"u":"734145f652efdce20cc2b8443805cb96","t":1798811895460,"x":"NETHERITE_SHOVEL|Schneegolemschaufel|{minecraft:efficiency=6, minecraft:mending=2, minecraft:unbreaking=5}","s":"NETHERITE_SHOVEL|Schneegolemschaufel|*","p":1300000.0}
+{"u":"9630aff346b23fd012e724b0ded7637a","t":1798811895460,"x":"GOLDEN_HORSE_ARMOR|Steinschleuder|{}","s":"GOLDEN_HORSE_ARMOR|Steinschleuder|*","p":1100000.0}
+{"u":"4a7b9352d62bf145131e1a7f801e8dca","t":1798811895460,"x":"IRON_BOOTS|Marcels Adminstiefel|{minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=12, minecraft:unbreaking=8}","s":"IRON_BOOTS|Marcels Adminstiefel|*","p":2500000.0}
+{"u":"7b5d9f38774e2e49d6438c2a5b6aa3c1","t":1798811895460,"x":"PAPER|Wichtel Emmy 4/5★|{}","s":"PAPER|Wichtel Emmy 4/5★|*","p":700000.0}
+{"u":"16686f3183bcd71d0dfb5eb4bebc3baa","t":1798811895460,"x":"ELYTRA||{minecraft:mending=1, minecraft:unbreaking=3}","s":"ELYTRA||*","p":100000.0}
+{"u":"851a275e6b20cb4f8ec765730854a427","t":1798811895460,"x":"FISHING_ROD|Profi Angel v3|{minecraft:impaling=2, minecraft:luck_of_the_sea=6, minecraft:lure=6, minecraft:mending=3, minecraft:unbreaking=10}","s":"FISHING_ROD|Profi Angel v3|*","p":780000.0}
+{"u":"3ebcdf2ff2e77a56f8e0d333c004ff4d","t":1798811895460,"x":"GOLDEN_HORSE_ARMOR|Shard Magnet|{}","s":"GOLDEN_HORSE_ARMOR|Shard Magnet|*","p":1.48E7}
+{"u":"f5f9d21ffea12279672c5689ed622d9c","t":1798811895460,"x":"GOLDEN_HORSE_ARMOR|Item Vitrine|{}","s":"GOLDEN_HORSE_ARMOR|Item Vitrine|*","p":250000.0}
+{"u":"994c0a888e1d5531cec8b8e4cdbad0df","t":1798811895460,"x":"GOLDEN_HORSE_ARMOR|Netherrack Brenner|{}","s":"GOLDEN_HORSE_ARMOR|Netherrack Brenner|*","p":360000.0}
+{"u":"47482f5cc898b0c10df38386d592bf4d","t":1798811895460,"x":"SHULKER_SHELL||{}","s":"SHULKER_SHELL||*","p":5500000.0}
+{"u":"d3739d1ff06ea14db3e31509aa131932","t":1798811895460,"x":"GOLDEN_HORSE_ARMOR|Heißluftballon|{}","s":"GOLDEN_HORSE_ARMOR|Heißluftballon|*","p":600000.0}
+{"u":"e7a27ecc1209f2a0fd80cbe53b620203","t":1798811895460,"x":"ELYTRA||{minecraft:mending=1, minecraft:unbreaking=3}","s":"ELYTRA||*","p":100000.0}
+{"u":"85aae85db96f0aa998d4516151dd8726","t":1798811895460,"x":"WOLF_SPAWN_EGG|Wolfs-Spawn-Egg|{}","s":"WOLF_SPAWN_EGG|Wolfs-Spawn-Egg|*","p":60000.0}
+{"u":"a93b0c02e650f13ebb77864a045ecb8a","t":1798811895460,"x":"NETHERITE_AXE|Shard Timber Axt|{minecraft:efficiency=8, minecraft:unbreaking=50}","s":"NETHERITE_AXE|Shard Timber Axt|*","p":2000000.0}
+{"u":"80dd69e72f3493aeeef97b5b6a52cce7","t":1798812020386,"x":"NETHERITE_BOOTS|Schleimschuhe|{minecraft:feather_falling=2, minecraft:mending=1, minecraft:protection=9, minecraft:unbreaking=9}","s":"NETHERITE_BOOTS|Schleimschuhe|*","p":1950000.0}
+{"u":"d0865fc8936906b77e40c946d5e2dd52","t":1798812020386,"x":"NETHERITE_SWORD|Mini One Hit Wonder|{minecraft:fire_aspect=3, minecraft:knockback=2, minecraft:mending=1, minecraft:sweeping_edge=3, minecraft:unbreaking=4}","s":"NETHERITE_SWORD|Mini One Hit Wonder|*","p":1250000.0}
+{"u":"b4fd7f57dbd4eaf1806c33cc7b4cb88e","t":1798812020386,"x":"GOLDEN_HORSE_ARMOR|Teleport Pad|{}","s":"GOLDEN_HORSE_ARMOR|Teleport Pad|*","p":720001.0}
+{"u":"6807c5d73a016fa5b1dda51bece19eb9","t":1798812020386,"x":"APPLE|Zwergenpilz|{}","s":"APPLE|Zwergenpilz|*","p":12500.0}
+{"u":"8c360b12ea33a449b4040bbded7b22c6","t":1798812020386,"x":"PLAYER_HEAD|Rudolphs Rentierkopf|{}","s":"PLAYER_HEAD|Rudolphs Rentierkopf|*","p":35000.0}
+{"u":"0e695f22d13ab595842ce8a3cdc8359b","t":1798812020386,"x":"SOUL_LANTERN|Winterlicht|{}","s":"SOUL_LANTERN|Winterlicht|*","p":35000.0}
+{"u":"857371fc1fe99b6e94c296971d40ccb9","t":1798812020386,"x":"GUSTER_BANNER_PATTERN|Businezz Winter Ideenliste|{}","s":"GUSTER_BANNER_PATTERN|Businezz Winter Ideenliste|*","p":35000.0}
+{"u":"860f886141241881938da2b6cae1cb2f","t":1798812020386,"x":"PLAYER_HEAD|Nikolauskopf|{}","s":"PLAYER_HEAD|Nikolauskopf|*","p":35000.0}
