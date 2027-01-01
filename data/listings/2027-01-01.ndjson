@@ -256,3 +256,37 @@
 {"u":"4fbbc5eb15cb7fbbc5b15fe093a26d23","t":1798798575427,"x":"LEATHER||{}","s":"LEATHER||*","p":0.6}
 {"u":"a37586b2c6c9b4fd07e3b9fbd03d7fb1","t":1798798575427,"x":"GOLDEN_HORSE_ARMOR|Job Element - Fischer|{}","s":"GOLDEN_HORSE_ARMOR|Job Element - Fischer|*","p":900000.0}
 {"u":"ea8b8e3bc3cd48936479689270c8e8c1","t":1798798575427,"x":"IRON_LEGGINGS|H4CKER.exe|{minecraft:aqua_affinity=5, minecraft:mending=1, minecraft:protection=22, minecraft:unbreaking=2}","s":"IRON_LEGGINGS|H4CKER.exe|*","p":500000.0}
+{"u":"037c9348479984ca3f3fd3f1bd218af5","t":1798799181662,"x":"NETHERITE_PICKAXE|Schmelzpicke V4|{minecraft:efficiency=10, minecraft:fire_aspect=4, minecraft:fortune=4, minecraft:mending=1, minecraft:unbreaking=10}","s":"NETHERITE_PICKAXE|Schmelzpicke V4|*","p":3.5E7}
+{"u":"c2676cbb661ea1e75490ec9de42ef594","t":1798799181662,"x":"DIAMOND_SWORD|OPSUCHT XMAS Schwert|{minecraft:mending=1, minecraft:sharpness=2, minecraft:unbreaking=3}","s":"DIAMOND_SWORD|OPSUCHT XMAS Schwert|*","p":90000.0}
+{"u":"bc932c239b6770107ae87527a01973b6","t":1798799181662,"x":"SHEARS|OP Teppichmesser|{minecraft:efficiency=5, minecraft:mending=1, minecraft:unbreaking=3}","s":"SHEARS|OP Teppichmesser|*","p":240000.0}
+{"u":"5ca3db7b4dd3f4112cfe1b3e0ab416da","t":1798799181662,"x":"DIAMOND_HELMET|Winterhelm|{minecraft:mending=1, minecraft:protection=4, minecraft:respiration=3, minecraft:unbreaking=3}","s":"DIAMOND_HELMET|Winterhelm|*","p":340000.0}
+{"u":"364ac83ac874d40d384d1301e9762222","t":1798799181662,"x":"DIAMOND_AXE|OPSUCHT XMAS Axt|{minecraft:efficiency=4, minecraft:mending=1, minecraft:unbreaking=3}","s":"DIAMOND_AXE|OPSUCHT XMAS Axt|*","p":90000.0}
+{"u":"ded3db2d80a6c2f6e2512507d9222360","t":1798799181662,"x":"PAPER|Fishing Mastery Boosterpack 2/5★|{}","s":"PAPER|Fishing Mastery Boosterpack 2/5★|*","p":140000.0}
+{"u":"4366abeb39cf3738881e6e00306d0d25","t":1798799181662,"x":"ENDER_CHEST||{}","s":"ENDER_CHEST||*","p":24500.0}
+{"u":"802bf76df1e69b52cf72b28303dbb03b","t":1798799181662,"x":"ELYTRA||{minecraft:mending=1, minecraft:unbreaking=3}","s":"ELYTRA||*","p":1000000.0}
+{"u":"f895564fd8e20aa9a4d11d4fc0ab14a5","t":1798799181662,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":140000.0}
+{"u":"332a1664dcb44ab79aa221141ce5de63","t":1798799786460,"x":"NETHERITE_BOOTS|Normale ★ Schuhe|{minecraft:protection=4, minecraft:unbreaking=4}","s":"NETHERITE_BOOTS|Normale ★ Schuhe|*","p":26600.0}
+{"u":"53aa60fa073f11c548afc24228615590","t":1798799786460,"x":"PAPER|Weihnachtlicher SkyGuy 3/5★|{}","s":"PAPER|Weihnachtlicher SkyGuy 3/5★|*","p":50000.0}
+{"u":"17204f63b0f20eb09953caff0f2700f3","t":1798799786460,"x":"SHULKER_BOX|Holzbündel|{}","s":"SHULKER_BOX|Holzbündel|*","p":4200000.0}
+{"u":"cf58d95b349b215efc5cea0c8f51bc08","t":1798799786460,"x":"GOLDEN_HORSE_ARMOR|Schilderpresse|{}","s":"GOLDEN_HORSE_ARMOR|Schilderpresse|*","p":800000.0}
+{"u":"9a70cb31a7db1ee6e351c1e7217dd057","t":1798799786460,"x":"SHULKER_BOX|Impulsequip|{}","s":"SHULKER_BOX|Impulsequip|*","p":5000000.0}
+{"u":"6058f04b325b9f09a23d9ff0a78d2b84","t":1798799786460,"x":"RED_SHULKER_BOX|Signalequip (Rüstung & Tools)|{}","s":"RED_SHULKER_BOX|Signalequip (Rüstung & Tools)|*","p":5000000.0}
+{"u":"9769da2957a624db4222beeb7ccfb91d","t":1798799786460,"x":"NETHERITE_AXE|Mini Pilzaxt|{minecraft:efficiency=6, minecraft:mending=1, minecraft:silk_touch=1, minecraft:unbreaking=8}","s":"NETHERITE_AXE|Mini Pilzaxt|*","p":190000.0}
+{"u":"029a3da458c52078e239520fe6a48cf9","t":1798799786460,"x":"GOLDEN_HORSE_ARMOR|Würfel|{}","s":"GOLDEN_HORSE_ARMOR|Würfel|*","p":7000000.0}
+{"u":"026b3ee066ce066ccc8ba1b275c159ae","t":1798799786460,"x":"SHEARS|Duoschere|{minecraft:efficiency=5, minecraft:silk_touch=1}","s":"SHEARS|Duoschere|*","p":1000.0}
+{"u":"9a0c005b8c8186caab9f0b2cd7d982cb","t":1798800391604,"x":"SPYGLASS|Neujahrsfernrohr|{minecraft:luck_of_the_sea=3}","s":"SPYGLASS|Neujahrsfernrohr|*","p":100000.0}
+{"u":"f95e6b51e304cdf0402177ae18d41f48","t":1798800391604,"x":"BOW|Winterelfenbogen|{minecraft:flame=1, minecraft:mending=1, minecraft:power=5, minecraft:unbreaking=6}","s":"BOW|Winterelfenbogen|*","p":350000.0}
+{"u":"0ec5e3fe75d74dfb60dda1b19cec2264","t":1798800391604,"x":"NETHERITE_SWORD|Frostschwert|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=6}","s":"NETHERITE_SWORD|Frostschwert|*","p":450000.0}
+{"u":"2d9be8aeca05ccb085a4d5fb2116b2b9","t":1798800391604,"x":"NETHERITE_PICKAXE|.. FLINKS ADMINHACKE ..|{minecraft:efficiency=10, minecraft:mending=2, minecraft:silk_touch=1, minecraft:unbreaking=10}","s":"NETHERITE_PICKAXE|.. FLINKS ADMINHACKE ..|*","p":5.5E7}
+{"u":"5978455c7d88b0459ab568eba817ba96","t":1798800391604,"x":"DIAMOND_BOOTS|OPBirthSCHUHE #8|{minecraft:feather_falling=8, minecraft:mending=2}","s":"DIAMOND_BOOTS|OPBirthSCHUHE #8|*","p":1100000.0}
+{"u":"d15e32a5f52da9af3e168577dafa9925","t":1798800391604,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":500000.0}
+{"u":"f058f09b1b2c4f651ad30617add9e73c","t":1798800391604,"x":"YELLOW_SHULKER_BOX|Minenarbeiteranzug|{}","s":"YELLOW_SHULKER_BOX|Minenarbeiteranzug|*","p":1300000.0}
+{"u":"4b54d9b578cf4641787aedc68ba1ce03","t":1798800391604,"x":"DIAMOND_BOOTS|Windschuhe|{minecraft:feather_falling=6, minecraft:frost_walker=2, minecraft:mending=2, minecraft:protection=4, minecraft:unbreaking=4}","s":"DIAMOND_BOOTS|Windschuhe|*","p":350000.0}
+{"u":"828737f464452d83682d4b3c7acc42af","t":1798800391604,"x":"PAPER|Grindmas Boosterpack 2/5★|{}","s":"PAPER|Grindmas Boosterpack 2/5★|*","p":625000.0}
+{"u":"97d1fc0f9c1ffeef013c749e2785495c","t":1798800391604,"x":"IRON_CHESTPLATE|Marcels Adminharnisch|{minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=12, minecraft:unbreaking=8}","s":"IRON_CHESTPLATE|Marcels Adminharnisch|*","p":5000000.0}
+{"u":"2f7436b37da18c4298e88637bd19b0de","t":1798800391604,"x":"NETHERITE_SHOVEL|Frostschaufel|{minecraft:efficiency=5, minecraft:fortune=4, minecraft:mending=1, minecraft:unbreaking=6}","s":"NETHERITE_SHOVEL|Frostschaufel|*","p":350000.0}
+{"u":"b5212402a191054d6fe862cb1f430ee2","t":1798800391604,"x":"DIAMOND_HELMET|Winterelfenhelm|{minecraft:mending=1, minecraft:protection=5, minecraft:respiration=3, minecraft:unbreaking=6}","s":"DIAMOND_HELMET|Winterelfenhelm|*","p":350000.0}
+{"u":"425b2b07643d82b36e5296f0468c23ca","t":1798800391604,"x":"IRON_CHESTPLATE|Witherbrustplatte|{minecraft:mending=2, minecraft:protection=5, minecraft:thorns=4, minecraft:unbreaking=4}","s":"IRON_CHESTPLATE|Witherbrustplatte|*","p":300000.0}
+{"u":"ba02c3acbde6c9bd97bc9c1dabe58ae6","t":1798800391604,"x":"MACE|Froststreitkolben|{minecraft:breach=5, minecraft:density=5, minecraft:mending=1, minecraft:unbreaking=6, minecraft:wind_burst=3}","s":"MACE|Froststreitkolben|*","p":350000.0}
+{"u":"eee6e1e9736712adba22e5e45b7889e0","t":1798800391604,"x":"SHIELD|OPSUCHT Jäger Schild|{minecraft:mending=1, minecraft:unbreaking=3}","s":"SHIELD|OPSUCHT Jäger Schild|*","p":50000.0}
+{"u":"048d33b61a59baf78252cc6c32e8c61c","t":1798800391604,"x":"DIAMOND_AXE|Winterelfenaxt|{minecraft:efficiency=5, minecraft:fortune=4, minecraft:mending=1, minecraft:unbreaking=6}","s":"DIAMOND_AXE|Winterelfenaxt|*","p":350000.0}
