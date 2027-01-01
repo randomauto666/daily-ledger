@@ -252,3 +252,64 @@
 {"u":"45b63613c7cd635293a30dce2eb52921","t":1798805656641,"x":"PAPER|Holzbündel|{}","s":"PAPER|Holzbündel|*","p":2796.88,"a":64}
 {"u":"130d38e404c00449fcab96b3fbf5b83b","t":1798805689703,"x":"GOLDEN_HORSE_ARMOR|Elytra Starter|{minecraft:infinity=1}","s":"GOLDEN_HORSE_ARMOR|Elytra Starter|*","p":350000.0,"a":1}
 {"u":"c210a9807bf5bc2ade18efde9f9c7e1a","t":1798805773661,"x":"GOLDEN_HORSE_ARMOR|Netherrack Brenner|{}","s":"GOLDEN_HORSE_ARMOR|Netherrack Brenner|*","p":250000.0,"a":1}
+{"u":"6f7a6ae93c6ef53e697aad50d5327d36","t":1798805857654,"x":"FIREWORK_ROCKET|Mini Rakete|{}","s":"FIREWORK_ROCKET|Mini Rakete|*","p":135000.0,"a":1}
+{"u":"be7b0b089b2a8942045427d6f5899f68","t":1798805920504,"x":"DIAMOND_PICKAXE|OliSchus Modpicke|{minecraft:efficiency=6, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=5}","s":"DIAMOND_PICKAXE|OliSchus Modpicke|*","p":990000.0,"a":1}
+{"u":"526f145150087648d50068fada9f7fc3","t":1798805948560,"x":"NETHERITE_SWORD|Frostsense|{minecraft:knockback=5, minecraft:mending=1, minecraft:sharpness=8, minecraft:sweeping_edge=5, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Frostsense|*","p":250000.0,"a":1}
+{"u":"a52e83c35abac806ce336bfb2fd238b7","t":1798805960768,"x":"IRON_LEGGINGS|EXO-Beinschienen|{minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=8, minecraft:swift_sneak=5, minecraft:unbreaking=10}","s":"IRON_LEGGINGS|EXO-Beinschienen|*","p":1950000.0,"a":1}
+{"u":"377657efa4464da94547615cfac23b25","t":1798805971217,"x":"DIAMOND_BOOTS|OPBirthSCHUHE #8|{minecraft:feather_falling=8, minecraft:mending=2, minecraft:protection=18, minecraft:unbreaking=15}","s":"DIAMOND_BOOTS|OPBirthSCHUHE #8|*","p":1900000.0,"a":1}
+{"u":"682ff55fca962ca29b946fd1b0befaa1","t":1798805975762,"x":"SHULKER_BOX|Shulker-Kiste|{}","s":"SHULKER_BOX|Shulker-Kiste|*","p":120000.0,"a":1}
+{"u":"6da69e24393b07efa58b37cb7abd834e","t":1798805976570,"x":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|{minecraft:aqua_affinity=1, minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=8, minecraft:respiration=5, minecraft:unbreaking=10}","s":"GOLDEN_HORSE_ARMOR|EXO-Filterhelm|*","p":2000000.0,"a":1}
+{"u":"e10c95f887be49ea72718c9a542dac23","t":1798805979288,"x":"GOLDEN_HORSE_ARMOR|Heißluftballon|{}","s":"GOLDEN_HORSE_ARMOR|Heißluftballon|*","p":300000.0,"a":1}
+{"u":"ad82a10c6957d56e6bcf37d3f7721bf5","t":1798806011750,"x":"IRON_BOOTS|Gletscherstiefel|{minecraft:feather_falling=4, minecraft:frost_walker=4, minecraft:mending=1, minecraft:protection=6, minecraft:sharpness=6, minecraft:unbreaking=4}","s":"IRON_BOOTS|Gletscherstiefel|*","p":250000.0,"a":1}
+{"u":"f93c94ffd4cb722288921f0cbb91ee54","t":1798806014748,"x":"APPLE|Riesenpilz|{}","s":"APPLE|Riesenpilz|*","p":1000.0,"a":32}
+{"u":"ce9804db362f45005680217aba1f6336","t":1798806024051,"x":"IRON_LEGGINGS|Gletscherhose|{minecraft:mending=1, minecraft:protection=6, minecraft:sharpness=6, minecraft:unbreaking=4}","s":"IRON_LEGGINGS|Gletscherhose|*","p":250000.0,"a":1}
+{"u":"bcd664e1cb4e2f84075d70d2290b4287","t":1798806032546,"x":"GOLDEN_HORSE_ARMOR|Schilderpresse|{}","s":"GOLDEN_HORSE_ARMOR|Schilderpresse|*","p":500000.0,"a":1}
+{"u":"df843173c4f8350b84ef06bef9648219","t":1798806039980,"x":"FISHING_ROD|Profi Angel v3|{minecraft:impaling=2, minecraft:luck_of_the_sea=6, minecraft:lure=6, minecraft:mending=3, minecraft:unbreaking=10}","s":"FISHING_ROD|Profi Angel v3|*","p":300000.0,"a":1}
+{"u":"cd6bce60a38fb4123de23124f8b87366","t":1798806055803,"x":"GOLDEN_HORSE_ARMOR|Jahreskugel 2026|{}","s":"GOLDEN_HORSE_ARMOR|Jahreskugel 2026|*","p":250000.0,"a":1}
+{"u":"5cc9ecbb724389c79d3860657dec98df","t":1798806067740,"x":"TNT|Unendliches TNT|{minecraft:mending=1}","s":"TNT|Unendliches TNT|*","p":150000.0,"a":1}
+{"u":"1a6bebb75054ccb680ccddc34248d2ab","t":1798806078886,"x":"PAPER|Gräbergemisch|{}","s":"PAPER|Gräbergemisch|*","p":2812.5,"a":64}
+{"u":"86dd7f0c425e4b75ed9817afdcd1de6d","t":1798806094462,"x":"GOLDEN_HORSE_ARMOR|Wachstumsrassel|{}","s":"GOLDEN_HORSE_ARMOR|Wachstumsrassel|*","p":1700000.0,"a":1}
+{"u":"dd88012dd4f2e80011558686fdf25bf7","t":1798806102814,"x":"NETHERITE_AXE|Runenbrecher|{minecraft:efficiency=8, minecraft:mending=1, minecraft:sharpness=5, minecraft:silk_touch=1, minecraft:unbreaking=5}","s":"NETHERITE_AXE|Runenbrecher|*","p":5900000.0,"a":1}
+{"u":"6e34bf4b9d19b06fcda9854fdddf2ea9","t":1798806110410,"x":"GOLDEN_HORSE_ARMOR|Thron des Weihnachtsmanns|{}","s":"GOLDEN_HORSE_ARMOR|Thron des Weihnachtsmanns|*","p":350000.0,"a":1}
+{"u":"4668cdb811fc18cc88bec6cc48e0ae04","t":1798806121648,"x":"GOLDEN_HORSE_ARMOR|Engelsblock|{}","s":"GOLDEN_HORSE_ARMOR|Engelsblock|*","p":200000.0,"a":1}
+{"u":"46ea3bb650b3ccad407fd3ca933bdd6d","t":1798806136555,"x":"IRON_LEGGINGS|Antriebshose|{}","s":"IRON_LEGGINGS|Antriebshose|*","p":300000.0,"a":1}
+{"u":"180cbad92821f5ed616bda397cde6ea8","t":1798806138719,"x":"GOLDEN_HORSE_ARMOR|Jahreskugel 2026|{}","s":"GOLDEN_HORSE_ARMOR|Jahreskugel 2026|*","p":555555.0,"a":1}
+{"u":"a872f6cd25aae51fffd77695a8e7b332","t":1798806148867,"x":"FIREWORK_ROCKET|Silvesterrakete|{minecraft:infinity=1}","s":"FIREWORK_ROCKET|Silvesterrakete|*","p":50000.0,"a":1}
+{"u":"ace64e75c1aa57ff32a8658fbf27f35b","t":1798806156556,"x":"GOLDEN_HORSE_ARMOR|Schilderpresse|{}","s":"GOLDEN_HORSE_ARMOR|Schilderpresse|*","p":500000.0,"a":1}
+{"u":"8ca84e2251a8b234b9abc7e588eea1c3","t":1798806159287,"x":"FIREWORK_ROCKET|Silvesterrakete|{minecraft:infinity=1}","s":"FIREWORK_ROCKET|Silvesterrakete|*","p":150000.0,"a":1}
+{"u":"d2f95d4aeb21a4e16a1a052d6ee4ad83","t":1798806167223,"x":"FIREWORK_ROCKET|Silvesterrakete|{minecraft:infinity=1}","s":"FIREWORK_ROCKET|Silvesterrakete|*","p":200000.0,"a":1}
+{"u":"5f5d73c8fa93e66f06b4561674a0b127","t":1798806173637,"x":"IRON_LEGGINGS|Antriebshose|{}","s":"IRON_LEGGINGS|Antriebshose|*","p":300000.0,"a":1}
+{"u":"98719c20d021a363e6b8e32749e80b05","t":1798806178234,"x":"FIREWORK_ROCKET|Silvesterrakete|{minecraft:infinity=1}","s":"FIREWORK_ROCKET|Silvesterrakete|*","p":540000.0,"a":1}
+{"u":"c8f1f2578cdb655c3d256591ecef62a0","t":1798806196710,"x":"NETHERITE_SHOVEL|Erdspalter-Schaufel|{minecraft:efficiency=5, minecraft:mending=1, minecraft:unbreaking=4}","s":"NETHERITE_SHOVEL|Erdspalter-Schaufel|*","p":500000.0,"a":1}
+{"u":"154229d6f73a410b240112b1d59c3037","t":1798806203279,"x":"SHEARS|Bedrockschere|{minecraft:efficiency=5, minecraft:mending=1, minecraft:unbreaking=3}","s":"SHEARS|Bedrockschere|*","p":204000.0,"a":1}
+{"u":"ac9d25d252fc233a293b873a78a70034","t":1798806203287,"x":"NETHERITE_PICKAXE|XMAS Spitzhackenfragment|{}","s":"NETHERITE_PICKAXE|XMAS Spitzhackenfragment|*","p":1.414035E8,"a":1}
+{"u":"1234961f65921b11860cf27a69e950ef","t":1798806227986,"x":"GOLDEN_HORSE_ARMOR|Withertalisman|{}","s":"GOLDEN_HORSE_ARMOR|Withertalisman|*","p":490000.0,"a":1}
+{"u":"fb99dd78c8a41fa2f92595de6e1f6a31","t":1798806253810,"x":"NETHERITE_SWORD|Jagdmesser|{minecraft:mending=1, minecraft:sharpness=8, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Jagdmesser|*","p":1500000.0,"a":1}
+{"u":"977a87d729edaab56319af8261438536","t":1798806276958,"x":"GOLDEN_HORSE_ARMOR|Propellerhut|{minecraft:mending=1, minecraft:protection=8, minecraft:unbreaking=3}","s":"GOLDEN_HORSE_ARMOR|Propellerhut|*","p":250000.0,"a":1}
+{"u":"89906aa48a0f09338a38d44976fac744","t":1798806283877,"x":"NETHERITE_SWORD|Wardenzepter|{}","s":"NETHERITE_SWORD|Wardenzepter|*","p":100000.0,"a":1}
+{"u":"51966e349f6996e29c895015590220fb","t":1798806331543,"x":"SHULKER_SHELL||{}","s":"SHULKER_SHELL||*","p":90000.0,"a":1}
+{"u":"697c5e2f0203e6c07d70e59e479ff9b8","t":1798806413114,"x":"LIGHT_BLUE_SHULKER_BOX|OPSUCHT Rucksack|{}","s":"LIGHT_BLUE_SHULKER_BOX|OPSUCHT Rucksack|*","p":265000.0,"a":1}
+{"u":"67e1d94fe715f7b139f74d3210608a26","t":1798806421320,"x":"GOLDEN_HORSE_ARMOR|Königlicher OP Thron|{}","s":"GOLDEN_HORSE_ARMOR|Königlicher OP Thron|*","p":250000.0,"a":1}
+{"u":"a5eefe00625a21594b4288f64f58ac34","t":1798806473162,"x":"GOLDEN_HORSE_ARMOR|Dünenkamel|{}","s":"GOLDEN_HORSE_ARMOR|Dünenkamel|*","p":536000.0,"a":1}
+{"u":"7b2105632f3d201d3a72d82ea61538f5","t":1798806518280,"x":"GOLDEN_HORSE_ARMOR|Lebkuchenherz|{}","s":"GOLDEN_HORSE_ARMOR|Lebkuchenherz|*","p":390001.0,"a":1}
+{"u":"f694fb717d3026cbf67176e54d5d7824","t":1798806563407,"x":"FISHING_ROD|Profi Angel v2|{minecraft:luck_of_the_sea=6, minecraft:lure=6, minecraft:mending=2, minecraft:unbreaking=10}","s":"FISHING_ROD|Profi Angel v2|*","p":350000.0,"a":1}
+{"u":"3cee7891638c58829841a2c7d7985d56","t":1798806630625,"x":"NETHERITE_SWORD|Jagdmesser|{minecraft:mending=1, minecraft:sharpness=8, minecraft:unbreaking=5}","s":"NETHERITE_SWORD|Jagdmesser|*","p":1600000.0,"a":1}
+{"u":"2899a0e2265c8906fe32f65537bb670c","t":1798806683277,"x":"SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":5001.0,"a":1}
+{"u":"1ff7b653f8e61e00c29bc0877612706c","t":1798806743280,"x":"PLAYER_HEAD|Glänzende Christbaumkugel|{}","s":"PLAYER_HEAD|Glänzende Christbaumkugel|*","p":5001.0,"a":1}
+{"u":"048654e78f4ca86a5cf28e5b801f4ed9","t":1798806868226,"x":"DIAMOND_HORSE_ARMOR|Festmuffelschwert|{}","s":"DIAMOND_HORSE_ARMOR|Festmuffelschwert|*","p":60000.0,"a":1}
+{"u":"df77efd5af8fd151677d0b700ecbc1db","t":1798806893280,"x":"SNOUT_ARMOR_TRIM_SMITHING_TEMPLATE||{}","s":"SNOUT_ARMOR_TRIM_SMITHING_TEMPLATE||*","p":5515.0,"a":1}
+{"u":"e2dfcca80d5d0d5ca3a68aa9ffa446c4","t":1798806931137,"x":"CYAN_SHULKER_BOX||{}","s":"CYAN_SHULKER_BOX||*","p":1000000.0,"a":1}
+{"u":"b7e013ef0b94fe8686c2ccb0a62fbdbe","t":1798807007397,"x":"COAL|Unendliche Kohle|{}","s":"COAL|Unendliche Kohle|*","p":1999990.0,"a":1}
+{"u":"d82073b25171fb11546e07b3dd0dedc7","t":1798807047773,"x":"GOLDEN_HORSE_ARMOR|Pokéball|{}","s":"GOLDEN_HORSE_ARMOR|Pokéball|*","p":100000.0,"a":1}
+{"u":"d45fea5a25801a90ffbfc6103bd78a77","t":1798807102997,"x":"GOLDEN_HORSE_ARMOR|Plüsch Fledermaus 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Fledermaus 1/5★|*","p":70000.0,"a":1}
+{"u":"84bffa51699f824eeb7462f5873d3bac","t":1798807150021,"x":"GOLDEN_HORSE_ARMOR|Eingefrorener Schädel|{}","s":"GOLDEN_HORSE_ARMOR|Eingefrorener Schädel|*","p":120000.0,"a":1}
+{"u":"68e726d97d3ec8d8ed3bb545b6ecb6a6","t":1798807228248,"x":"GOLDEN_HORSE_ARMOR|Plüsch Schnüffler 1/5★|{}","s":"GOLDEN_HORSE_ARMOR|Plüsch Schnüffler 1/5★|*","p":85000.0,"a":1}
+{"u":"8e3d086469d3cda2a8111905a998ecff","t":1798807280792,"x":"FISHING_ROD|Profi Angel v2|{minecraft:luck_of_the_sea=6, minecraft:lure=6, minecraft:mending=2, minecraft:unbreaking=10}","s":"FISHING_ROD|Profi Angel v2|*","p":350000.0,"a":1}
+{"u":"bf1062fb09f4e8ea8998d063f8e932a6","t":1798807291945,"x":"FISHING_ROD|Profi Angel v2|{minecraft:luck_of_the_sea=6, minecraft:lure=6, minecraft:mending=2, minecraft:unbreaking=10}","s":"FISHING_ROD|Profi Angel v2|*","p":400000.0,"a":1}
+{"u":"fb86749e6ebc3b6d6d729d4120a70e88","t":1798807329532,"x":"SNIFFER_EGG||{}","s":"SNIFFER_EGG||*","p":40000.0,"a":1}
+{"u":"9f0f09d4f3ec31e970db24bbacee941e","t":1798807378552,"x":"IRON_CHESTPLATE|EXO-Harnisch|{minecraft:blast_protection=5, minecraft:fire_protection=5, minecraft:mending=2, minecraft:protection=8, minecraft:unbreaking=10}","s":"IRON_CHESTPLATE|EXO-Harnisch|*","p":7000000.0,"a":1}
+{"u":"27e9cc6c671043127be0c7507cb17016","t":1798807396500,"x":"NETHERITE_SWORD|Frostschwert|{minecraft:looting=4, minecraft:mending=1, minecraft:sharpness=7, minecraft:unbreaking=6}","s":"NETHERITE_SWORD|Frostschwert|*","p":121000.0,"a":1}
+{"u":"abea400d425ef4970786da13d4c15e60","t":1798807420804,"x":"NETHERITE_PICKAXE|Philips Ownerhacke|{minecraft:efficiency=16, minecraft:mending=2, minecraft:silk_touch=1, minecraft:unbreaking=10}","s":"NETHERITE_PICKAXE|Philips Ownerhacke|*","p":3.8E8,"a":1}
+{"u":"9fa03b8f4d1db057dc367cd006a911fa","t":1798807551266,"x":"PAPER|Creaking Collectible 1/5★|{}","s":"PAPER|Creaking Collectible 1/5★|*","p":1000.0,"a":1}
+{"u":"62c3e469eb910eb5dd8ad7a2fe6c9065","t":1798807613277,"x":"DIAMOND_HOE|Winterelfenhacke|{minecraft:efficiency=5, minecraft:fortune=3, minecraft:mending=1, minecraft:unbreaking=6}","s":"DIAMOND_HOE|Winterelfenhacke|*","p":10001.0,"a":1}
+{"u":"ed0d03c4fdd16796d40c0e711c9f82cd","t":1798807654459,"x":"PAPER|Vote Belohnungen 2/5★|{}","s":"PAPER|Vote Belohnungen 2/5★|*","p":10000.0,"a":1}
